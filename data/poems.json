@@ -1,4 +1,3 @@
-
 [
   {
     "id": "tranh-to-nu",
@@ -47,6 +46,742 @@
       "Bảy nổi ba chìm với nước non.",
       "Rắn nát mặc dầu tay kẻ nặn",
       "Mà em vẫn giữ tấm lòng son."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "qua-mit",
+    "title": "Quả mít",
+    "page": 14,
+    "lineCount": 4,
+    "image": "images/qua-mit.png",
+    "lines": [
+      "Thân em như quả mít trên cây,",
+      "Vỏ nó sù sì, múi nó dày.",
+      "Quân tử có yêu thì đóng cọc,",
+      "Xin đừng mân mó nhựa ra tay."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "oc-nhoi",
+    "title": "Ốc nhồi",
+    "page": 15,
+    "lineCount": 4,
+    "image": "images/oc-nhoi.png",
+    "lines": [
+      "Bác mẹ sinh ra phận ốc nhồi,",
+      "Đêm ngày lăn lóc đám cỏ hôi.",
+      "Quân tử có thương thì bóc yếm,",
+      "Xin đừng ngó ngoáy lỗ trôn tôi."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "dong-tien-hoen",
+    "title": "Đồng tiền hoẻn",
+    "page": 16,
+    "lineCount": 4,
+    "image": "images/dong-tien-hoen.png",
+    "lines": [
+      "Cũng lò cũng bễ cũng be than,",
+      "Mở mặt vuông tròn với thế gian,",
+      "Kém cạnh cho nên mang tiếng hoẻn,",
+      "Đủ đồng ắt cũng đáng nên quan."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "cai-quat-i",
+    "title": "Cái quạt (I)",
+    "page": 17,
+    "lineCount": 8,
+    "image": "images/cai-quat-i.png",
+    "lines": [
+      "Mười bảy hay là mười tám đây",
+      "Cho ta yêu dấu chẳng rời tay.",
+      "Mỏng dày chừng ấy, chành ba góc",
+      "Rộng hẹp dường nào, cắm một cay.",
+      "Càng nóng bao nhiêu thời càng mát,",
+      "Yêu đêm chưa phỉ lại yêu ngày.",
+      "Hồng hồng má phấn duyên vì cậy.",
+      "Chúa dấu vua yêu một cái này."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "cai-quat-ii",
+    "title": "Cái quạt (II)",
+    "page": 18,
+    "lineCount": 8,
+    "image": "images/cai-quat-ii.png",
+    "lines": [
+      "Một lỗ xâu xâu mấy cũng vừa,",
+      "Duyên em dính dán tự bao giờ,",
+      "Chành ra ba góc da còn thiếu,",
+      "Khép lại đôi bên thịt vẫn thừa.",
+      "Mát mặt anh hùng khi tắt gió,",
+      "Che đầu quân tử lúc sa mưa.",
+      "Nâng niu ướm hỏi người trong trướng,",
+      "Phì phạch trong lòng đã sướng chưa?"
+    ],
+    "annotations": []
+  },
+  {
+    "id": "trong-thung",
+    "title": "Trống thủng",
+    "page": 19,
+    "lineCount": 8,
+    "image": "images/trong-thung.png",
+    "lines": [
+      "Của em bưng bít vẫn bùi ngùi,",
+      "Nó thủng vì chưng kẻ nặng dùi.",
+      "Ngày vắng đập tung dăm bảy chiếc,",
+      "Đêm thanh đánh lộn một đôi hồi.",
+      "Khi giang thẳng cánh bù khi cúi,",
+      "Chiến đứng không thôi lại chiến ngồi.",
+      "Nhắn nhủ ai về thương lấy với,",
+      "Thịt da ai cũng thế mà thôi."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "mieng-trau",
+    "title": "Miếng trầu",
+    "page": 20,
+    "lineCount": 4,
+    "image": "images/mieng-trau.png",
+    "lines": [
+      "Quả cau nho nhỏ miếng trầu hôi",
+      "Này của Xuân Hương mới quệt rồi",
+      "Có phải duyên nhau thì thắm lại",
+      "Đừng xanh như lá bạc như vôi!"
+    ],
+    "annotations": []
+  },
+  {
+    "id": "tat-nuoc",
+    "title": "Tát nước",
+    "page": 21,
+    "lineCount": 8,
+    "image": "images/tat-nuoc.png",
+    "lines": [
+      "Đang cơn nắng cực chửa mưa tè",
+      "Rủ chị em ra tát nước khe.",
+      "Lẽo đẽo chiếc gầu ba góc chụm,",
+      "Lênh đênh một ruộng bốn bờ be,",
+      "Xì xòm đáy nước mình nghiêng ngửa,",
+      "Nhấp nhổm bên ghềnh đít vắt ve.",
+      "Ham việc làm ăn quên cả mệt,",
+      "Dạng hang một lúc đã đầy phè."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "det-cui",
+    "title": "Dệt cửi",
+    "page": 22,
+    "lineCount": 8,
+    "image": "images/det-cui.png",
+    "lines": [
+      "Thắp ngọn đèn lên thấy trắng phau,",
+      "Con cò mấp máy suốt đêm thâu.",
+      "Hai chân đạp xuống năng năng nhấc,",
+      "Một suốt đâm ngang thích thích mau.",
+      "Rộng hẹp nhỏ to vừa vặn cả,",
+      "Ngắn dài khuôn khổ cũng như nhau.",
+      "Cô nào muốn tốt ngâm cho kỹ",
+      "Chờ đến ba thu mới dãi màu."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "thieu-nu-ngu-ngay",
+    "title": "Thiếu nữ ngủ ngày",
+    "page": 23,
+    "lineCount": 8,
+    "image": "images/thieu-nu-ngu-ngay.png",
+    "lines": [
+      "Mùa hè hây hẩy gió nồm đông",
+      "Thiếu nữ nằm chơi quá giấc nồng.",
+      "Lược trúc lỏng cài trên mái tóc,",
+      "Yếm đào trễ xuống dưới nương long.",
+      "Đôi gò Bồng Đảo sương còn ngậm,",
+      "Một lạch Đào Nguyên suối chưa thông",
+      "Quân tử dùng dằng đi chẳng dứt,",
+      "Đi thì cũng dở ở không xong."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "danh-du",
+    "title": "Đánh đu",
+    "page": 24,
+    "lineCount": 8,
+    "image": "images/danh-du.png",
+    "lines": [
+      "Bốn cột khen ai khéo khéo trồng,",
+      "Người thì lên đánh kẻ ngồi trông.",
+      "Trai đu gối hạc khom khom cật",
+      "Gái uốn lưng cong ngửa ngửa lòng",
+      "Bốn mảnh quần hồng bay phấp phới,",
+      "Hai hàng chân ngọc duỗi song song.",
+      "Chơi xuân có biết xuân chăng tá.",
+      "Cọc nhổ đi rồi, lỗ bỏ không!"
+    ],
+    "annotations": []
+  },
+  {
+    "id": "lu-ngan-ngo",
+    "title": "Lũ ngẩn ngơ",
+    "page": 25,
+    "lineCount": 4,
+    "image": "images/lu-ngan-ngo.png",
+    "lines": [
+      "Khéo khéo đi đâu lũ ngẩn ngơ?",
+      "Lại đây cho chị dạy làm thơ,",
+      "Ong non ngứa nọc châm hoa rữa",
+      "Dê cỏn buồn sừng húc dậu thưa."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "phuong-loi-toi",
+    "title": "Phường lòi tói",
+    "page": 26,
+    "lineCount": 4,
+    "image": "images/phuong-loi-toi.png",
+    "lines": [
+      "Dắt díu nhau lên đến cửa thiền,",
+      "Cũng đòi học nói nói không nên.",
+      "Ai về nhắn bảo phường lòi tói,",
+      "Muốn sống đem vôi quét trả đền!"
+    ],
+    "annotations": []
+  },
+  {
+    "id": "xuong-hoa-voi-chieu-ho-xuong-i",
+    "title": "Xướng họa với Chiêu Hổ - Xướng (I)",
+    "page": 27,
+    "lineCount": 4,
+    "image": "images/xuong-hoa-voi-chieu-ho-xuong-i.png",
+    "lines": [
+      "Anh đồ tỉnh, anh đồ say,",
+      "Sao anh ghẹo nguyệt giữa ban ngày?",
+      "Này này chị bảo cho mà biết.",
+      "Chốn ấy hang hùm chớ mó tay."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "xuong-hoa-voi-chieu-ho-xuong-ii",
+    "title": "Xướng họa với Chiêu Hổ - Xướng (II)",
+    "page": 28,
+    "lineCount": 4,
+    "image": "images/xuong-hoa-voi-chieu-ho-xuong-ii.png",
+    "lines": [
+      "Sao rằng năm lại có ba?",
+      "Trách người quân tử hẹn sai ra.",
+      "Bao giờ thong thả lên chơi nguyệt,",
+      "Nhớ hái cho xin nắm lá đa"
+    ],
+    "annotations": []
+  },
+  {
+    "id": "xuong-hoa-voi-chieu-ho-xuong-iii",
+    "title": "Xướng họa với Chiêu Hổ - Xướng (III)",
+    "page": 29,
+    "lineCount": 4,
+    "image": "images/xuong-hoa-voi-chieu-ho-xuong-iii.png",
+    "lines": [
+      "Những bấy lâu nay luống nhắn nhe.",
+      "Nhắn nhe toan những sự gùn ghè",
+      "Gùn ghè nhưng vẫn còn chưa dám",
+      "Chưa dám cho nên phải rụt rè."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "khong-chong-ma-chua",
+    "title": "Không chồng mà chửa",
+    "page": 30,
+    "lineCount": 8,
+    "image": "images/khong-chong-ma-chua.png",
+    "lines": [
+      "Cả nể cho nên hóa dở dang,",
+      "Nỗi niềm chàng có biết chăng chàng.",
+      "Duyên thiên chưa thấy nhô đầu dọc,",
+      "Phận liễu sao đà nảy nét ngang.",
+      "Cái nghĩa trăm năm chàng nhớ chửa?",
+      "Mảnh tình một khối thiếp xin mang.",
+      "Quản bao miệng thế lời chênh lệch,",
+      "Không có, nhưng mà có, mới ngoan!"
+    ],
+    "annotations": []
+  },
+  {
+    "id": "do-nguoi-dan-ba-khoc-chong",
+    "title": "Dỗ người đàn bà khóc chồng",
+    "page": 31,
+    "lineCount": 4,
+    "image": "images/do-nguoi-dan-ba-khoc-chong.png",
+    "lines": [
+      "Văng vẳng tai nghe tiếng khóc chồng",
+      "Nín đi kẻo thẹn với non sông.",
+      "Ai về nhắn nhủ đàn em bé,",
+      "Xấu máu thì khem miếng đỉnh chung."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "bon-ba-lang-khoc-chong",
+    "title": "Bỡn bà lang khóc chồng",
+    "page": 32,
+    "lineCount": 8,
+    "image": "images/bon-ba-lang-khoc-chong.png",
+    "lines": [
+      "Văng vẳng tai nghe tiếng khóc gì",
+      "Thương chồng nên khóc tỉ tì ti.",
+      "Ngọt bùi thiếp nhớ mùi cam thảo",
+      "Cay đắng chàng ơi vị quế chi",
+      "Thạch nhũ, trần bì sao để lại,",
+      "Quy thân, liên nhục tấm mang đi.",
+      "Dao cầu thiếp biết trao ai nhỉ?",
+      "Sinh ký chàng ơi! Tử tắc quy."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "cai-no-chong-con",
+    "title": "Cái nợ chồng con",
+    "page": 33,
+    "lineCount": 8,
+    "image": "images/cai-no-chong-con.png",
+    "lines": [
+      "Hỡi chị em ơi có biết không?",
+      "Một bên con khóc một bên chồng.",
+      "Bố cu lổm ngổm bò trên bụng,",
+      "Thằng bé hu hơ khóc dưới hông.",
+      "Tất cả những là thu với vén,",
+      "Vội vàng nào những bống cùng bông",
+      "Chồng con cái nợ là như thế,",
+      "Hỡi chị em ơi có biết không?"
+    ],
+    "annotations": []
+  },
+  {
+    "id": "lam-le",
+    "title": "Làm lẽ",
+    "page": 34,
+    "lineCount": 8,
+    "image": "images/lam-le.png",
+    "lines": [
+      "Kẻ đắp chăn bông kẻ lạnh lùng,",
+      "Chém cha cái kiếp lấy chồng chung.",
+      "Năm thì mười họa chăng hay chớ",
+      "Một tháng đôi lần có cũng không.",
+      "Cố đấm ăn xôi, xôi lại hẩm,",
+      "Cầm bằng làm mướn, mướn không công.",
+      "Thân này ví biết dường này nhỉ",
+      "Thà trước thôi đành ở vậy xong."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "khoc-tong-coc",
+    "title": "Khóc Tổng Cóc",
+    "page": 35,
+    "lineCount": 4,
+    "image": "images/khoc-tong-coc.png",
+    "lines": [
+      "Chàng Cóc ơi! Chàng Cóc ơi!",
+      "Thiếp bén duyên chàng có thế thôi.",
+      "Nòng nọc đứt đuôi từ đây nhé,",
+      "Nghìn vàng khôn chuộc dấu bôi vôi!"
+    ],
+    "annotations": []
+  },
+  {
+    "id": "khoc-ong-phu-vinh-tuong",
+    "title": "Khóc ông phủ Vĩnh Tường",
+    "page": 36,
+    "lineCount": 8,
+    "image": "images/khoc-ong-phu-vinh-tuong.png",
+    "lines": [
+      "Trăm năm ông phủ Vĩnh Tường ôi!",
+      "Cái nợ ba sinh đã trả rồi",
+      "Chôn chặt văn chương ba thước đất,",
+      "Tung hê hồ thỉ bốn phương trời.",
+      "Cán cân tạo hóa rơi đâu mất?",
+      "Miệng túi càn khôn khép lại rồi.",
+      "Hăm bảy tháng trời đà mấy chốc.",
+      "Trăm năm ông phủ Vĩnh Tường ôi!"
+    ],
+    "annotations": []
+  },
+  {
+    "id": "tu-tinh-i",
+    "title": "Tự tình (I)",
+    "page": 37,
+    "lineCount": 8,
+    "image": "images/tu-tinh-i.png",
+    "lines": [
+      "Chiếc bách buồn về phận nổi nênh,",
+      "Giữa dòng ngao ngán nỗi lênh đênh.",
+      "Lưng khoang tình nghĩa dường lai láng,",
+      "Nửa mạn phong ba luống bập bềnh.",
+      "Cầm lái mặc ai lăm đỗ bến,",
+      "Dong lèo thây kẻ rắp xuôi ghềnh.",
+      "Ấy ai thăm ván cam lòng vậy,",
+      "Ngán nỗi ôm đàn những tấp tênh!"
+    ],
+    "annotations": []
+  },
+  {
+    "id": "tu-tinh-ii",
+    "title": "Tự tình (II)",
+    "page": 38,
+    "lineCount": 8,
+    "image": "images/tu-tinh-ii.png",
+    "lines": [
+      "Tiếng gà văng vẳng gáy trên bom",
+      "Oán hận trông ra khắp mọi chòm.",
+      "Mõ thảm không khua mà cũng cốc.",
+      "Chuông sầu chẳng đánh cớ sao om?",
+      "Trước nghe những tiếng thêm rầu rĩ,",
+      "Sau giận vì duyên để mõm mòm.",
+      "Tài tử văn nhân ai đó tá?",
+      "Thân này đâu đã chịu già tom!"
+    ],
+    "annotations": []
+  },
+  {
+    "id": "tu-tinh-iii",
+    "title": "Tự tình (III)",
+    "page": 39,
+    "lineCount": 8,
+    "image": "images/tu-tinh-iii.png",
+    "lines": [
+      "Canh khuya văng vẳng trống canh dồn,",
+      "Trơ cái hồng nhan với nước non.",
+      "Chén rượu hương đưa say lại tỉnh,",
+      "Vầng trăng bóng xế khuyết chưa tròn!",
+      "Xiên ngang mặt đất rêu từng đám,",
+      "Đâm toạc chân mây đá mấy hòn.",
+      "Ngán nỗi xuân đi xuân lại lại,",
+      "Mảnh tình san sẻ tí con con!"
+    ],
+    "annotations": []
+  },
+  {
+    "id": "quan-thi",
+    "title": "Quan thị",
+    "page": 40,
+    "lineCount": 8,
+    "image": "images/quan-thi.png",
+    "lines": [
+      "Mười hai Bà Mụ ghét chi nhau",
+      "Đem cái xuân tình vứt ở đâu?",
+      "Rúc rích thây cha con chuột nhắt,",
+      "Vo ve mặc mẹ cái ong bầu.",
+      "Đố ai biết đó vông hay trốc",
+      "Còn kẻ nào hay cuống với đầu.",
+      "Đã thế thì thôi, thôi mặc thế.",
+      "Trăm năm càng khỏi tiếng nương dâu."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "su-bi-ong-cham",
+    "title": "Sư bị ong châm",
+    "page": 41,
+    "lineCount": 4,
+    "image": "images/su-bi-ong-cham.png",
+    "lines": [
+      "Nào nón tu lời, nào mũ thâm,",
+      "Đi đâu chẳng đội để ong châm?",
+      "Đầu sư há phải gì... bà cốt,",
+      "Bá ngọ con ong bé cái nhầm."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "cai-kiep-tu-hanh",
+    "title": "Cái kiếp tu hành",
+    "page": 42,
+    "lineCount": 4,
+    "image": "images/cai-kiep-tu-hanh.png",
+    "lines": [
+      "Cái kiếp tu hành nặng đá đeo,",
+      "Vị gì một chút tẻo tèo tèo.",
+      "Buồm từ cũng muốn về Tây Trúc,",
+      "Trái gió cho nên phải lộn lèo."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "su-ho-mang",
+    "title": "Sư hổ mang",
+    "page": 43,
+    "lineCount": 8,
+    "image": "images/su-ho-mang.png",
+    "lines": [
+      "Chẳng phải Ngô, chẳng phải ta,",
+      "Đầu thì trọc lốc, áo không tà.",
+      "Oản dâng trước mặt dăm ba phẩm,",
+      "Vãi nấp sau lưng sáu bảy bà.",
+      "Khi cảnh, khi tiu, khi chũm chọe,",
+      "Giọng hì, giọng hỉ, giọng hi ha.",
+      "Tu lâu có lẽ lên Sư cụ,",
+      "Ngất nghểu tòa sen nọ đó mà."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "da-ong-chong-ba-chong",
+    "title": "Đá ông Chồng bà Chồng",
+    "page": 44,
+    "lineCount": 8,
+    "image": "images/da-ong-chong-ba-chong.png",
+    "lines": [
+      "Khéo khéo bày trò tạo hóa công,",
+      "Ông Chồng đã vậy lại bà Chồng.",
+      "Tầng trên tuyết điểm phơ đầu bạc,",
+      "Thớt dưới sương pha đượm má hồng.",
+      "Gan nghĩa dãi ra cùng nhật nguyệt,",
+      "Khối tình cọ mãi với non sông.",
+      "Đá kia còn biết xuân già giặn,",
+      "Chả trách người ta lúc trẻ trung."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "dai-khan-xuan",
+    "title": "Đài Khán Xuân",
+    "page": 45,
+    "lineCount": 8,
+    "image": "images/dai-khan-xuan.png",
+    "lines": [
+      "Êm ái chiều xuân tới Khán đài",
+      "Lâng lâng chẳng bợn chút trần ai.",
+      "Ba hồi chiều mộ chuông gầm sóng,",
+      "Một vũng tang thương nước lộn trời.",
+      "Bể ái nghìn trùng không tát cạn,",
+      "Nguồn ân muôn trượng dễ khơi vơi.",
+      "Nào nào cực lạc là đâu tá,",
+      "Cực lạc là đây chín rõ mười."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "chua-quan-su",
+    "title": "Chùa Quán Sứ",
+    "page": 46,
+    "lineCount": 8,
+    "image": "images/chua-quan-su.png",
+    "lines": [
+      "Quán Sứ sao mà cảnh vắng teo",
+      "Hỏi thăm sư cụ đáo nơi neo?",
+      "Chày kình, tiểu để suông không đấm,",
+      "Tràng hạt, vãi lần đếm lại đeo.",
+      "Sáng banh không kẻ khua tang mít,",
+      "Trưa trật nào ai móc kẽ rêu.",
+      "Cha kiếp đường tu sao lắt léo",
+      "Cảnh buồn thêm ngán nợ tình đeo!"
+    ],
+    "annotations": []
+  },
+  {
+    "id": "den-sam-nghi-dong",
+    "title": "Đền Sầm Nghi Đống",
+    "page": 47,
+    "lineCount": 4,
+    "image": "images/den-sam-nghi-dong.png",
+    "lines": [
+      "Ghé mắt trông ngang thấy bảng treo,",
+      "Kìa đền Thái thú đứng cheo leo.",
+      "Ví đây đổi phận làm trai được,",
+      "Thì sự anh hùng há bấy nhiêu!"
+    ],
+    "annotations": []
+  },
+  {
+    "id": "dong-huong-tich",
+    "title": "Động Hương Tích",
+    "page": 48,
+    "lineCount": 8,
+    "image": "images/dong-huong-tich.png",
+    "lines": [
+      "Bày đặt kìa ai khéo khéo phòm",
+      "Nứt ra một lỗ hỏm hòm hom.",
+      "Người quen cõi Phật chen chân xọc,",
+      "Kẻ lạ bầu tiên mỏi mắt dòm.",
+      "Giọt nước hữu tình rơi thánh thót,",
+      "Con thuyền vô trạo cúi lom khom.",
+      "Lâm tuyền quyến cả phồn hoa lại,",
+      "Rõ khéo trời già đến dở dom."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "cho-troi-chua-thay",
+    "title": "Chợ Trời chùa Thầy",
+    "page": 49,
+    "lineCount": 8,
+    "image": "images/cho-troi-chua-thay.png",
+    "lines": [
+      "Hóa công xây đắp đã bao đời,",
+      "Nọ cảnh Sài Sơn có chợ Trời.",
+      "Buổi sớm gió đưa, trưa nắng đứng,",
+      "Ban chiều mây họp, tối trăng chơi.",
+      "Bày hàng hoa quả tư mùa sẵn,",
+      "Mở phố giang sơn bốn mặt ngồi.",
+      "Bán lợi mua danh nào những kẻ.",
+      "Chẳng lên mặc cả một đôi lời?"
+    ],
+    "annotations": []
+  },
+  {
+    "id": "hang-thanh-hoa",
+    "title": "Hang Thánh Hóa",
+    "page": 50,
+    "lineCount": 8,
+    "image": "images/hang-thanh-hoa.png",
+    "lines": [
+      "Khen thay con tạo khéo khôn phàm",
+      "Một đố giương ra biết mấy ngoàm.",
+      "Lường đá cỏ leo sờ rậm rạp,",
+      "Lách khe nước rỉ mó lam nham.",
+      "Một sư đầu trọc ngồi khua mõ,",
+      "Hai tiểu lưng tròn đứng giữa am.",
+      "Đến mới biết là hang Thánh Hóa,",
+      "Chồn chân mỏi gối vẫn còn ham!"
+    ],
+    "annotations": []
+  },
+  {
+    "id": "hang-cac-co",
+    "title": "Hang Cắc Cớ",
+    "page": 51,
+    "lineCount": 8,
+    "image": "images/hang-cac-co.png",
+    "lines": [
+      "Trời đất sinh ra đá một chòm,",
+      "Nứt làm hai mảnh hỏm hòm hom.",
+      "Kẽ hầm rêu mốc trơ toen hoẻn,",
+      "Luồng gió thông reo vỗ phập phòm.",
+      "Giọt nước hữu tình rơi lõm bõm,",
+      "Con đường vô ngạn tối om om.",
+      "Khen ai đẽo đá tài xuyên tạc",
+      "Khéo hớ hênh ra lắm kẻ dòm!"
+    ],
+    "annotations": []
+  },
+  {
+    "id": "kem-trong",
+    "title": "Kẽm Trống",
+    "page": 52,
+    "lineCount": 8,
+    "image": "images/kem-trong.png",
+    "lines": [
+      "Hai bên thì núi, giữa thì sông.",
+      "Có phải đây là Kẽm Trống không?",
+      "Gió giật sườn non khua lắc cắc,",
+      "Sóng dồn mặt nước vỗ long bong.",
+      "Ở trong hang núi còn hơi hẹp,",
+      "Ra khỏi đầu non đã rộng thùng.",
+      "Qua cửa mình ơi! Nên ngắm lại,",
+      "Nào ai có biết nỗi bưng bồng."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "quan-khanh",
+    "title": "Quán Khánh",
+    "page": 53,
+    "lineCount": 8,
+    "image": "images/quan-khanh.png",
+    "lines": [
+      "Đứng chéo trông theo cảnh hắt heo,",
+      "Đường đi thiên thẹo quán cheo leo.",
+      "Lợp lều mái cỏ tranh xơ xác,",
+      "Xo kẽ kèo tre đốt khẳng kheo.",
+      "Ba chạc cây xanh hình uốn éo,",
+      "Một dòng nước biếc cảnh leo teo.",
+      "Thú vui quên cả niềm lo cũ,",
+      "Kìa cái diều ai nó lộn lèo."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "deo-ba-doi",
+    "title": "Đèo Ba Dội",
+    "page": 54,
+    "lineCount": 8,
+    "image": "images/deo-ba-doi.png",
+    "lines": [
+      "Một đèo, một đèo, lại một đèo,",
+      "Khen ai khéo tạc cảnh cheo leo.",
+      "Cửa con đỏ loét tùm hum nóc.",
+      "Hòn đá xanh rì lún phún rêu.",
+      "Lắt lẻo cành thông cơn gió thốc,",
+      "Đầm đìa lá liễu giọt sương gieo.",
+      "Hiền nhân quân tử là ai chẳng",
+      "Mỏi gối chồn chân vẫn muốn trèo."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "canh-chua-ban-dem",
+    "title": "Cảnh chùa ban đêm",
+    "page": 55,
+    "lineCount": 8,
+    "image": "images/canh-chua-ban-dem.png",
+    "lines": [
+      "Tình cảnh ấy, nước non này,",
+      "Dẫu không Bồng Đảo cũng Tiên đây.",
+      "Hành Sơn mực điểm đôi hàng nhạn",
+      "Thứu Lĩnh đen trùm một thức mây.",
+      "Lấp ló đầu non vừng nguyệt chếch,",
+      "Phất phơ sườn núi lá thu bay.",
+      "Hỡi người quân tử đi đâu đó,",
+      "Thấy cảnh sao mà đứng lượm tay."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "trang-thu",
+    "title": "Trăng thu",
+    "page": 57,
+    "lineCount": 8,
+    "image": "images/trang-thu.png",
+    "lines": [
+      "Một trái trăng thu chín mõm mòm,",
+      "Nảy vừng quế đỏ đỏ lòm lom!",
+      "Giữa in chiếc bích khuôn còn méo,",
+      "Ngoài khép đôi cung cánh vẫn khòm.",
+      "Ghét mặt kẻ trần đua xói móc,",
+      "Ngứa gan thằng Cuội đứng lom khom.",
+      "Hỡi người bẻ quế rằng ai đó,",
+      "Đó có Hằng Nga ghé mắt dòm."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "hoi-trang",
+    "title": "Hỏi trăng",
+    "page": 58,
+    "lineCount": 8,
+    "image": "images/hoi-trang.png",
+    "lines": [
+      "Mấy vạn năm nay vẫn hãy còn,",
+      "Cớ sao khi khuyết lại khi tròn?",
+      "Hỏi con Thỏ Ngọc đã bao tuổi?",
+      "Chứ chị Hằng Nga đã mấy con?",
+      "Đêm vắng cớ chi phô tuyết trắng?",
+      "Ngày xanh sao lại thẹn vừng son?",
+      "Năm canh lơ lửng chờ ai đó?",
+      "Hay có tình riêng với nước non?"
     ],
     "annotations": []
   }
