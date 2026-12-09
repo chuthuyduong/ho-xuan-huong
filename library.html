@@ -198,6 +198,63 @@ footer {
   .library-main { padding: 25px 5%; }
   .filter { padding: 8px 13px; }
 }
+/* Điều chỉnh bố cục thư viện */
+
+.library-main .poem-grid {
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: 24px;
+}
+
+.poem-grid .poem-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.poem-grid .poem-card img {
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+
+.poem-grid .poem-content {
+  padding: 22px;
+  flex: 1;
+}
+
+.poem-grid .poem-content h2 {
+  font-size: 25px;
+  line-height: 1.4;
+  margin: 10px 0 16px;
+}
+
+.library-main .poem-text {
+  font-family: "Noto Serif", serif;
+  font-size: 16px;
+  line-height: 1.9;
+  padding: 0;
+  margin: 12px 0;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  text-align: left;
+  letter-spacing: normal;
+}
+
+#poem-detail .poem-text {
+  font-size: 19px;
+  line-height: 2.1;
+}
+
+@media (max-width: 600px) {
+  .library-main .poem-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .library-main .poem-text {
+    font-size: 14px;
+  }
+}
+
 </style>
 </head>
 
