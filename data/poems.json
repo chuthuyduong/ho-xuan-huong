@@ -1,0 +1,53 @@
+
+[
+  {
+    "id": "tranh-to-nu",
+    "title": "Tranh tố nữ",
+    "page": 11,
+    "lineCount": 8,
+    "image": "images/tranh-to-nu.png",
+    "lines": [
+      "Hỏi bao nhiêu tuổi hỡi cô mình?",
+      "Chị cũng xinh mà em cũng xinh",
+      "Đôi lứa như in tờ giấy trắng.",
+      "Nghìn năm còn mãi cái xuân xanh",
+      "Xiếu mai chi dám tình trăng gió,",
+      "Bồ liễu thôi đành phận mỏng manh,",
+      "Còn thú vui kia sao chẳng vẽ,",
+      "Trách người thợ vẽ khéo vô tình."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "gieng-thoi",
+    "title": "Giếng thơi",
+    "page": 12,
+    "lineCount": 8,
+    "image": "images/gieng-thoi.png",
+    "lines": [
+      "Ngõ ngay thăm thẳm tới nhà ông,",
+      "Giếng tốt thanh thơi, giếng lạ lùng",
+      "Cầu trắng phau phau đôi ván ghép,",
+      "Nước trong leo lẻo một dòng thông.",
+      "Cỏ gà lún phún leo quanh mép,",
+      "Cá diếc le te lách giữa dòng.",
+      "Giếng ấy thanh tân ai cũng biết",
+      "Đố ai dám thả nạ dòng dòng."
+    ],
+    "annotations": []
+  },
+  {
+    "id": "banh-troi",
+    "title": "Bánh trôi",
+    "page": 13,
+    "lineCount": 4,
+    "image": "images/banh-troi.png",
+    "lines": [
+      "Thân em vừa trắng lại vừa tròn,",
+      "Bảy nổi ba chìm với nước non.",
+      "Rắn nát mặc dầu tay kẻ nặn",
+      "Mà em vẫn giữ tấm lòng son."
+    ],
+    "annotations": []
+  }
+]
