@@ -1,0 +1,5463 @@
+[
+  {
+    "id": "tranh-to-nu",
+    "title": "Tranh tố nữ",
+    "page": 11,
+    "lineCount": 8,
+    "image": "images/tranh-to-nu.png",
+    "lines": [
+      "Hỏi bao nhiêu tuổi hỡi cô mình?",
+      "Chị cũng xinh mà em cũng xinh",
+      "Đôi lứa như in tờ giấy trắng.",
+      "Nghìn năm còn mãi cái xuân xanh",
+      "Xiếu mai chi dám tình trăng gió,",
+      "Bồ liễu thôi đành phận mỏng manh,",
+      "Còn thú vui kia sao chẳng vẽ,",
+      "Trách người thợ vẽ khéo vô tình."
+    ],
+    "annotations": [
+      {
+        "id": 1,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "chị cũng xinh / em cũng xinh (d.2)",
+        "quote": "Chị cũng xinh mà em cũng xinh",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: chị cũng xinh / em cũng xinh (d.2)",
+        "analysis": "Hai vế có cùng mô hình chủ thể + cũng xinh, đặt chị và em ngang nhau, cùng khẳng định vẻ đẹp của đôi tố nữ."
+      },
+      {
+        "id": 2,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "cái xuân xanh (d.4)",
+        "quote": "Nghìn năm còn mãi cái xuân xanh",
+        "category": "Ngữ nghĩa",
+        "device": "Ẩn dụ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "52",
+        "explanation": "Dấu hiệu nhận diện: cái xuân xanh (d.4)",
+        "analysis": "Xuân xanh gợi mùa xuân của đời người, tức tuổi trẻ. Vẻ đẹp trong tranh được giữ mãi trong khi tuổi trẻ của người thật vốn hữu hạn."
+      },
+      {
+        "id": 3,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "Nghìn năm còn mãi (d.4)",
+        "quote": "Nghìn năm còn mãi cái xuân xanh",
+        "category": "Ngữ nghĩa",
+        "device": "Phóng đại",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "46",
+        "explanation": "Dấu hiệu nhận diện: Nghìn năm còn mãi (d.4)",
+        "analysis": "Nghìn năm kéo dài thời gian vượt khả năng của đời người, nhấn mạnh tính bất biến của nét vẽ và nghịch lí tuổi xuân không được sống trọn."
+      },
+      {
+        "id": 4,
+        "line": 5,
+        "lines": [
+          5
+        ],
+        "text": "Xiếu mai (d.5)",
+        "quote": "Xiếu mai chi dám tình trăng gió,",
+        "category": "Ngữ nghĩa",
+        "device": "Dẫn ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "77-78",
+        "explanation": "Dấu hiệu nhận diện: Xiếu mai (d.5)",
+        "analysis": "Xiếu mai gợi điển tích về tuổi lấy chồng; trong câu phủ định chi dám, liên tưởng ấy làm nổi rõ khát vọng tình duyên bị giới hạn."
+      },
+      {
+        "id": 5,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Xiếu mai chi dám tình trăng gió / Bồ liễu thôi đành phận mỏng manh (d.5-6)",
+        "quote": "Xiếu mai chi dám tình trăng gió,\nBồ liễu thôi đành phận mỏng manh,",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Xiếu mai chi dám tình trăng gió / Bồ liễu thôi đành phận mỏng manh (d.5-6)",
+        "analysis": "Hai vế đối ứng từ hình ảnh đến trạng thái cam chịu (chi dám, thôi đành), nhấn mạnh sự bất lực của những người đẹp chỉ tồn tại trong tranh."
+      },
+      {
+        "id": 6,
+        "line": 5,
+        "lines": [
+          5
+        ],
+        "text": "Xiếu mai",
+        "quote": "Xiếu mai chi dám tình trăng gió,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: Xiếu mai",
+        "analysis": "Xiếu mai đem sắc thái trang nhã và liên tưởng văn hóa cổ vào lời thơ, đặt bên lời nói gần gũi chi dám để biểu đạt tâm thế dè dặt."
+      },
+      {
+        "id": 7,
+        "line": 6,
+        "lines": [
+          6
+        ],
+        "text": "mỏng manh (d.6)",
+        "quote": "Bồ liễu thôi đành phận mỏng manh,",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: mỏng manh (d.6)",
+        "analysis": "Mỏng manh gợi sự yếu ớt, dễ tổn thương; bổ nghĩa cho phận, từ láy chuyển cảm giác về vật thể sang thân phận người phụ nữ."
+      },
+      {
+        "id": 8,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "Còn thú vui kia sao chẳng vẽ (d.7)",
+        "quote": "Còn thú vui kia sao chẳng vẽ,",
+        "category": "Cú pháp",
+        "device": "Câu hỏi tu từ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "194-195",
+        "explanation": "Dấu hiệu nhận diện: Còn thú vui kia sao chẳng vẽ (d.7)",
+        "analysis": "Câu hỏi hướng về người thợ vẽ, hàm ý tiếc nuối rằng người đẹp được ban hình sắc nhưng thiếu những niềm vui của đời sống."
+      },
+      {
+        "id": 9,
+        "line": 8,
+        "lines": [
+          8
+        ],
+        "text": "vô tình",
+        "quote": "Trách người thợ vẽ khéo vô tình.",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: vô tình",
+        "analysis": "Vô tình kết lại lời trách người thợ vẽ, nhấn mạnh sự thiếu cảm thông đối với nhu cầu tình cảm của người đẹp."
+      }
+    ]
+  },
+  {
+    "id": "gieng-thoi",
+    "title": "Giếng thơi",
+    "page": 12,
+    "lineCount": 8,
+    "image": "images/gieng-thoi.png",
+    "lines": [
+      "Ngõ ngay thăm thẳm tới nhà ông,",
+      "Giếng tốt thanh thơi, giếng lạ lùng",
+      "Cầu trắng phau phau đôi ván ghép,",
+      "Nước trong leo lẻo một dòng thông.",
+      "Cỏ gà lún phún leo quanh mép,",
+      "Cá diếc le te lách giữa dòng.",
+      "Giếng ấy thanh tân ai cũng biết",
+      "Đố ai dám thả nạ dòng dòng."
+    ],
+    "annotations": [
+      {
+        "id": 10,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "thăm thẳm (d.1)",
+        "quote": "Ngõ ngay thăm thẳm tới nhà ông,",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: thăm thẳm (d.1)",
+        "analysis": "Thăm thẳm gợi chiều sâu, độ dài khó thấy điểm tận cùng, tạo phối cảnh dẫn người đọc từ ngõ vào giếng."
+      },
+      {
+        "id": 11,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "giếng tốt / giếng lạ lùng (d.2)",
+        "quote": "Giếng tốt thanh thơi, giếng lạ lùng",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: giếng tốt / giếng lạ lùng (d.2)",
+        "analysis": "Việc lặp giếng ở hai vế tập trung sự chú ý vào đối tượng được miêu tả, đồng thời tăng sắc thái ngạc nhiên và thích thú."
+      },
+      {
+        "id": 12,
+        "line": 2,
+        "lines": [
+          2,
+          5,
+          6
+        ],
+        "text": "lạ lùng (d.2)\nlún phún (d.5)\nle te (d.6)",
+        "quote": "Giếng tốt thanh thơi, giếng lạ lùng\nCỏ gà lún phún leo quanh mép,\nCá diếc le te lách giữa dòng.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 3,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: lạ lùng (d.2)\nlún phún (d.5)\nle te (d.6)",
+        "analysis": "Lạ lùng biểu thị sự khác thường; lún phún gợi cỏ nhỏ mới mọc; le te làm hiện lên chuyển động của cá. Cảnh giếng có hình dáng và sức sống cụ thể."
+      },
+      {
+        "id": 13,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Cầu trắng phau phau đôi ván ghép / Nước trong leo lẻo một dòng thông (d.3-4)",
+        "quote": "Cầu trắng phau phau đôi ván ghép,\nNước trong leo lẻo một dòng thông.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Cầu trắng phau phau đôi ván ghép / Nước trong leo lẻo một dòng thông (d.3-4)",
+        "analysis": "Hai vế tương ứng về cấu trúc, phối hợp sắc trắng của cầu với độ trong của nước, tạo một bức tranh hài hòa."
+      },
+      {
+        "id": 14,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "phau phau (d.3); leo lẻo (d.4)",
+        "quote": "Cầu trắng phau phau đôi ván ghép,\nNước trong leo lẻo một dòng thông.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: phau phau (d.3); leo lẻo (d.4)",
+        "analysis": "Phau phau nhấn mạnh mức độ trắng; leo lẻo nhấn mạnh độ trong có thể nhìn thấu. Hai dạng láy cụ thể hóa cảm giác thị giác."
+      },
+      {
+        "id": 15,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Cỏ gà lún phún leo quanh mép / Cá diếc le te lách giữa dòng (d.5-6)",
+        "quote": "Cỏ gà lún phún leo quanh mép,\nCá diếc le te lách giữa dòng.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Cỏ gà lún phún leo quanh mép / Cá diếc le te lách giữa dòng (d.5-6)",
+        "analysis": "Cấu trúc tương ứng giữa cỏ gà và cá diếc nối hai không gian ven mép và giữa dòng; nhịp cân xứng làm nổi bật sức sống của cảnh vật."
+      },
+      {
+        "id": 16,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "thanh tân",
+        "quote": "Giếng ấy thanh tân ai cũng biết",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: thanh tân",
+        "analysis": "Thanh tân gợi vẻ tươi trẻ, trong sáng, mở khả năng liên tưởng từ giếng nước đến vẻ đẹp của người con gái."
+      },
+      {
+        "id": 17,
+        "line": 8,
+        "lines": [
+          8
+        ],
+        "text": "Đố ai dám thả nạ dòng dòng (d.8)",
+        "quote": "Đố ai dám thả nạ dòng dòng.",
+        "category": "Cú pháp",
+        "device": "Câu hỏi tu từ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "194-195",
+        "explanation": "Dấu hiệu nhận diện: Đố ai dám thả nạ dòng dòng (d.8)",
+        "analysis": "Lời thách thức dưới hình thức nghi vấn nhấn mạnh thái độ tự tin và ý thức bảo vệ vẻ đẹp, đồng thời làm câu kết có giọng điệu tinh nghịch."
+      },
+      {
+        "id": 18,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "lún phún leo / le te lách",
+        "quote": "Cỏ gà lún phún leo quanh mép,\nCá diếc le te lách giữa dòng.",
+        "category": "Ngữ âm",
+        "device": "Điệp phụ âm đầu",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "222",
+        "explanation": "Dấu hiệu nhận diện: lún phún leo / le te lách",
+        "analysis": "Sự lặp phụ âm đầu l trong các tổ hợp góp phần liên kết âm hưởng của hai câu tả cỏ và cá, làm lời thơ giàu nhạc tính."
+      }
+    ]
+  },
+  {
+    "id": "banh-troi",
+    "title": "Bánh trôi",
+    "page": 13,
+    "lineCount": 4,
+    "image": "images/banh-troi.png",
+    "lines": [
+      "Thân em vừa trắng lại vừa tròn,",
+      "Bảy nổi ba chìm với nước non.",
+      "Rắn nát mặc dầu tay kẻ nặn",
+      "Mà em vẫn giữ tấm lòng son."
+    ],
+    "annotations": [
+      {
+        "id": 19,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "vừa trắng / vừa tròn (d.1)",
+        "quote": "Thân em vừa trắng lại vừa tròn,",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: vừa trắng / vừa tròn (d.1)",
+        "analysis": "Lặp vừa tạo hai vế cân xứng, đồng thời khẳng định cả màu sắc lẫn hình dáng của bánh và vẻ đẹp của chủ thể xưng em."
+      },
+      {
+        "id": 20,
+        "line": 1,
+        "lines": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "thân em - trắng, tròn - tay kẻ nặn - tấm lòng son (d.1-4)",
+        "quote": "Thân em vừa trắng lại vừa tròn,\nBảy nổi ba chìm với nước non.\nRắn nát mặc dầu tay kẻ nặn\nMà em vẫn giữ tấm lòng son.",
+        "category": "Ngữ nghĩa",
+        "device": "Phúng dụ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "65",
+        "explanation": "Dấu hiệu nhận diện: thân em - trắng, tròn - tay kẻ nặn - tấm lòng son (d.1-4)",
+        "analysis": "Toàn bài duy trì hai lớp nghĩa: quá trình làm bánh và thân phận người phụ nữ. Tấm lòng son nối phẩm chất của chiếc bánh với lòng thủy chung, tự trọng của con người."
+      },
+      {
+        "id": 21,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "Bảy nổi ba chìm (d.2)",
+        "quote": "Bảy nổi ba chìm với nước non.",
+        "category": "Từ vựng",
+        "device": "Thành ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "37",
+        "explanation": "Dấu hiệu nhận diện: Bảy nổi ba chìm (d.2)",
+        "analysis": "Thành ngữ gợi cuộc đời nhiều chìm nổi, bấp bênh; trong ngữ cảnh tả bánh, nó đồng thời gợi chuyển động khi luộc bánh."
+      },
+      {
+        "id": 22,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "rắn nát mặc dầu tay kẻ nặn / mà em vẫn giữ tấm lòng son (d.3-4)",
+        "quote": "Rắn nát mặc dầu tay kẻ nặn\nMà em vẫn giữ tấm lòng son.",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: rắn nát mặc dầu tay kẻ nặn / mà em vẫn giữ tấm lòng son (d.3-4)",
+        "analysis": "Hai vế mặc dầu và mà đặt sự lệ thuộc vào tay kẻ nặn đối lập với ý chí giữ phẩm chất, khẳng định năng lực tự chủ về tinh thần."
+      }
+    ]
+  },
+  {
+    "id": "qua-mit",
+    "title": "Quả mít",
+    "page": 14,
+    "lineCount": 4,
+    "image": "images/qua-mit.png",
+    "lines": [
+      "Thân em như quả mít trên cây,",
+      "Vỏ nó sù sì, múi nó dày.",
+      "Quân tử có yêu thì đóng cọc,",
+      "Xin đừng mân mó nhựa ra tay."
+    ],
+    "annotations": [
+      {
+        "id": 23,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "thân em như quả mít trên cây (d.1)",
+        "quote": "Thân em như quả mít trên cây,",
+        "category": "Ngữ nghĩa",
+        "device": "So sánh",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "154",
+        "explanation": "Dấu hiệu nhận diện: thân em như quả mít trên cây (d.1)",
+        "analysis": "So sánh trực tiếp thân em với quả mít đưa vẻ ngoài của người phụ nữ vào một hình ảnh đời thường, chuẩn bị cho sự đối lập vỏ ngoài và giá trị bên trong."
+      },
+      {
+        "id": 24,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "sù sì (d.2)",
+        "quote": "Vỏ nó sù sì, múi nó dày.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: sù sì (d.2)",
+        "analysis": "Sù sì cụ thể hóa bề mặt thô ráp của quả mít, tạo tương phản với giá trị được gợi từ phần bên trong."
+      },
+      {
+        "id": 25,
+        "line": 3,
+        "lines": [
+          3
+        ],
+        "text": "quân tử",
+        "quote": "Quân tử có yêu thì đóng cọc,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: quân tử",
+        "analysis": "Quân tử mang sắc thái trang trọng, đặt cùng lời nói dân dã tạo sự hóm hỉnh; người được gọi phải tự chứng tỏ thái độ xứng đáng với cách gọi ấy."
+      },
+      {
+        "id": 26,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "mân mó (d.4)",
+        "quote": "Xin đừng mân mó nhựa ra tay.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: mân mó (d.4)",
+        "analysis": "Mân mó gợi hành động sờ nắn thiếu dứt khoát; trong lời nhắc nhở, từ láy làm nổi bật thái độ phê phán sự tò mò thiếu tế nhị."
+      }
+    ]
+  },
+  {
+    "id": "oc-nhoi",
+    "title": "Ốc nhồi",
+    "page": 15,
+    "lineCount": 4,
+    "image": "images/oc-nhoi.png",
+    "lines": [
+      "Bác mẹ sinh ra phận ốc nhồi,",
+      "Đêm ngày lăn lóc đám cỏ hôi.",
+      "Quân tử có thương thì bóc yếm,",
+      "Xin đừng ngó ngoáy lỗ trôn tôi."
+    ],
+    "annotations": [
+      {
+        "id": 27,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "lăn lóc (d.2)",
+        "quote": "Đêm ngày lăn lóc đám cỏ hôi.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: lăn lóc (d.2)",
+        "analysis": "Lăn lóc gợi chuyển động và tình trạng không ổn định, từ hình ảnh ốc nhồi mở liên tưởng đến thân phận bấp bênh."
+      },
+      {
+        "id": 28,
+        "line": 3,
+        "lines": [
+          3
+        ],
+        "text": "quân tử",
+        "quote": "Quân tử có thương thì bóc yếm,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: quân tử",
+        "analysis": "Quân tử tạo sắc thái trang trọng giữa cách diễn đạt bình dân, khiến lời hướng tới người đối thoại mang giọng thử thách, hóm hỉnh."
+      },
+      {
+        "id": 29,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "trôn (d.4)",
+        "quote": "Xin đừng ngó ngoáy lỗ trôn tôi.",
+        "category": "Từ vựng",
+        "device": "Từ thông tục",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "24",
+        "explanation": "Dấu hiệu nhận diện: trôn (d.4)",
+        "analysis": "Trôn là từ mang sắc thái thông tục, gọi thẳng bộ phận của con ốc, tạo sự bất ngờ trong câu kết và tăng sắc thái trào lộng."
+      }
+    ]
+  },
+  {
+    "id": "dong-tien-hoen",
+    "title": "Đồng tiền hoẻn",
+    "page": 16,
+    "lineCount": 4,
+    "image": "images/dong-tien-hoen.png",
+    "lines": [
+      "Cũng lò cũng bễ cũng be than,",
+      "Mở mặt vuông tròn với thế gian,",
+      "Kém cạnh cho nên mang tiếng hoẻn,",
+      "Đủ đồng ắt cũng đáng nên quan."
+    ],
+    "annotations": [
+      {
+        "id": 30,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "cũng lò / cũng bễ / cũng be than (d.1)",
+        "quote": "Cũng lò cũng bễ cũng be than,",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: cũng lò / cũng bễ / cũng be than (d.1)",
+        "analysis": "Ba lần lặp cũng nhấn mạnh sự giống nhau về điều kiện chế tác: lò, bễ và than. Từ chỗ xuất phát giống nhau, những câu sau lại cho thấy giá trị đồng tiền được phân định khác nhau, gợi suy nghĩ về cách xã hội đánh giá con người."
+      },
+      {
+        "id": 31,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "thế gian",
+        "quote": "Mở mặt vuông tròn với thế gian,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: thế gian",
+        "analysis": "Thế gian mở rộng phạm vi từ việc đồng tiền lưu hành sang đời sống xã hội. Cách nói trang trọng đặt cạnh hình ảnh đồng tiền nhỏ bé giúp bài thơ có thêm lớp nghĩa về vị thế của con người."
+      },
+      {
+        "id": 32,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Kém cạnh… mang tiếng hoẻn / Đủ đồng… đáng nên quan (d.3-4)",
+        "quote": "Kém cạnh cho nên mang tiếng hoẻn,\nĐủ đồng ắt cũng đáng nên quan.",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: Kém cạnh… mang tiếng hoẻn / Đủ đồng… đáng nên quan (d.3-4)",
+        "analysis": "Hai câu đối lập kém cạnh với đủ đồng, tiếng hoẻn với đáng nên quan. Từ sự chênh lệch giá trị của đồng tiền, lời thơ gợi cách nhìn trào lộng về vị thế xã hội bị chi phối bởi tiền bạc."
+      }
+    ]
+  },
+  {
+    "id": "cai-quat-i",
+    "title": "Cái quạt (I)",
+    "page": 17,
+    "lineCount": 8,
+    "image": "images/cai-quat-i.png",
+    "lines": [
+      "Mười bảy hay là mười tám đây",
+      "Cho ta yêu dấu chẳng rời tay.",
+      "Mỏng dày chừng ấy, chành ba góc",
+      "Rộng hẹp dường nào, cắm một cay.",
+      "Càng nóng bao nhiêu thời càng mát,",
+      "Yêu đêm chưa phỉ lại yêu ngày.",
+      "Hồng hồng má phấn duyên vì cậy.",
+      "Chúa dấu vua yêu một cái này."
+    ],
+    "annotations": [
+      {
+        "id": 33,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Mỏng dày chừng ấy, chành ba góc / Rộng hẹp dường nào, cắm một cay (d.3-4)",
+        "quote": "Mỏng dày chừng ấy, chành ba góc\nRộng hẹp dường nào, cắm một cay.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Mỏng dày chừng ấy, chành ba góc / Rộng hẹp dường nào, cắm một cay (d.3-4)",
+        "analysis": "Hai câu có kết cấu tương ứng, mở đầu bằng cặp đặc điểm mỏng – dày và rộng – hẹp. Cách tổ chức cân xứng làm nổi bật hình dáng, cấu tạo của chiếc quạt và tạo điều kiện cho những liên tưởng ngoài nghĩa tả vật."
+      },
+      {
+        "id": 34,
+        "line": 5,
+        "lines": [
+          5
+        ],
+        "text": "nóng / mát",
+        "quote": "Càng nóng bao nhiêu thời càng mát,",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: nóng / mát",
+        "analysis": "Nóng và mát trái nghĩa, được đặt trong kết cấu càng… càng… để làm nổi bật công dụng của quạt. Sự phối hợp nghịch chiều giữa hai trạng thái tạo sắc thái dí dỏm."
+      },
+      {
+        "id": 35,
+        "line": 6,
+        "lines": [
+          6
+        ],
+        "text": "yêu… yêu (d.6)",
+        "quote": "Yêu đêm chưa phỉ lại yêu ngày.",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: yêu… yêu (d.6)",
+        "analysis": "Động từ yêu xuất hiện hai lần trong một câu, nhấn mạnh mức độ gắn bó với chiếc quạt. Chưa phỉ cho thấy sự yêu thích chưa thỏa, khiến cách tả đồ vật mang sắc thái tình cảm."
+      },
+      {
+        "id": 36,
+        "line": 6,
+        "lines": [
+          6
+        ],
+        "text": "đêm / ngày",
+        "quote": "Yêu đêm chưa phỉ lại yêu ngày.",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: đêm / ngày",
+        "analysis": "Đêm và ngày bao quát hai khoảng thời gian đối lập, nhấn mạnh sự yêu thích và sử dụng chiếc quạt kéo dài liên tục."
+      },
+      {
+        "id": 37,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "Hồng hồng (d.7)",
+        "quote": "Hồng hồng má phấn duyên vì cậy.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: Hồng hồng (d.7)",
+        "analysis": "Hồng hồng gợi sắc hồng nhẹ, có độ lan tỏa; kết hợp với má phấn, từ láy khiến chiếc quạt được hình dung qua nét đẹp của con người, tạo sắc thái duyên dáng."
+      }
+    ]
+  },
+  {
+    "id": "cai-quat-ii",
+    "title": "Cái quạt (II)",
+    "page": 18,
+    "lineCount": 8,
+    "image": "images/cai-quat-ii.png",
+    "lines": [
+      "Một lỗ xâu xâu mấy cũng vừa,",
+      "Duyên em dính dán tự bao giờ,",
+      "Chành ra ba góc da còn thiếu,",
+      "Khép lại đôi bên thịt vẫn thừa.",
+      "Mát mặt anh hùng khi tắt gió,",
+      "Che đầu quân tử lúc sa mưa.",
+      "Nâng niu ướm hỏi người trong trướng,",
+      "Phì phạch trong lòng đã sướng chưa?"
+    ],
+    "annotations": [
+      {
+        "id": 38,
+        "line": 1,
+        "lines": [
+          1,
+          7,
+          8
+        ],
+        "text": "Nâng niu (d.7); Phì phạch (d.8)",
+        "quote": "Một lỗ xâu xâu mấy cũng vừa,\nNâng niu ướm hỏi người trong trướng,\nPhì phạch trong lòng đã sướng chưa?",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: Nâng niu (d.7); Phì phạch (d.8)",
+        "analysis": "Nâng niu gợi cách cầm giữ trân trọng; phì phạch mô phỏng nhịp vận động và âm hưởng khi quạt. Hai từ đặt gần nhau kết hợp sắc thái tình cảm với cảm giác cụ thể, làm lời hỏi cuối thêm tinh nghịch."
+      },
+      {
+        "id": 39,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "chành ra/khép lại; thiếu/thừa (d.3-4)",
+        "quote": "Chành ra ba góc da còn thiếu,\nKhép lại đôi bên thịt vẫn thừa.",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: chành ra/khép lại; thiếu/thừa (d.3-4)",
+        "analysis": "Chành ra đối lập khép lại, thiếu đối lập thừa. Hai cặp đối lập mô tả trạng thái biến đổi của chiếc quạt khi mở và gấp, tạo nghịch lí hóm hỉnh và mở ra khả năng liên tưởng nhiều nghĩa."
+      },
+      {
+        "id": 40,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Mát mặt anh hùng khi tắt gió / Che đầu quân tử lúc sa mưa (d.5-6)",
+        "quote": "Mát mặt anh hùng khi tắt gió,\nChe đầu quân tử lúc sa mưa.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Mát mặt anh hùng khi tắt gió / Che đầu quân tử lúc sa mưa (d.5-6)",
+        "analysis": "Hai câu song hành về chức năng của quạt: làm mát khi thiếu gió và che đầu khi gặp mưa. Anh hùng và quân tử ở vị trí tương ứng làm nổi bật sự lệ thuộc của những người được gọi bằng danh xưng trang trọng vào một vật dụng bình thường."
+      },
+      {
+        "id": 41,
+        "line": 5,
+        "lines": [
+          5
+        ],
+        "text": "anh hùng",
+        "quote": "Mát mặt anh hùng khi tắt gió,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: anh hùng",
+        "analysis": "Anh hùng mang sắc thái tôn xưng. Đặt danh xưng ấy trong tình huống tắt gió, chiếc quạt trở thành vật đem lại sự dễ chịu cho người có vị thế cao, tạo giọng đùa nhẹ nhàng."
+      },
+      {
+        "id": 42,
+        "line": 6,
+        "lines": [
+          6
+        ],
+        "text": "quân tử",
+        "quote": "Che đầu quân tử lúc sa mưa.",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: quân tử",
+        "analysis": "Quân tử gợi mẫu người có phẩm hạnh trong hệ giá trị truyền thống. Sự xuất hiện bên anh hùng và trong tình huống sa mưa đưa danh xưng trang trọng vào sinh hoạt đời thường, góp phần tạo sắc thái trào lộng."
+      }
+    ]
+  },
+  {
+    "id": "trong-thung",
+    "title": "Trống thủng",
+    "page": 19,
+    "lineCount": 8,
+    "image": "images/trong-thung.png",
+    "lines": [
+      "Của em bưng bít vẫn bùi ngùi,",
+      "Nó thủng vì chưng kẻ nặng dùi.",
+      "Ngày vắng đập tung dăm bảy chiếc,",
+      "Đêm thanh đánh lộn một đôi hồi.",
+      "Khi giang thẳng cánh bù khi cúi,",
+      "Chiến đứng không thôi lại chiến ngồi.",
+      "Nhắn nhủ ai về thương lấy với,",
+      "Thịt da ai cũng thế mà thôi."
+    ],
+    "annotations": [
+      {
+        "id": 43,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "bùi ngùi (d.1)",
+        "quote": "Của em bưng bít vẫn bùi ngùi,",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: bùi ngùi (d.1)",
+        "analysis": "Bùi ngùi biểu thị nỗi xúc động pha buồn thương. Gắn cảm xúc ấy với chiếc trống thủng và lời xưng em, câu thơ mở khả năng liên tưởng đến một thân phận từng chịu tổn thương."
+      },
+      {
+        "id": 44,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Ngày vắng đập tung dăm bảy chiếc / Đêm thanh đánh lộn một đôi hồi (d.3-4)",
+        "quote": "Ngày vắng đập tung dăm bảy chiếc,\nĐêm thanh đánh lộn một đôi hồi.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Ngày vắng đập tung dăm bảy chiếc / Đêm thanh đánh lộn một đôi hồi (d.3-4)",
+        "analysis": "Hai câu tương ứng về thời gian, động tác và lượng nhịp đánh: ngày vắng – đêm thanh, đập – đánh, dăm bảy chiếc – một đôi hồi. Cấu trúc song hành làm nổi bật sự lặp lại của tác động lên chiếc trống."
+      },
+      {
+        "id": 45,
+        "line": 5,
+        "lines": [
+          5
+        ],
+        "text": "khi giang / khi cúi (d.5)",
+        "quote": "Khi giang thẳng cánh bù khi cúi,",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: khi giang / khi cúi (d.5)",
+        "analysis": "Lặp khi đánh dấu các thời điểm và tư thế khác nhau của người đánh trống. Sự thay đổi động tác diễn ra trong một cấu trúc lặp, tạo cảm giác liên tục."
+      },
+      {
+        "id": 46,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Khi giang thẳng cánh bù khi cúi / Chiến đứng không thôi lại chiến ngồi (d.5-6)",
+        "quote": "Khi giang thẳng cánh bù khi cúi,\nChiến đứng không thôi lại chiến ngồi.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Khi giang thẳng cánh bù khi cúi / Chiến đứng không thôi lại chiến ngồi (d.5-6)",
+        "analysis": "Hai câu cùng triển khai các cặp tư thế và động tác, tạo nhịp dồn dập, diễn tả sự thay đổi liên tục của cách đánh trống và chuẩn bị cho lời kêu gọi cảm thông cuối bài."
+      },
+      {
+        "id": 47,
+        "line": 6,
+        "lines": [
+          6
+        ],
+        "text": "Chiến đứng / chiến ngồi (d.6)",
+        "quote": "Chiến đứng không thôi lại chiến ngồi.",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: Chiến đứng / chiến ngồi (d.6)",
+        "analysis": "Lặp chiến ở hai vế nhấn mạnh hành động tiếp diễn qua các tư thế đứng và ngồi; cụm không thôi lại càng tăng cảm giác dai dẳng."
+      },
+      {
+        "id": 48,
+        "line": 6,
+        "lines": [
+          6
+        ],
+        "text": "chiến đứng / chiến ngồi (d.6)",
+        "quote": "Chiến đứng không thôi lại chiến ngồi.",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: chiến đứng / chiến ngồi (d.6)",
+        "analysis": "Đứng và ngồi là hai tư thế đối lập, đặt trong cùng một hành động chiến. Sự tương phản làm nổi bật tính liên tục của tác động bất kể sự thay đổi tư thế."
+      }
+    ]
+  },
+  {
+    "id": "mieng-trau",
+    "title": "Miếng trầu",
+    "page": 20,
+    "lineCount": 4,
+    "image": "images/mieng-trau.png",
+    "lines": [
+      "Quả cau nho nhỏ miếng trầu hôi",
+      "Này của Xuân Hương mới quệt rồi",
+      "Có phải duyên nhau thì thắm lại",
+      "Đừng xanh như lá bạc như vôi!"
+    ],
+    "annotations": [
+      {
+        "id": 49,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "nho nhỏ (d.1)",
+        "quote": "Quả cau nho nhỏ miếng trầu hôi",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: nho nhỏ (d.1)",
+        "analysis": "Nho nhỏ gợi kích thước khiêm nhường và sắc thái gần gũi của quả cau. Hình ảnh lễ vật giản dị chuẩn bị cho lời mời trầu mang tính cá nhân ở câu sau."
+      },
+      {
+        "id": 50,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "xanh như lá; bạc như vôi (d.4)",
+        "quote": "Đừng xanh như lá bạc như vôi!",
+        "category": "Ngữ nghĩa",
+        "device": "So sánh",
+        "classification": "Biện pháp tu từ",
+        "count": 2,
+        "reference": "154",
+        "explanation": "Dấu hiệu nhận diện: xanh như lá; bạc như vôi (d.4)",
+        "analysis": "Hai phép so sánh dựa trên màu xanh của lá trầu và màu bạc trắng của vôi. Trong lời đừng, xanh và bạc còn gợi sự thiếu gắn bó, bạc tình, đối lập với thắm ở câu trước; cách nói gửi gắm mong muốn về tình duyên chân thành."
+      }
+    ]
+  },
+  {
+    "id": "tat-nuoc",
+    "title": "Tát nước",
+    "page": 21,
+    "lineCount": 8,
+    "image": "images/tat-nuoc.png",
+    "lines": [
+      "Đang cơn nắng cực chửa mưa tè",
+      "Rủ chị em ra tát nước khe.",
+      "Lẽo đẽo chiếc gầu ba góc chụm,",
+      "Lênh đênh một ruộng bốn bờ be,",
+      "Xì xòm đáy nước mình nghiêng ngửa,",
+      "Nhấp nhổm bên ghềnh đít vắt ve.",
+      "Ham việc làm ăn quên cả mệt,",
+      "Dạng hang một lúc đã đầy phè."
+    ],
+    "annotations": [
+      {
+        "id": 51,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Lẽo đẽo chiếc gầu (d.3); Lênh đênh một ruộng (d.4)",
+        "quote": "Lẽo đẽo chiếc gầu ba góc chụm,\nLênh đênh một ruộng bốn bờ be,",
+        "category": "Cú pháp",
+        "device": "Đảo ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "111",
+        "explanation": "Dấu hiệu nhận diện: Lẽo đẽo chiếc gầu (d.3); Lênh đênh một ruộng (d.4)"
+      },
+      {
+        "id": 52,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Lẽo đẽo chiếc gầu ba góc chụm / Lênh đênh một ruộng bốn bờ be (d.3-4)",
+        "quote": "Lẽo đẽo chiếc gầu ba góc chụm,\nLênh đênh một ruộng bốn bờ be,",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Lẽo đẽo chiếc gầu ba góc chụm / Lênh đênh một ruộng bốn bờ be (d.3-4)"
+      },
+      {
+        "id": 53,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "lẽo đẽo (d.3); lênh đênh (d.4)",
+        "quote": "Lẽo đẽo chiếc gầu ba góc chụm,\nLênh đênh một ruộng bốn bờ be,",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: lẽo đẽo (d.3); lênh đênh (d.4)"
+      },
+      {
+        "id": 54,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Xì xòm đáy nước mình nghiêng ngửa / Nhấp nhổm bên ghềnh đít vắt ve (d.5-6)",
+        "quote": "Xì xòm đáy nước mình nghiêng ngửa,\nNhấp nhổm bên ghềnh đít vắt ve.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Xì xòm đáy nước mình nghiêng ngửa / Nhấp nhổm bên ghềnh đít vắt ve (d.5-6)"
+      },
+      {
+        "id": 55,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "xì xòm (d.5); nhấp nhổm (d.6)",
+        "quote": "Xì xòm đáy nước mình nghiêng ngửa,\nNhấp nhổm bên ghềnh đít vắt ve.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: xì xòm (d.5); nhấp nhổm (d.6)"
+      },
+      {
+        "id": 56,
+        "line": 6,
+        "lines": [
+          6
+        ],
+        "text": "đít (d.6)",
+        "quote": "Nhấp nhổm bên ghềnh đít vắt ve.",
+        "category": "Từ vựng",
+        "device": "Từ thông tục",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "24",
+        "explanation": "Dấu hiệu nhận diện: đít (d.6)"
+      },
+      {
+        "id": 57,
+        "line": 8,
+        "lines": [
+          8
+        ],
+        "text": "đầy phè",
+        "quote": "Dạng hang một lúc đã đầy phè.",
+        "category": "Từ vựng",
+        "device": "Từ hội thoại",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "22",
+        "explanation": "Dấu hiệu nhận diện: đầy phè"
+      },
+      {
+        "id": 58,
+        "line": 5,
+        "lines": [
+          5
+        ],
+        "text": "Xì xòm",
+        "quote": "Xì xòm đáy nước mình nghiêng ngửa,",
+        "category": "Ngữ âm",
+        "device": "Tượng thanh",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "226",
+        "explanation": "Dấu hiệu nhận diện: Xì xòm"
+      }
+    ]
+  },
+  {
+    "id": "det-cui",
+    "title": "Dệt cửi",
+    "page": 22,
+    "lineCount": 8,
+    "image": "images/det-cui.png",
+    "lines": [
+      "Thắp ngọn đèn lên thấy trắng phau,",
+      "Con cò mấp máy suốt đêm thâu.",
+      "Hai chân đạp xuống năng năng nhấc,",
+      "Một suốt đâm ngang thích thích mau.",
+      "Rộng hẹp nhỏ to vừa vặn cả,",
+      "Ngắn dài khuôn khổ cũng như nhau.",
+      "Cô nào muốn tốt ngâm cho kỹ",
+      "Chờ đến ba thu mới dãi màu."
+    ],
+    "annotations": [
+      {
+        "id": 59,
+        "line": 2,
+        "lines": [
+          2,
+          5
+        ],
+        "text": "mấp máy (d.2)\nvừa vặn (d.5)",
+        "quote": "Con cò mấp máy suốt đêm thâu.\nRộng hẹp nhỏ to vừa vặn cả,",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: mấp máy (d.2)\nvừa vặn (d.5)"
+      },
+      {
+        "id": 60,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "năng năng (d.3); thích thích (d.4)",
+        "quote": "Hai chân đạp xuống năng năng nhấc,\nMột suốt đâm ngang thích thích mau.",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: năng năng (d.3); thích thích (d.4)"
+      },
+      {
+        "id": 61,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Hai chân đạp xuống năng năng nhấc / Một suốt đâm ngang thích thích mau (d.3-4)",
+        "quote": "Hai chân đạp xuống năng năng nhấc,\nMột suốt đâm ngang thích thích mau.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Hai chân đạp xuống năng năng nhấc / Một suốt đâm ngang thích thích mau (d.3-4)"
+      },
+      {
+        "id": 62,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "rộng, hẹp, nhỏ, to, ngắn, dài (d.5-6)",
+        "quote": "Rộng hẹp nhỏ to vừa vặn cả,\nNgắn dài khuôn khổ cũng như nhau.",
+        "category": "Cú pháp",
+        "device": "Liệt kê",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "96",
+        "explanation": "Dấu hiệu nhận diện: rộng, hẹp, nhỏ, to, ngắn, dài (d.5-6)"
+      },
+      {
+        "id": 63,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "rộng/hẹp, nhỏ/to, ngắn/dài (d.5-6)",
+        "quote": "Rộng hẹp nhỏ to vừa vặn cả,\nNgắn dài khuôn khổ cũng như nhau.",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: rộng/hẹp, nhỏ/to, ngắn/dài (d.5-6)"
+      }
+    ]
+  },
+  {
+    "id": "thieu-nu-ngu-ngay",
+    "title": "Thiếu nữ ngủ ngày",
+    "page": 23,
+    "lineCount": 8,
+    "image": "images/thieu-nu-ngu-ngay.png",
+    "lines": [
+      "Mùa hè hây hẩy gió nồm đông",
+      "Thiếu nữ nằm chơi quá giấc nồng.",
+      "Lược trúc lỏng cài trên mái tóc,",
+      "Yếm đào trễ xuống dưới nương long.",
+      "Đôi gò Bồng Đảo sương còn ngậm,",
+      "Một lạch Đào Nguyên suối chưa thông",
+      "Quân tử dùng dằng đi chẳng dứt,",
+      "Đi thì cũng dở ở không xong."
+    ],
+    "annotations": [
+      {
+        "id": 64,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "hây hẩy (d.1)",
+        "quote": "Mùa hè hây hẩy gió nồm đông",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: hây hẩy (d.1)"
+      },
+      {
+        "id": 65,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "Thiếu nữ",
+        "quote": "Thiếu nữ nằm chơi quá giấc nồng.",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: Thiếu nữ"
+      },
+      {
+        "id": 66,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Lược trúc lỏng cài trên mái tóc / Yếm đào trễ xuống dưới nương long (d.3-4)",
+        "quote": "Lược trúc lỏng cài trên mái tóc,\nYếm đào trễ xuống dưới nương long.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Lược trúc lỏng cài trên mái tóc / Yếm đào trễ xuống dưới nương long (d.3-4)"
+      },
+      {
+        "id": 67,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "đôi gò Bồng Đảo (d.5); một lạch Đào Nguyên (d.6)",
+        "quote": "Đôi gò Bồng Đảo sương còn ngậm,\nMột lạch Đào Nguyên suối chưa thông",
+        "category": "Ngữ nghĩa",
+        "device": "Ẩn dụ",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "52",
+        "explanation": "Dấu hiệu nhận diện: đôi gò Bồng Đảo (d.5); một lạch Đào Nguyên (d.6)"
+      },
+      {
+        "id": 68,
+        "line": 7,
+        "lines": [
+          7,
+          8
+        ],
+        "text": "đi chẳng dứt / đi thì cũng dở ở không xong (d.7-8)",
+        "quote": "Quân tử dùng dằng đi chẳng dứt,\nĐi thì cũng dở ở không xong.",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: đi chẳng dứt / đi thì cũng dở ở không xong (d.7-8)"
+      },
+      {
+        "id": 69,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "Quân tử",
+        "quote": "Quân tử dùng dằng đi chẳng dứt,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: Quân tử"
+      },
+      {
+        "id": 70,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "dùng dằng (d.7)",
+        "quote": "Quân tử dùng dằng đi chẳng dứt,",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: dùng dằng (d.7)"
+      }
+    ]
+  },
+  {
+    "id": "danh-du",
+    "title": "Đánh đu",
+    "page": 24,
+    "lineCount": 8,
+    "image": "images/danh-du.png",
+    "lines": [
+      "Bốn cột khen ai khéo khéo trồng,",
+      "Người thì lên đánh kẻ ngồi trông.",
+      "Trai đu gối hạc khom khom cật",
+      "Gái uốn lưng cong ngửa ngửa lòng",
+      "Bốn mảnh quần hồng bay phấp phới,",
+      "Hai hàng chân ngọc duỗi song song.",
+      "Chơi xuân có biết xuân chăng tá.",
+      "Cọc nhổ đi rồi, lỗ bỏ không!"
+    ],
+    "annotations": [
+      {
+        "id": 71,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "khéo khéo (d.1)",
+        "quote": "Bốn cột khen ai khéo khéo trồng,",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: khéo khéo (d.1)"
+      },
+      {
+        "id": 72,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "người thì lên đánh / kẻ ngồi trông (d.2)",
+        "quote": "Người thì lên đánh kẻ ngồi trông.",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: người thì lên đánh / kẻ ngồi trông (d.2)"
+      },
+      {
+        "id": 73,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Trai đu gối hạc… / Gái uốn lưng cong… (d.3-4)",
+        "quote": "Trai đu gối hạc khom khom cật\nGái uốn lưng cong ngửa ngửa lòng",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Trai đu gối hạc… / Gái uốn lưng cong… (d.3-4)"
+      },
+      {
+        "id": 74,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "khom khom (d.3)\nngửa ngửa (d.4)",
+        "quote": "Trai đu gối hạc khom khom cật\nGái uốn lưng cong ngửa ngửa lòng",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: khom khom (d.3)\nngửa ngửa (d.4)"
+      },
+      {
+        "id": 75,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Bốn mảnh quần hồng bay phấp phới / Hai hàng chân ngọc duỗi song song (d.5-6)",
+        "quote": "Bốn mảnh quần hồng bay phấp phới,\nHai hàng chân ngọc duỗi song song.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Bốn mảnh quần hồng bay phấp phới / Hai hàng chân ngọc duỗi song song (d.5-6)"
+      },
+      {
+        "id": 76,
+        "line": 5,
+        "lines": [
+          5
+        ],
+        "text": "phấp phới (d.5)",
+        "quote": "Bốn mảnh quần hồng bay phấp phới,",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: phấp phới (d.5)"
+      }
+    ]
+  },
+  {
+    "id": "lu-ngan-ngo",
+    "title": "Lũ ngẩn ngơ",
+    "page": 25,
+    "lineCount": 4,
+    "image": "images/lu-ngan-ngo.png",
+    "lines": [
+      "Khéo khéo đi đâu lũ ngẩn ngơ?",
+      "Lại đây cho chị dạy làm thơ,",
+      "Ong non ngứa nọc châm hoa rữa",
+      "Dê cỏn buồn sừng húc dậu thưa."
+    ],
+    "annotations": [
+      {
+        "id": 77,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "Khéo khéo đi đâu lũ ngẩn ngơ? (d.1)",
+        "quote": "Khéo khéo đi đâu lũ ngẩn ngơ?",
+        "category": "Cú pháp",
+        "device": "Câu hỏi tu từ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "194-195",
+        "explanation": "Dấu hiệu nhận diện: Khéo khéo đi đâu lũ ngẩn ngơ? (d.1)"
+      },
+      {
+        "id": 78,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "Khéo khéo (d.1)",
+        "quote": "Khéo khéo đi đâu lũ ngẩn ngơ?",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: Khéo khéo (d.1)"
+      },
+      {
+        "id": 79,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "ngẩn ngơ (d.1)",
+        "quote": "Khéo khéo đi đâu lũ ngẩn ngơ?",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: ngẩn ngơ (d.1)"
+      },
+      {
+        "id": 80,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Ong non… châm hoa rữa (d.3); Dê cỏn… húc dậu thưa (d.4)",
+        "quote": "Ong non ngứa nọc châm hoa rữa\nDê cỏn buồn sừng húc dậu thưa.",
+        "category": "Ngữ nghĩa",
+        "device": "Ẩn dụ",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "52",
+        "explanation": "Dấu hiệu nhận diện: Ong non… châm hoa rữa (d.3); Dê cỏn… húc dậu thưa (d.4)"
+      },
+      {
+        "id": 81,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Ong non ngứa nọc châm hoa rữa / Dê cỏn buồn sừng húc dậu thưa (d.3-4)",
+        "quote": "Ong non ngứa nọc châm hoa rữa\nDê cỏn buồn sừng húc dậu thưa.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Ong non ngứa nọc châm hoa rữa / Dê cỏn buồn sừng húc dậu thưa (d.3-4)"
+      }
+    ]
+  },
+  {
+    "id": "phuong-loi-toi",
+    "title": "Phường lòi tói",
+    "page": 26,
+    "lineCount": 4,
+    "image": "images/phuong-loi-toi.png",
+    "lines": [
+      "Dắt díu nhau lên đến cửa thiền,",
+      "Cũng đòi học nói nói không nên.",
+      "Ai về nhắn bảo phường lòi tói,",
+      "Muốn sống đem vôi quét trả đền!"
+    ],
+    "annotations": [
+      {
+        "id": 82,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "thiền",
+        "quote": "Dắt díu nhau lên đến cửa thiền,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: thiền"
+      },
+      {
+        "id": 83,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "Dắt díu (d.1)",
+        "quote": "Dắt díu nhau lên đến cửa thiền,",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: Dắt díu (d.1)"
+      },
+      {
+        "id": 84,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "học nói / nói không nên (d.2)",
+        "quote": "Cũng đòi học nói nói không nên.",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: học nói / nói không nên (d.2)"
+      },
+      {
+        "id": 85,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "phường lòi tói (d.3)",
+        "quote": "Ai về nhắn bảo phường lòi tói,\nMuốn sống đem vôi quét trả đền!",
+        "category": "Từ vựng",
+        "device": "Từ thông tục",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "24",
+        "explanation": "Dấu hiệu nhận diện: phường lòi tói (d.3)"
+      }
+    ]
+  },
+  {
+    "id": "xuong-hoa-voi-chieu-ho-xuong-i",
+    "title": "Xướng họa với Chiêu Hổ - Xướng (I)",
+    "page": 27,
+    "lineCount": 4,
+    "image": "images/xuong-hoa-voi-chieu-ho-xuong-i.png",
+    "lines": [
+      "Anh đồ tỉnh, anh đồ say,",
+      "Sao anh ghẹo nguyệt giữa ban ngày?",
+      "Này này chị bảo cho mà biết.",
+      "Chốn ấy hang hùm chớ mó tay."
+    ],
+    "annotations": [
+      {
+        "id": 86,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "anh đồ / anh đồ",
+        "quote": "Anh đồ tỉnh, anh đồ say,",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: anh đồ / anh đồ"
+      },
+      {
+        "id": 87,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "anh đồ tỉnh / anh đồ say (d.1)",
+        "quote": "Anh đồ tỉnh, anh đồ say,",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: anh đồ tỉnh / anh đồ say (d.1)"
+      },
+      {
+        "id": 88,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "Sao anh ghẹo nguyệt giữa ban ngày? (d.2)",
+        "quote": "Sao anh ghẹo nguyệt giữa ban ngày?",
+        "category": "Cú pháp",
+        "device": "Câu hỏi tu từ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "194-195",
+        "explanation": "Dấu hiệu nhận diện: Sao anh ghẹo nguyệt giữa ban ngày? (d.2)"
+      },
+      {
+        "id": 89,
+        "line": 3,
+        "lines": [
+          3
+        ],
+        "text": "Này này (d.3)",
+        "quote": "Này này chị bảo cho mà biết.",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: Này này (d.3)"
+      }
+    ]
+  },
+  {
+    "id": "xuong-hoa-voi-chieu-ho-xuong-ii",
+    "title": "Xướng họa với Chiêu Hổ - Xướng (II)",
+    "page": 28,
+    "lineCount": 4,
+    "image": "images/xuong-hoa-voi-chieu-ho-xuong-ii.png",
+    "lines": [
+      "Sao rằng năm lại có ba?",
+      "Trách người quân tử hẹn sai ra.",
+      "Bao giờ thong thả lên chơi nguyệt,",
+      "Nhớ hái cho xin nắm lá đa"
+    ],
+    "annotations": [
+      {
+        "id": 90,
+        "line": 1,
+        "lines": [
+          1,
+          2
+        ],
+        "text": "Sao rằng năm lại có ba? (d.1)",
+        "quote": "Sao rằng năm lại có ba?\nTrách người quân tử hẹn sai ra.",
+        "category": "Cú pháp",
+        "device": "Câu hỏi tu từ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "194-195",
+        "explanation": "Dấu hiệu nhận diện: Sao rằng năm lại có ba? (d.1)"
+      },
+      {
+        "id": 91,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "quân tử",
+        "quote": "Trách người quân tử hẹn sai ra.",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: quân tử"
+      },
+      {
+        "id": 92,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "chơi nguyệt… nắm lá đa (d.3-4)",
+        "quote": "Bao giờ thong thả lên chơi nguyệt,\nNhớ hái cho xin nắm lá đa",
+        "category": "Ngữ nghĩa",
+        "device": "Dẫn ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "77-78",
+        "explanation": "Dấu hiệu nhận diện: chơi nguyệt… nắm lá đa (d.3-4)"
+      },
+      {
+        "id": 93,
+        "line": 3,
+        "lines": [
+          3
+        ],
+        "text": "thong thả (d.3)",
+        "quote": "Bao giờ thong thả lên chơi nguyệt,",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: thong thả (d.3)"
+      }
+    ]
+  },
+  {
+    "id": "xuong-hoa-voi-chieu-ho-xuong-iii",
+    "title": "Xướng họa với Chiêu Hổ - Xướng (III)",
+    "page": 29,
+    "lineCount": 4,
+    "image": "images/xuong-hoa-voi-chieu-ho-xuong-iii.png",
+    "lines": [
+      "Những bấy lâu nay luống nhắn nhe.",
+      "Nhắn nhe toan những sự gùn ghè",
+      "Gùn ghè nhưng vẫn còn chưa dám",
+      "Chưa dám cho nên phải rụt rè."
+    ],
+    "annotations": [
+      {
+        "id": 94,
+        "line": 1,
+        "lines": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "text": "nhắn nhe → gùn ghè → chưa dám (d.1-4)",
+        "quote": "Những bấy lâu nay luống nhắn nhe.\nNhắn nhe toan những sự gùn ghè\nGùn ghè nhưng vẫn còn chưa dám\nChưa dám cho nên phải rụt rè.",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: nhắn nhe → gùn ghè → chưa dám (d.1-4)"
+      },
+      {
+        "id": 95,
+        "line": 1,
+        "lines": [
+          1,
+          2
+        ],
+        "text": "nhắn nhe (d.1); Nhắn nhe (d.2)",
+        "quote": "Những bấy lâu nay luống nhắn nhe.\nNhắn nhe toan những sự gùn ghè",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: nhắn nhe (d.1); Nhắn nhe (d.2)"
+      },
+      {
+        "id": 96,
+        "line": 2,
+        "lines": [
+          2,
+          3,
+          4
+        ],
+        "text": "gùn ghè (d.2); gùn ghè (d.3); rụt rè (d.4)",
+        "quote": "Nhắn nhe toan những sự gùn ghè\nGùn ghè nhưng vẫn còn chưa dám\nChưa dám cho nên phải rụt rè.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 3,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: gùn ghè (d.2); gùn ghè (d.3); rụt rè (d.4)"
+      }
+    ]
+  },
+  {
+    "id": "khong-chong-ma-chua",
+    "title": "Không chồng mà chửa",
+    "page": 30,
+    "lineCount": 8,
+    "image": "images/khong-chong-ma-chua.png",
+    "lines": [
+      "Cả nể cho nên hóa dở dang,",
+      "Nỗi niềm chàng có biết chăng chàng.",
+      "Duyên thiên chưa thấy nhô đầu dọc,",
+      "Phận liễu sao đà nảy nét ngang.",
+      "Cái nghĩa trăm năm chàng nhớ chửa?",
+      "Mảnh tình một khối thiếp xin mang.",
+      "Quản bao miệng thế lời chênh lệch,",
+      "Không có, nhưng mà có, mới ngoan!"
+    ],
+    "annotations": [
+      {
+        "id": 97,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "dở dang (d.1)",
+        "quote": "Cả nể cho nên hóa dở dang,",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: dở dang (d.1)"
+      },
+      {
+        "id": 98,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "thiên + nét dọc → phu; liễu + nét ngang → tử (d.3-4)",
+        "quote": "Duyên thiên chưa thấy nhô đầu dọc,\nPhận liễu sao đà nảy nét ngang.",
+        "category": "Ngữ nghĩa",
+        "device": "Lộng ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 2,
+        "reference": "176-179",
+        "explanation": "Dấu hiệu nhận diện: thiên + nét dọc → phu; liễu + nét ngang → tử (d.3-4)"
+      },
+      {
+        "id": 99,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Duyên thiên chưa thấy nhô đầu dọc / Phận liễu sao đà nảy nét ngang (d.3-4)",
+        "quote": "Duyên thiên chưa thấy nhô đầu dọc,\nPhận liễu sao đà nảy nét ngang.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Duyên thiên chưa thấy nhô đầu dọc / Phận liễu sao đà nảy nét ngang (d.3-4)"
+      },
+      {
+        "id": 100,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Cái nghĩa trăm năm chàng nhớ chửa / Mảnh tình một khối thiếp xin mang (d.5-6)",
+        "quote": "Cái nghĩa trăm năm chàng nhớ chửa?\nMảnh tình một khối thiếp xin mang.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Cái nghĩa trăm năm chàng nhớ chửa / Mảnh tình một khối thiếp xin mang (d.5-6)"
+      },
+      {
+        "id": 101,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "miệng thế (d.7)",
+        "quote": "Quản bao miệng thế lời chênh lệch,",
+        "category": "Ngữ nghĩa",
+        "device": "Hoán dụ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "66",
+        "explanation": "Dấu hiệu nhận diện: miệng thế (d.7)"
+      },
+      {
+        "id": 102,
+        "line": 7,
+        "lines": [
+          7,
+          8
+        ],
+        "text": "Không có, nhưng mà có (d.8)",
+        "quote": "Quản bao miệng thế lời chênh lệch,\nKhông có, nhưng mà có, mới ngoan!",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: Không có, nhưng mà có (d.8)"
+      }
+    ]
+  },
+  {
+    "id": "do-nguoi-dan-ba-khoc-chong",
+    "title": "Dỗ người đàn bà khóc chồng",
+    "page": 31,
+    "lineCount": 4,
+    "image": "images/do-nguoi-dan-ba-khoc-chong.png",
+    "lines": [
+      "Văng vẳng tai nghe tiếng khóc chồng",
+      "Nín đi kẻo thẹn với non sông.",
+      "Ai về nhắn nhủ đàn em bé,",
+      "Xấu máu thì khem miếng đỉnh chung."
+    ],
+    "annotations": [
+      {
+        "id": 103,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "văng vẳng (d.1)",
+        "quote": "Văng vẳng tai nghe tiếng khóc chồng",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: văng vẳng (d.1)"
+      },
+      {
+        "id": 104,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "đỉnh chung",
+        "quote": "Xấu máu thì khem miếng đỉnh chung.",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: đỉnh chung"
+      }
+    ]
+  },
+  {
+    "id": "bon-ba-lang-khoc-chong",
+    "title": "Bỡn bà lang khóc chồng",
+    "page": 32,
+    "lineCount": 8,
+    "image": "images/bon-ba-lang-khoc-chong.png",
+    "lines": [
+      "Văng vẳng tai nghe tiếng khóc gì",
+      "Thương chồng nên khóc tỉ tì ti.",
+      "Ngọt bùi thiếp nhớ mùi cam thảo",
+      "Cay đắng chàng ơi vị quế chi",
+      "Thạch nhũ, trần bì sao để lại,",
+      "Quy thân, liên nhục tấm mang đi.",
+      "Dao cầu thiếp biết trao ai nhỉ?",
+      "Sinh ký chàng ơi! Tử tắc quy."
+    ],
+    "annotations": [
+      {
+        "id": 105,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "Văng vẳng (d.1)",
+        "quote": "Văng vẳng tai nghe tiếng khóc gì",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: Văng vẳng (d.1)"
+      },
+      {
+        "id": 106,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "tỉ tì ti (d.2)",
+        "quote": "Thương chồng nên khóc tỉ tì ti.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: tỉ tì ti (d.2)"
+      },
+      {
+        "id": 107,
+        "line": 3,
+        "lines": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "text": "cam thảo, quế chi, thạch nhũ, trần bì, quy thân, liên nhục, dao cầu (d.3-7)",
+        "quote": "Ngọt bùi thiếp nhớ mùi cam thảo\nCay đắng chàng ơi vị quế chi\nThạch nhũ, trần bì sao để lại,\nQuy thân, liên nhục tấm mang đi.",
+        "category": "Ngữ nghĩa",
+        "device": "Lộng ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "176-179",
+        "explanation": "Dấu hiệu nhận diện: cam thảo, quế chi, thạch nhũ, trần bì, quy thân, liên nhục, dao cầu (d.3-7)"
+      },
+      {
+        "id": 108,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Ngọt bùi / Cay đắng",
+        "quote": "Ngọt bùi thiếp nhớ mùi cam thảo\nCay đắng chàng ơi vị quế chi",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: Ngọt bùi / Cay đắng"
+      },
+      {
+        "id": 109,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Ngọt bùi thiếp nhớ mùi cam thảo / Cay đắng chàng ơi vị quế chi (d.3-4)",
+        "quote": "Ngọt bùi thiếp nhớ mùi cam thảo\nCay đắng chàng ơi vị quế chi",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Ngọt bùi thiếp nhớ mùi cam thảo / Cay đắng chàng ơi vị quế chi (d.3-4)"
+      },
+      {
+        "id": 110,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Thạch nhũ, trần bì sao để lại / Quy thân, liên nhục tấm mang đi (d.5-6)",
+        "quote": "Thạch nhũ, trần bì sao để lại,\nQuy thân, liên nhục tấm mang đi.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Thạch nhũ, trần bì sao để lại / Quy thân, liên nhục tấm mang đi (d.5-6)"
+      },
+      {
+        "id": 111,
+        "line": 8,
+        "lines": [
+          8
+        ],
+        "text": "Sinh ký / Tử tắc quy (d.8)",
+        "quote": "Sinh ký chàng ơi! Tử tắc quy.",
+        "category": "Ngữ nghĩa",
+        "device": "Dẫn ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "77-78",
+        "explanation": "Dấu hiệu nhận diện: Sinh ký / Tử tắc quy (d.8)"
+      },
+      {
+        "id": 112,
+        "line": 8,
+        "lines": [
+          8
+        ],
+        "text": "Sinh ký; Tử tắc quy",
+        "quote": "Sinh ký chàng ơi! Tử tắc quy.",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: Sinh ký; Tử tắc quy"
+      },
+      {
+        "id": 113,
+        "line": 1,
+        "lines": [
+          1,
+          2
+        ],
+        "text": "tỉ tì ti",
+        "quote": "Văng vẳng tai nghe tiếng khóc gì\nThương chồng nên khóc tỉ tì ti.",
+        "category": "Ngữ âm",
+        "device": "Tượng thanh",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "226",
+        "explanation": "Dấu hiệu nhận diện: tỉ tì ti"
+      }
+    ]
+  },
+  {
+    "id": "cai-no-chong-con",
+    "title": "Cái nợ chồng con",
+    "page": 33,
+    "lineCount": 8,
+    "image": "images/cai-no-chong-con.png",
+    "lines": [
+      "Hỡi chị em ơi có biết không?",
+      "Một bên con khóc một bên chồng.",
+      "Bố cu lổm ngổm bò trên bụng,",
+      "Thằng bé hu hơ khóc dưới hông.",
+      "Tất cả những là thu với vén,",
+      "Vội vàng nào những bống cùng bông",
+      "Chồng con cái nợ là như thế,",
+      "Hỡi chị em ơi có biết không?"
+    ],
+    "annotations": [
+      {
+        "id": 114,
+        "line": 1,
+        "lines": [
+          1,
+          8
+        ],
+        "text": "Hỡi chị em ơi có biết không? (d.1,8)",
+        "quote": "Hỡi chị em ơi có biết không?\nHỡi chị em ơi có biết không?",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: Hỡi chị em ơi có biết không? (d.1,8)"
+      },
+      {
+        "id": 115,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "Một bên con khóc / một bên chồng (d.2)",
+        "quote": "Một bên con khóc một bên chồng.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Một bên con khóc / một bên chồng (d.2)"
+      },
+      {
+        "id": 116,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Bố cu lổm ngổm bò trên bụng / Thằng bé hu hơ khóc dưới hông (d.3-4)",
+        "quote": "Bố cu lổm ngổm bò trên bụng,\nThằng bé hu hơ khóc dưới hông.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Bố cu lổm ngổm bò trên bụng / Thằng bé hu hơ khóc dưới hông (d.3-4)"
+      },
+      {
+        "id": 117,
+        "line": 3,
+        "lines": [
+          3
+        ],
+        "text": "lổm ngổm (d.3)",
+        "quote": "Bố cu lổm ngổm bò trên bụng,",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: lổm ngổm (d.3)"
+      },
+      {
+        "id": 118,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "hu hơ (d.4)",
+        "quote": "Thằng bé hu hơ khóc dưới hông.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: hu hơ (d.4)"
+      },
+      {
+        "id": 119,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "hu hơ",
+        "quote": "Thằng bé hu hơ khóc dưới hông.",
+        "category": "Ngữ âm",
+        "device": "Tượng thanh",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "226",
+        "explanation": "Dấu hiệu nhận diện: hu hơ"
+      },
+      {
+        "id": 120,
+        "line": 6,
+        "lines": [
+          6
+        ],
+        "text": "Vội vàng (d.6)",
+        "quote": "Vội vàng nào những bống cùng bông",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: Vội vàng (d.6)"
+      },
+      {
+        "id": 121,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "chồng con cái nợ (d.7)",
+        "quote": "Chồng con cái nợ là như thế,",
+        "category": "Ngữ nghĩa",
+        "device": "Ẩn dụ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "52",
+        "explanation": "Dấu hiệu nhận diện: chồng con cái nợ (d.7)"
+      }
+    ]
+  },
+  {
+    "id": "lam-le",
+    "title": "Làm lẽ",
+    "page": 34,
+    "lineCount": 8,
+    "image": "images/lam-le.png",
+    "lines": [
+      "Kẻ đắp chăn bông kẻ lạnh lùng,",
+      "Chém cha cái kiếp lấy chồng chung.",
+      "Năm thì mười họa chăng hay chớ",
+      "Một tháng đôi lần có cũng không.",
+      "Cố đấm ăn xôi, xôi lại hẩm,",
+      "Cầm bằng làm mướn, mướn không công.",
+      "Thân này ví biết dường này nhỉ",
+      "Thà trước thôi đành ở vậy xong."
+    ],
+    "annotations": [
+      {
+        "id": 122,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "kẻ đắp chăn bông / kẻ lạnh lùng (d.1)",
+        "quote": "Kẻ đắp chăn bông kẻ lạnh lùng,",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: kẻ đắp chăn bông / kẻ lạnh lùng (d.1)"
+      },
+      {
+        "id": 123,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "lạnh lùng (d.1)",
+        "quote": "Kẻ đắp chăn bông kẻ lạnh lùng,",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: lạnh lùng (d.1)"
+      },
+      {
+        "id": 124,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "Chém cha cái kiếp (d.2)",
+        "quote": "Chém cha cái kiếp lấy chồng chung.",
+        "category": "Từ vựng",
+        "device": "Từ thông tục",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "24",
+        "explanation": "Dấu hiệu nhận diện: Chém cha cái kiếp (d.2)"
+      },
+      {
+        "id": 125,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Năm thì mười họa chẳng hay chớ / Một tháng đôi lần có cũng không (d.3-4)",
+        "quote": "Năm thì mười họa chẳng hay chớ\nMột tháng đôi lần có cũng không.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Năm thì mười họa chẳng hay chớ / Một tháng đôi lần có cũng không (d.3-4)"
+      },
+      {
+        "id": 126,
+        "line": 3,
+        "lines": [
+          3
+        ],
+        "text": "Năm thì mười họa (d.3)",
+        "quote": "Năm thì mười họa chẳng hay chớ",
+        "category": "Từ vựng",
+        "device": "Thành ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "37",
+        "explanation": "Dấu hiệu nhận diện: Năm thì mười họa (d.3)"
+      },
+      {
+        "id": 127,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "xôi / xôi (d.5)\nmướn / mướn (d.6)",
+        "quote": "Cố đấm ăn xôi, xôi lại hẩm,\nCầm bằng làm mướn, mướn không công.",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: xôi / xôi (d.5)\nmướn / mướn (d.6)"
+      },
+      {
+        "id": 128,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Cố đấm ăn xôi, xôi lại hẩm / Cầm bằng làm mướn, mướn không công (d.5-6)",
+        "quote": "Cố đấm ăn xôi, xôi lại hẩm,\nCầm bằng làm mướn, mướn không công.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Cố đấm ăn xôi, xôi lại hẩm / Cầm bằng làm mướn, mướn không công (d.5-6)"
+      },
+      {
+        "id": 129,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "cố đấm ăn xôi (d.5)",
+        "quote": "Cố đấm ăn xôi, xôi lại hẩm,\nCầm bằng làm mướn, mướn không công.",
+        "category": "Từ vựng",
+        "device": "Thành ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "37",
+        "explanation": "Dấu hiệu nhận diện: cố đấm ăn xôi (d.5)"
+      },
+      {
+        "id": 130,
+        "line": 6,
+        "lines": [
+          6
+        ],
+        "text": "làm mướn, mướn không công (d.6)",
+        "quote": "Cầm bằng làm mướn, mướn không công.",
+        "category": "Ngữ nghĩa",
+        "device": "Ẩn dụ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "52",
+        "explanation": "Dấu hiệu nhận diện: làm mướn, mướn không công (d.6)"
+      }
+    ]
+  },
+  {
+    "id": "khoc-tong-coc",
+    "title": "Khóc Tổng Cóc",
+    "page": 35,
+    "lineCount": 4,
+    "image": "images/khoc-tong-coc.png",
+    "lines": [
+      "Chàng Cóc ơi! Chàng Cóc ơi!",
+      "Thiếp bén duyên chàng có thế thôi.",
+      "Nòng nọc đứt đuôi từ đây nhé,",
+      "Nghìn vàng khôn chuộc dấu bôi vôi!"
+    ],
+    "annotations": [
+      {
+        "id": 131,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "Chàng Cóc ơi! Chàng Cóc ơi! (d.1)",
+        "quote": "Chàng Cóc ơi! Chàng Cóc ơi!",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: Chàng Cóc ơi! Chàng Cóc ơi! (d.1)"
+      },
+      {
+        "id": 132,
+        "line": 1,
+        "lines": [
+          1,
+          3,
+          4
+        ],
+        "text": "Cóc - nòng nọc đứt đuôi - dấu bôi vôi (d.1,3-4)",
+        "quote": "Chàng Cóc ơi! Chàng Cóc ơi!\nNòng nọc đứt đuôi từ đây nhé,\nNghìn vàng khôn chuộc dấu bôi vôi!",
+        "category": "Ngữ nghĩa",
+        "device": "Lộng ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "176-179",
+        "explanation": "Dấu hiệu nhận diện: Cóc - nòng nọc đứt đuôi - dấu bôi vôi (d.1,3-4)"
+      },
+      {
+        "id": 133,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "Nghìn vàng khôn chuộc dấu bôi vôi (d.4)",
+        "quote": "Nghìn vàng khôn chuộc dấu bôi vôi!",
+        "category": "Ngữ nghĩa",
+        "device": "Phóng đại",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "46",
+        "explanation": "Dấu hiệu nhận diện: Nghìn vàng khôn chuộc dấu bôi vôi (d.4)"
+      }
+    ]
+  },
+  {
+    "id": "khoc-ong-phu-vinh-tuong",
+    "title": "Khóc ông phủ Vĩnh Tường",
+    "page": 36,
+    "lineCount": 8,
+    "image": "images/khoc-ong-phu-vinh-tuong.png",
+    "lines": [
+      "Trăm năm ông phủ Vĩnh Tường ôi!",
+      "Cái nợ ba sinh đã trả rồi",
+      "Chôn chặt văn chương ba thước đất,",
+      "Tung hê hồ thỉ bốn phương trời.",
+      "Cán cân tạo hóa rơi đâu mất?",
+      "Miệng túi càn khôn khép lại rồi.",
+      "Hăm bảy tháng trời đà mấy chốc.",
+      "Trăm năm ông phủ Vĩnh Tường ôi!"
+    ],
+    "annotations": [
+      {
+        "id": 134,
+        "line": 1,
+        "lines": [
+          1,
+          8
+        ],
+        "text": "Trăm năm ông phủ Vĩnh Tường ôi! (d.1,8)",
+        "quote": "Trăm năm ông phủ Vĩnh Tường ôi!\nTrăm năm ông phủ Vĩnh Tường ôi!",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: Trăm năm ông phủ Vĩnh Tường ôi! (d.1,8)"
+      },
+      {
+        "id": 135,
+        "line": 2,
+        "lines": [
+          2,
+          4
+        ],
+        "text": "nợ ba sinh (d.2)\nhồ thỉ (d.4)",
+        "quote": "Cái nợ ba sinh đã trả rồi\nTung hê hồ thỉ bốn phương trời.",
+        "category": "Ngữ nghĩa",
+        "device": "Dẫn ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "77-78",
+        "explanation": "Dấu hiệu nhận diện: nợ ba sinh (d.2)\nhồ thỉ (d.4)"
+      },
+      {
+        "id": 136,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "ba sinh",
+        "quote": "Cái nợ ba sinh đã trả rồi",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: ba sinh"
+      },
+      {
+        "id": 137,
+        "line": 3,
+        "lines": [
+          3
+        ],
+        "text": "văn chương (d.3)",
+        "quote": "Chôn chặt văn chương ba thước đất,",
+        "category": "Ngữ nghĩa",
+        "device": "Hoán dụ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "66",
+        "explanation": "Dấu hiệu nhận diện: văn chương (d.3)"
+      },
+      {
+        "id": 138,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "chôn chặt… ba thước đất / tung hê… bốn phương trời (d.3-4)",
+        "quote": "Chôn chặt văn chương ba thước đất,\nTung hê hồ thỉ bốn phương trời.",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: chôn chặt… ba thước đất / tung hê… bốn phương trời (d.3-4)"
+      },
+      {
+        "id": 139,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "hồ thỉ",
+        "quote": "Tung hê hồ thỉ bốn phương trời.",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: hồ thỉ"
+      },
+      {
+        "id": 140,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "cán cân tạo hóa (d.5)\nmiệng túi càn khôn (d.6)",
+        "quote": "Cán cân tạo hóa rơi đâu mất?\nMiệng túi càn khôn khép lại rồi.",
+        "category": "Ngữ nghĩa",
+        "device": "Ẩn dụ",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "52",
+        "explanation": "Dấu hiệu nhận diện: cán cân tạo hóa (d.5)\nmiệng túi càn khôn (d.6)"
+      },
+      {
+        "id": 141,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Cán cân tạo hóa rơi đâu mất / Miệng túi càn khôn khép lại rồi (d.5-6)",
+        "quote": "Cán cân tạo hóa rơi đâu mất?\nMiệng túi càn khôn khép lại rồi.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Cán cân tạo hóa rơi đâu mất / Miệng túi càn khôn khép lại rồi (d.5-6)"
+      },
+      {
+        "id": 142,
+        "line": 5,
+        "lines": [
+          5
+        ],
+        "text": "tạo hóa",
+        "quote": "Cán cân tạo hóa rơi đâu mất?",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: tạo hóa"
+      },
+      {
+        "id": 143,
+        "line": 6,
+        "lines": [
+          6
+        ],
+        "text": "càn khôn",
+        "quote": "Miệng túi càn khôn khép lại rồi.",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: càn khôn"
+      }
+    ]
+  },
+  {
+    "id": "tu-tinh-i",
+    "title": "Tự tình (I)",
+    "page": 37,
+    "lineCount": 8,
+    "image": "images/tu-tinh-i.png",
+    "lines": [
+      "Chiếc bách buồn về phận nổi nênh,",
+      "Giữa dòng ngao ngán nỗi lênh đênh.",
+      "Lưng khoang tình nghĩa dường lai láng,",
+      "Nửa mạn phong ba luống bập bềnh.",
+      "Cầm lái mặc ai lăm đỗ bến,",
+      "Dong lèo thây kẻ rắp xuôi ghềnh.",
+      "Ấy ai thăm ván cam lòng vậy,",
+      "Ngán nỗi ôm đàn những tấp tênh!"
+    ],
+    "annotations": [
+      {
+        "id": 144,
+        "line": 1,
+        "lines": [
+          1,
+          2
+        ],
+        "text": "chiếc bách - phận nổi nênh - giữa dòng… lênh đênh (d.1-2)",
+        "quote": "Chiếc bách buồn về phận nổi nênh,\nGiữa dòng ngao ngán nỗi lênh đênh.",
+        "category": "Ngữ nghĩa",
+        "device": "Ẩn dụ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "52",
+        "explanation": "Dấu hiệu nhận diện: chiếc bách - phận nổi nênh - giữa dòng… lênh đênh (d.1-2)"
+      },
+      {
+        "id": 145,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "Chiếc bách (d.1)",
+        "quote": "Chiếc bách buồn về phận nổi nênh,",
+        "category": "Ngữ nghĩa",
+        "device": "Dẫn ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "77-78",
+        "explanation": "Dấu hiệu nhận diện: Chiếc bách (d.1)"
+      },
+      {
+        "id": 146,
+        "line": 1,
+        "lines": [
+          1,
+          2,
+          3,
+          4,
+          8
+        ],
+        "text": "nổi nênh (d.1)\nngao ngán (d.2)\nlênh đênh (d.2)\nlai láng (d.3)\nbập bềnh (d.4)\ntấp tênh (d.8)",
+        "quote": "Chiếc bách buồn về phận nổi nênh,\nGiữa dòng ngao ngán nỗi lênh đênh.\nLưng khoang tình nghĩa dường lai láng,\nNửa mạn phong ba luống bập bềnh.\nNgán nỗi ôm đàn những tấp tênh!",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 6,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: nổi nênh (d.1)\nngao ngán (d.2)\nlênh đênh (d.2)\nlai láng (d.3)\nbập bềnh (d.4)\ntấp tênh (d.8)"
+      },
+      {
+        "id": 147,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Lưng khoang tình nghĩa dường lai láng / Nửa mạn phong ba luống bập bềnh (d.3-4)",
+        "quote": "Lưng khoang tình nghĩa dường lai láng,\nNửa mạn phong ba luống bập bềnh.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Lưng khoang tình nghĩa dường lai láng / Nửa mạn phong ba luống bập bềnh (d.3-4)"
+      },
+      {
+        "id": 148,
+        "line": 3,
+        "lines": [
+          3
+        ],
+        "text": "tình nghĩa",
+        "quote": "Lưng khoang tình nghĩa dường lai láng,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: tình nghĩa"
+      },
+      {
+        "id": 149,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "phong ba",
+        "quote": "Nửa mạn phong ba luống bập bềnh.",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: phong ba"
+      },
+      {
+        "id": 150,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Cầm lái mặc ai lăm đỗ bến / Dong lèo thây kẻ rắp xuôi ghềnh (d.5-6)",
+        "quote": "Cầm lái mặc ai lăm đỗ bến,\nDong lèo thây kẻ rắp xuôi ghềnh.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Cầm lái mặc ai lăm đỗ bến / Dong lèo thây kẻ rắp xuôi ghềnh (d.5-6)"
+      }
+    ]
+  },
+  {
+    "id": "tu-tinh-ii",
+    "title": "Tự tình (II)",
+    "page": 38,
+    "lineCount": 8,
+    "image": "images/tu-tinh-ii.png",
+    "lines": [
+      "Tiếng gà văng vẳng gáy trên bom",
+      "Oán hận trông ra khắp mọi chòm.",
+      "Mõ thảm không khua mà cũng cốc.",
+      "Chuông sầu chẳng đánh cớ sao om?",
+      "Trước nghe những tiếng thêm rầu rĩ,",
+      "Sau giận vì duyên để mõm mòm.",
+      "Tài tử văn nhân ai đó tá?",
+      "Thân này đâu đã chịu già tom!"
+    ],
+    "annotations": [
+      {
+        "id": 151,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "văng vẳng (d.1)",
+        "quote": "Tiếng gà văng vẳng gáy trên bom",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: văng vẳng (d.1)"
+      },
+      {
+        "id": 152,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "mõ thảm… không khua… cốc / chuông sầu… chẳng đánh… om (d.3-4)",
+        "quote": "Mõ thảm không khua mà cũng cốc.\nChuông sầu chẳng đánh cớ sao om?",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: mõ thảm… không khua… cốc / chuông sầu… chẳng đánh… om (d.3-4)"
+      },
+      {
+        "id": 153,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Trước nghe những tiếng thêm rầu rĩ / Sau giận vì duyên để mõm mòm (d.5-6)",
+        "quote": "Trước nghe những tiếng thêm rầu rĩ,\nSau giận vì duyên để mõm mòm.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Trước nghe những tiếng thêm rầu rĩ / Sau giận vì duyên để mõm mòm (d.5-6)"
+      },
+      {
+        "id": 154,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "rầu rĩ (d.5)\nmõm mòm (d.6)",
+        "quote": "Trước nghe những tiếng thêm rầu rĩ,\nSau giận vì duyên để mõm mòm.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: rầu rĩ (d.5)\nmõm mòm (d.6)"
+      },
+      {
+        "id": 155,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "Tài tử; văn nhân",
+        "quote": "Tài tử văn nhân ai đó tá?",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: Tài tử; văn nhân"
+      },
+      {
+        "id": 156,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "cốc (d.3); om (d.4)",
+        "quote": "Mõ thảm không khua mà cũng cốc.\nChuông sầu chẳng đánh cớ sao om?",
+        "category": "Ngữ âm",
+        "device": "Tượng thanh",
+        "classification": "Biện pháp tu từ",
+        "count": 2,
+        "reference": "226",
+        "explanation": "Dấu hiệu nhận diện: cốc (d.3); om (d.4)"
+      }
+    ]
+  },
+  {
+    "id": "tu-tinh-iii",
+    "title": "Tự tình (III)",
+    "page": 39,
+    "lineCount": 8,
+    "image": "images/tu-tinh-iii.png",
+    "lines": [
+      "Canh khuya văng vẳng trống canh dồn,",
+      "Trơ cái hồng nhan với nước non.",
+      "Chén rượu hương đưa say lại tỉnh,",
+      "Vầng trăng bóng xế khuyết chưa tròn!",
+      "Xiên ngang mặt đất rêu từng đám,",
+      "Đâm toạc chân mây đá mấy hòn.",
+      "Ngán nỗi xuân đi xuân lại lại,",
+      "Mảnh tình san sẻ tí con con!"
+    ],
+    "annotations": [
+      {
+        "id": 157,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "canh (Canh khuya); canh (trống canh)",
+        "quote": "Canh khuya văng vẳng trống canh dồn,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: canh (Canh khuya); canh (trống canh)"
+      },
+      {
+        "id": 158,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "văng vẳng (d.1)",
+        "quote": "Canh khuya văng vẳng trống canh dồn,",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: văng vẳng (d.1)"
+      },
+      {
+        "id": 159,
+        "line": 3,
+        "lines": [
+          3
+        ],
+        "text": "say lại tỉnh (d.3)",
+        "quote": "Chén rượu hương đưa say lại tỉnh,",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: say lại tỉnh (d.3)"
+      },
+      {
+        "id": 160,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Xiên ngang mặt đất rêu từng đám (d.5); Đâm toạc chân mây đá mấy hòn (d.6)",
+        "quote": "Xiên ngang mặt đất rêu từng đám,\nĐâm toạc chân mây đá mấy hòn.",
+        "category": "Cú pháp",
+        "device": "Đảo ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "111",
+        "explanation": "Dấu hiệu nhận diện: Xiên ngang mặt đất rêu từng đám (d.5); Đâm toạc chân mây đá mấy hòn (d.6)"
+      },
+      {
+        "id": 161,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Xiên ngang mặt đất rêu từng đám / Đâm toạc chân mây đá mấy hòn (d.5-6)",
+        "quote": "Xiên ngang mặt đất rêu từng đám,\nĐâm toạc chân mây đá mấy hòn.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Xiên ngang mặt đất rêu từng đám / Đâm toạc chân mây đá mấy hòn (d.5-6)"
+      },
+      {
+        "id": 162,
+        "line": 7,
+        "lines": [
+          7,
+          8
+        ],
+        "text": "xuân… xuân (d.7)",
+        "quote": "Ngán nỗi xuân đi xuân lại lại,\nMảnh tình san sẻ tí con con!",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: xuân… xuân (d.7)"
+      },
+      {
+        "id": 163,
+        "line": 8,
+        "lines": [
+          8
+        ],
+        "text": "Mảnh tình san sẻ (d.8)",
+        "quote": "Mảnh tình san sẻ tí con con!",
+        "category": "Ngữ nghĩa",
+        "device": "Ẩn dụ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "52",
+        "explanation": "Dấu hiệu nhận diện: Mảnh tình san sẻ (d.8)"
+      },
+      {
+        "id": 164,
+        "line": 8,
+        "lines": [
+          8
+        ],
+        "text": "con con (d.8)",
+        "quote": "Mảnh tình san sẻ tí con con!",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: con con (d.8)"
+      },
+      {
+        "id": 165,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "hồng nhan",
+        "quote": "Trơ cái hồng nhan với nước non.",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: hồng nhan"
+      },
+      {
+        "id": 166,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "cái hồng nhan",
+        "quote": "Trơ cái hồng nhan với nước non.",
+        "category": "Từ vựng",
+        "device": "Tương phản từ vựng",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "145",
+        "explanation": "Dấu hiệu nhận diện: cái hồng nhan"
+      }
+    ]
+  },
+  {
+    "id": "quan-thi",
+    "title": "Quan thị",
+    "page": 40,
+    "lineCount": 8,
+    "image": "images/quan-thi.png",
+    "lines": [
+      "Mười hai Bà Mụ ghét chi nhau",
+      "Đem cái xuân tình vứt ở đâu?",
+      "Rúc rích thây cha con chuột nhắt,",
+      "Vo ve mặc mẹ cái ong bầu.",
+      "Đố ai biết đó vông hay trốc",
+      "Còn kẻ nào hay cuống với đầu.",
+      "Đã thế thì thôi, thôi mặc thế.",
+      "Trăm năm càng khỏi tiếng nương dâu."
+    ],
+    "annotations": [
+      {
+        "id": 167,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "Mười hai Bà Mụ (d.1)",
+        "quote": "Mười hai Bà Mụ ghét chi nhau",
+        "category": "Ngữ nghĩa",
+        "device": "Dẫn ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "77-78",
+        "explanation": "Dấu hiệu nhận diện: Mười hai Bà Mụ (d.1)"
+      },
+      {
+        "id": 168,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "xuân tình",
+        "quote": "Đem cái xuân tình vứt ở đâu?",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: xuân tình"
+      },
+      {
+        "id": 169,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Rúc rích thây cha con chuột nhắt / Vo ve mặc mẹ cái ong bầu (d.3-4)",
+        "quote": "Rúc rích thây cha con chuột nhắt,\nVo ve mặc mẹ cái ong bầu.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Rúc rích thây cha con chuột nhắt / Vo ve mặc mẹ cái ong bầu (d.3-4)"
+      },
+      {
+        "id": 170,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Rúc rích (d.3)\nVo ve (d.4)",
+        "quote": "Rúc rích thây cha con chuột nhắt,\nVo ve mặc mẹ cái ong bầu.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: Rúc rích (d.3)\nVo ve (d.4)"
+      },
+      {
+        "id": 171,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "thây cha (d.3)\nmặc mẹ (d.4)",
+        "quote": "Rúc rích thây cha con chuột nhắt,\nVo ve mặc mẹ cái ong bầu.",
+        "category": "Từ vựng",
+        "device": "Từ thông tục",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "24",
+        "explanation": "Dấu hiệu nhận diện: thây cha (d.3)\nmặc mẹ (d.4)"
+      },
+      {
+        "id": 172,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "Vo ve",
+        "quote": "Vo ve mặc mẹ cái ong bầu.",
+        "category": "Ngữ âm",
+        "device": "Tượng thanh",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "226",
+        "explanation": "Dấu hiệu nhận diện: Vo ve"
+      },
+      {
+        "id": 173,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "thì thôi / thôi mặc thế (d.7)",
+        "quote": "Đã thế thì thôi, thôi mặc thế.",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: thì thôi / thôi mặc thế (d.7)"
+      }
+    ]
+  },
+  {
+    "id": "su-bi-ong-cham",
+    "title": "Sư bị ong châm",
+    "page": 41,
+    "lineCount": 4,
+    "image": "images/su-bi-ong-cham.png",
+    "lines": [
+      "Nào nón tu lời, nào mũ thâm,",
+      "Đi đâu chẳng đội để ong châm?",
+      "Đầu sư há phải gì... bà cốt,",
+      "Bá ngọ con ong bé cái nhầm."
+    ],
+    "annotations": [
+      {
+        "id": 174,
+        "line": 1,
+        "lines": [
+          1,
+          2
+        ],
+        "text": "nào nón tu lời / nào mũ thâm (d.1)",
+        "quote": "Nào nón tu lời, nào mũ thâm,\nĐi đâu chẳng đội để ong châm?",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: nào nón tu lời / nào mũ thâm (d.1)"
+      },
+      {
+        "id": 175,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "Đi đâu chẳng đội để ong châm? (d.2)",
+        "quote": "Đi đâu chẳng đội để ong châm?",
+        "category": "Cú pháp",
+        "device": "Câu hỏi tu từ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "194-195",
+        "explanation": "Dấu hiệu nhận diện: Đi đâu chẳng đội để ong châm? (d.2)"
+      },
+      {
+        "id": 176,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Đầu sư há phải gì... bà cốt / Bá ngọ con ong bé cái nhầm (d.3-4)",
+        "quote": "Đầu sư há phải gì... bà cốt,\nBá ngọ con ong bé cái nhầm.",
+        "category": "Ngữ nghĩa",
+        "device": "Dẫn ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "77-78",
+        "explanation": "Dấu hiệu nhận diện: Đầu sư há phải gì... bà cốt / Bá ngọ con ong bé cái nhầm (d.3-4)"
+      },
+      {
+        "id": 177,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "Bá ngọ (d.4)",
+        "quote": "Bá ngọ con ong bé cái nhầm.",
+        "category": "Từ vựng",
+        "device": "Từ thông tục",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "24",
+        "explanation": "Dấu hiệu nhận diện: Bá ngọ (d.4)"
+      }
+    ]
+  },
+  {
+    "id": "cai-kiep-tu-hanh",
+    "title": "Cái kiếp tu hành",
+    "page": 42,
+    "lineCount": 4,
+    "image": "images/cai-kiep-tu-hanh.png",
+    "lines": [
+      "Cái kiếp tu hành nặng đá đeo,",
+      "Vị gì một chút tẻo tèo tèo.",
+      "Buồm từ cũng muốn về Tây Trúc,",
+      "Trái gió cho nên phải lộn lèo."
+    ],
+    "annotations": [
+      {
+        "id": 178,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "tu hành",
+        "quote": "Cái kiếp tu hành nặng đá đeo,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: tu hành"
+      },
+      {
+        "id": 179,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "tẻo tèo tèo (d.2)",
+        "quote": "Vị gì một chút tẻo tèo tèo.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: tẻo tèo tèo (d.2)"
+      },
+      {
+        "id": 180,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "lộn lèo (d.4)",
+        "quote": "Buồm từ cũng muốn về Tây Trúc,\nTrái gió cho nên phải lộn lèo.",
+        "category": "Ngữ nghĩa",
+        "device": "Nói lái",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "180-181",
+        "explanation": "Dấu hiệu nhận diện: lộn lèo (d.4)"
+      }
+    ]
+  },
+  {
+    "id": "su-ho-mang",
+    "title": "Sư hổ mang",
+    "page": 43,
+    "lineCount": 8,
+    "image": "images/su-ho-mang.png",
+    "lines": [
+      "Chẳng phải Ngô, chẳng phải ta,",
+      "Đầu thì trọc lốc, áo không tà.",
+      "Oản dâng trước mặt dăm ba phẩm,",
+      "Vãi nấp sau lưng sáu bảy bà.",
+      "Khi cảnh, khi tiu, khi chũm chọe,",
+      "Giọng hì, giọng hỉ, giọng hi ha.",
+      "Tu lâu có lẽ lên Sư cụ,",
+      "Ngất nghểu tòa sen nọ đó mà."
+    ],
+    "annotations": [
+      {
+        "id": 181,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "chẳng phải Ngô / chẳng phải ta (d.1)",
+        "quote": "Chẳng phải Ngô, chẳng phải ta,",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: chẳng phải Ngô / chẳng phải ta (d.1)"
+      },
+      {
+        "id": 182,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "trọc lốc",
+        "quote": "Đầu thì trọc lốc, áo không tà.",
+        "category": "Từ vựng",
+        "device": "Từ hội thoại",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "22",
+        "explanation": "Dấu hiệu nhận diện: trọc lốc"
+      },
+      {
+        "id": 183,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Oản dâng trước mặt / Vãi nấp sau lưng (d.3-4)",
+        "quote": "Đầu thì trọc lốc, áo không tà.\nOản dâng trước mặt dăm ba phẩm,\nVãi nấp sau lưng sáu bảy bà.",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: Oản dâng trước mặt / Vãi nấp sau lưng (d.3-4)"
+      },
+      {
+        "id": 184,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Oản dâng trước mặt dăm ba phẩm / Vãi nấp sau lưng sáu bảy bà (d.3-4)",
+        "quote": "Oản dâng trước mặt dăm ba phẩm,\nVãi nấp sau lưng sáu bảy bà.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Oản dâng trước mặt dăm ba phẩm / Vãi nấp sau lưng sáu bảy bà (d.3-4)"
+      },
+      {
+        "id": 185,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Khi cảnh / khi tiu / khi chũm chọe (d.5)\nGiọng hì / giọng hỉ / giọng hi ha (d.6)",
+        "quote": "Khi cảnh, khi tiu, khi chũm chọe,\nGiọng hì, giọng hỉ, giọng hi ha.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 2,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Khi cảnh / khi tiu / khi chũm chọe (d.5)\nGiọng hì / giọng hỉ / giọng hi ha (d.6)"
+      },
+      {
+        "id": 186,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "hì, hỉ, hi ha (d.6)",
+        "quote": "Khi cảnh, khi tiu, khi chũm chọe,\nGiọng hì, giọng hỉ, giọng hi ha.",
+        "category": "Ngữ âm",
+        "device": "Tượng thanh",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "226",
+        "explanation": "Dấu hiệu nhận diện: hì, hỉ, hi ha (d.6)"
+      },
+      {
+        "id": 187,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "Sư",
+        "quote": "Tu lâu có lẽ lên Sư cụ,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: Sư"
+      },
+      {
+        "id": 188,
+        "line": 8,
+        "lines": [
+          8
+        ],
+        "text": "Ngất nghểu (d.8)",
+        "quote": "Ngất nghểu tòa sen nọ đó mà.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: Ngất nghểu (d.8)"
+      },
+      {
+        "id": 189,
+        "line": 7,
+        "lines": [
+          7,
+          8
+        ],
+        "text": "lên Sư cụ / Ngất nghểu",
+        "quote": "Tu lâu có lẽ lên Sư cụ,\nNgất nghểu tòa sen nọ đó mà.",
+        "category": "Ngữ nghĩa",
+        "device": "Nói mỉa",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "80",
+        "explanation": "Dấu hiệu nhận diện: lên Sư cụ / Ngất nghểu"
+      }
+    ]
+  },
+  {
+    "id": "da-ong-chong-ba-chong",
+    "title": "Đá ông Chồng bà Chồng",
+    "page": 44,
+    "lineCount": 8,
+    "image": "images/da-ong-chong-ba-chong.png",
+    "lines": [
+      "Khéo khéo bày trò tạo hóa công,",
+      "Ông Chồng đã vậy lại bà Chồng.",
+      "Tầng trên tuyết điểm phơ đầu bạc,",
+      "Thớt dưới sương pha đượm má hồng.",
+      "Gan nghĩa dãi ra cùng nhật nguyệt,",
+      "Khối tình cọ mãi với non sông.",
+      "Đá kia còn biết xuân già giặn,",
+      "Chả trách người ta lúc trẻ trung."
+    ],
+    "annotations": [
+      {
+        "id": 190,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "Khéo khéo (d.1)",
+        "quote": "Khéo khéo bày trò tạo hóa công,",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: Khéo khéo (d.1)"
+      },
+      {
+        "id": 191,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "tạo hóa",
+        "quote": "Khéo khéo bày trò tạo hóa công,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: tạo hóa"
+      },
+      {
+        "id": 192,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "đầu bạc (d.3); má hồng (d.4)",
+        "quote": "Tầng trên tuyết điểm phơ đầu bạc,\nThớt dưới sương pha đượm má hồng.",
+        "category": "Ngữ nghĩa",
+        "device": "Nhân hóa",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "63-64",
+        "explanation": "Dấu hiệu nhận diện: đầu bạc (d.3); má hồng (d.4)"
+      },
+      {
+        "id": 193,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Tầng trên tuyết điểm phơ đầu bạc / Thớt dưới sương pha đượm má hồng (d.3-4)",
+        "quote": "Tầng trên tuyết điểm phơ đầu bạc,\nThớt dưới sương pha đượm má hồng.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Tầng trên tuyết điểm phơ đầu bạc / Thớt dưới sương pha đượm má hồng (d.3-4)"
+      },
+      {
+        "id": 194,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Gan nghĩa dãi ra cùng nhật nguyệt / Khối tình cọ mãi với non sông (d.5-6)",
+        "quote": "Gan nghĩa dãi ra cùng nhật nguyệt,\nKhối tình cọ mãi với non sông.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Gan nghĩa dãi ra cùng nhật nguyệt / Khối tình cọ mãi với non sông (d.5-6)"
+      },
+      {
+        "id": 195,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "Đá kia còn biết xuân già giặn (d.7)",
+        "quote": "Đá kia còn biết xuân già giặn,",
+        "category": "Ngữ nghĩa",
+        "device": "Nhân hóa",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "63-64",
+        "explanation": "Dấu hiệu nhận diện: Đá kia còn biết xuân già giặn (d.7)"
+      },
+      {
+        "id": 196,
+        "line": 7,
+        "lines": [
+          7,
+          8
+        ],
+        "text": "xuân già giặn / lúc trẻ trung (d.7-8)",
+        "quote": "Đá kia còn biết xuân già giặn,\nChả trách người ta lúc trẻ trung.",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: xuân già giặn / lúc trẻ trung (d.7-8)"
+      },
+      {
+        "id": 197,
+        "line": 7,
+        "lines": [
+          7,
+          8
+        ],
+        "text": "già giặn (d.7)\ntrẻ trung (d.8)",
+        "quote": "Đá kia còn biết xuân già giặn,\nChả trách người ta lúc trẻ trung.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: già giặn (d.7)\ntrẻ trung (d.8)"
+      },
+      {
+        "id": 198,
+        "line": 5,
+        "lines": [
+          5
+        ],
+        "text": "nhật nguyệt",
+        "quote": "Gan nghĩa dãi ra cùng nhật nguyệt,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: nhật nguyệt"
+      }
+    ]
+  },
+  {
+    "id": "dai-khan-xuan",
+    "title": "Đài Khán Xuân",
+    "page": 45,
+    "lineCount": 8,
+    "image": "images/dai-khan-xuan.png",
+    "lines": [
+      "Êm ái chiều xuân tới Khán đài",
+      "Lâng lâng chẳng bợn chút trần ai.",
+      "Ba hồi chiều mộ chuông gầm sóng,",
+      "Một vũng tang thương nước lộn trời.",
+      "Bể ái nghìn trùng không tát cạn,",
+      "Nguồn ân muôn trượng dễ khơi vơi.",
+      "Nào nào cực lạc là đâu tá,",
+      "Cực lạc là đây chín rõ mười."
+    ],
+    "annotations": [
+      {
+        "id": 199,
+        "line": 1,
+        "lines": [
+          1,
+          2
+        ],
+        "text": "Êm ái (d.1)\nLâng lâng (d.2)",
+        "quote": "Êm ái chiều xuân tới Khán đài\nLâng lâng chẳng bợn chút trần ai.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: Êm ái (d.1)\nLâng lâng (d.2)"
+      },
+      {
+        "id": 200,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "trần ai",
+        "quote": "Lâng lâng chẳng bợn chút trần ai.",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: trần ai"
+      },
+      {
+        "id": 201,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Ba hồi chiều mộ chuông gầm sóng / Một vũng tang thương nước lộn trời (d.3-4)",
+        "quote": "Ba hồi chiều mộ chuông gầm sóng,\nMột vũng tang thương nước lộn trời.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Ba hồi chiều mộ chuông gầm sóng / Một vũng tang thương nước lộn trời (d.3-4)"
+      },
+      {
+        "id": 202,
+        "line": 3,
+        "lines": [
+          3
+        ],
+        "text": "mộ",
+        "quote": "Ba hồi chiều mộ chuông gầm sóng,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: mộ"
+      },
+      {
+        "id": 203,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "tang thương",
+        "quote": "Một vũng tang thương nước lộn trời.",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: tang thương"
+      },
+      {
+        "id": 204,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Bể ái (d.5)\nNguồn ân (d.6)",
+        "quote": "Bể ái nghìn trùng không tát cạn,\nNguồn ân muôn trượng dễ khơi vơi.",
+        "category": "Ngữ nghĩa",
+        "device": "Ẩn dụ",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "52",
+        "explanation": "Dấu hiệu nhận diện: Bể ái (d.5)\nNguồn ân (d.6)"
+      },
+      {
+        "id": 205,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Bể ái nghìn trùng (d.5)\nNguồn ân muôn trượng (d.6)",
+        "quote": "Bể ái nghìn trùng không tát cạn,\nNguồn ân muôn trượng dễ khơi vơi.",
+        "category": "Ngữ nghĩa",
+        "device": "Phóng đại",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "46",
+        "explanation": "Dấu hiệu nhận diện: Bể ái nghìn trùng (d.5)\nNguồn ân muôn trượng (d.6)"
+      },
+      {
+        "id": 206,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Bể ái nghìn trùng không tát cạn / Nguồn ân muôn trượng dễ khơi vơi (d.5-6)",
+        "quote": "Bể ái nghìn trùng không tát cạn,\nNguồn ân muôn trượng dễ khơi vơi.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Bể ái nghìn trùng không tát cạn / Nguồn ân muôn trượng dễ khơi vơi (d.5-6)"
+      },
+      {
+        "id": 207,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "Nào nào (d.7)",
+        "quote": "Nào nào cực lạc là đâu tá,",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: Nào nào (d.7)"
+      },
+      {
+        "id": 208,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "cực lạc",
+        "quote": "Nào nào cực lạc là đâu tá,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: cực lạc"
+      },
+      {
+        "id": 209,
+        "line": 8,
+        "lines": [
+          8
+        ],
+        "text": "Cực lạc",
+        "quote": "Cực lạc là đây chín rõ mười.",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: Cực lạc"
+      }
+    ]
+  },
+  {
+    "id": "chua-quan-su",
+    "title": "Chùa Quán Sứ",
+    "page": 46,
+    "lineCount": 8,
+    "image": "images/chua-quan-su.png",
+    "lines": [
+      "Quán Sứ sao mà cảnh vắng teo",
+      "Hỏi thăm sư cụ đáo nơi neo?",
+      "Chày kình, tiểu để suông không đấm,",
+      "Tràng hạt, vãi lần đếm lại đeo.",
+      "Sáng banh không kẻ khua tang mít,",
+      "Trưa trật nào ai móc kẽ rêu.",
+      "Cha kiếp đường tu sao lắt léo",
+      "Cảnh buồn thêm ngán nợ tình đeo!"
+    ],
+    "annotations": [
+      {
+        "id": 210,
+        "line": 1,
+        "lines": [
+          1,
+          2
+        ],
+        "text": "vắng teo (d.1)",
+        "quote": "Quán Sứ sao mà cảnh vắng teo\nHỏi thăm sư cụ đáo nơi neo?",
+        "category": "Từ vựng",
+        "device": "Từ hội thoại",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "22",
+        "explanation": "Dấu hiệu nhận diện: vắng teo (d.1)"
+      },
+      {
+        "id": 211,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Chày kình, tiểu để suông không đấm / Tràng hạt, vãi lần đếm lại đeo (d.3-4)",
+        "quote": "Chày kình, tiểu để suông không đấm,\nTràng hạt, vãi lần đếm lại đeo.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Chày kình, tiểu để suông không đấm / Tràng hạt, vãi lần đếm lại đeo (d.3-4)"
+      },
+      {
+        "id": 212,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Sáng banh không kẻ khua tang mít / Trưa trật nào ai móc kẽ rêu (d.5-6)",
+        "quote": "Sáng banh không kẻ khua tang mít,\nTrưa trật nào ai móc kẽ rêu.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Sáng banh không kẻ khua tang mít / Trưa trật nào ai móc kẽ rêu (d.5-6)"
+      },
+      {
+        "id": 213,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "sáng banh (d.5)\ntrưa trật (d.6)",
+        "quote": "Sáng banh không kẻ khua tang mít,\nTrưa trật nào ai móc kẽ rêu.",
+        "category": "Từ vựng",
+        "device": "Từ hội thoại",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "22",
+        "explanation": "Dấu hiệu nhận diện: sáng banh (d.5)\ntrưa trật (d.6)"
+      },
+      {
+        "id": 214,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "lắt léo (d.7)",
+        "quote": "Cha kiếp đường tu sao lắt léo",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: lắt léo (d.7)"
+      },
+      {
+        "id": 215,
+        "line": 7,
+        "lines": [
+          7,
+          8
+        ],
+        "text": "Cha kiếp (d.7)",
+        "quote": "Cha kiếp đường tu sao lắt léo\nCảnh buồn thêm ngán nợ tình đeo!",
+        "category": "Từ vựng",
+        "device": "Từ thông tục",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "24",
+        "explanation": "Dấu hiệu nhận diện: Cha kiếp (d.7)"
+      },
+      {
+        "id": 216,
+        "line": 8,
+        "lines": [
+          8
+        ],
+        "text": "nợ tình đeo (d.8)",
+        "quote": "Cảnh buồn thêm ngán nợ tình đeo!",
+        "category": "Ngữ nghĩa",
+        "device": "Ẩn dụ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "52",
+        "explanation": "Dấu hiệu nhận diện: nợ tình đeo (d.8)"
+      }
+    ]
+  },
+  {
+    "id": "den-sam-nghi-dong",
+    "title": "Đền Sầm Nghi Đống",
+    "page": 47,
+    "lineCount": 4,
+    "image": "images/den-sam-nghi-dong.png",
+    "lines": [
+      "Ghé mắt trông ngang thấy bảng treo,",
+      "Kìa đền Thái thú đứng cheo leo.",
+      "Ví đây đổi phận làm trai được,",
+      "Thì sự anh hùng há bấy nhiêu!"
+    ],
+    "annotations": [
+      {
+        "id": 217,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "Thái thú",
+        "quote": "Kìa đền Thái thú đứng cheo leo.",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: Thái thú"
+      },
+      {
+        "id": 218,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "cheo leo (d.2)",
+        "quote": "Kìa đền Thái thú đứng cheo leo.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: cheo leo (d.2)"
+      },
+      {
+        "id": 219,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "Thì sự anh hùng há bấy nhiêu! (d.4)",
+        "quote": "Thì sự anh hùng há bấy nhiêu!",
+        "category": "Cú pháp",
+        "device": "Câu hỏi tu từ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "194-195",
+        "explanation": "Dấu hiệu nhận diện: Thì sự anh hùng há bấy nhiêu! (d.4)"
+      },
+      {
+        "id": 220,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "anh hùng",
+        "quote": "Thì sự anh hùng há bấy nhiêu!",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: anh hùng"
+      }
+    ]
+  },
+  {
+    "id": "dong-huong-tich",
+    "title": "Động Hương Tích",
+    "page": 48,
+    "lineCount": 8,
+    "image": "images/dong-huong-tich.png",
+    "lines": [
+      "Bày đặt kìa ai khéo khéo phòm",
+      "Nứt ra một lỗ hỏm hòm hom.",
+      "Người quen cõi Phật chen chân xọc,",
+      "Kẻ lạ bầu tiên mỏi mắt dòm.",
+      "Giọt nước hữu tình rơi thánh thót,",
+      "Con thuyền vô trạo cúi lom khom.",
+      "Lâm tuyền quyến cả phồn hoa lại,",
+      "Rõ khéo trời già đến dở dom."
+    ],
+    "annotations": [
+      {
+        "id": 221,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "khéo khéo (d.1)",
+        "quote": "Bày đặt kìa ai khéo khéo phòm\nRõ khéo trời già đến dở dom.",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: khéo khéo (d.1)"
+      },
+      {
+        "id": 222,
+        "line": 1,
+        "lines": [
+          1,
+          2
+        ],
+        "text": "hỏm hòm hom (d.2)",
+        "quote": "Bày đặt kìa ai khéo khéo phòm\nNứt ra một lỗ hỏm hòm hom.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: hỏm hòm hom (d.2)"
+      },
+      {
+        "id": 223,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Người quen cõi Phật chen chân xọc / Kẻ lạ bầu tiên mỏi mắt dòm (d.3-4)",
+        "quote": "Người quen cõi Phật chen chân xọc,\nKẻ lạ bầu tiên mỏi mắt dòm.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Người quen cõi Phật chen chân xọc / Kẻ lạ bầu tiên mỏi mắt dòm (d.3-4)"
+      },
+      {
+        "id": 224,
+        "line": 5,
+        "lines": [
+          5
+        ],
+        "text": "Giọt nước hữu tình (d.5)",
+        "quote": "Giọt nước hữu tình rơi thánh thót,",
+        "category": "Ngữ nghĩa",
+        "device": "Nhân hóa",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "63-64",
+        "explanation": "Dấu hiệu nhận diện: Giọt nước hữu tình (d.5)"
+      },
+      {
+        "id": 225,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Giọt nước hữu tình rơi thánh thót / Con thuyền vô trạo cúi lom khom (d.5-6)",
+        "quote": "Giọt nước hữu tình rơi thánh thót,\nCon thuyền vô trạo cúi lom khom.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Giọt nước hữu tình rơi thánh thót / Con thuyền vô trạo cúi lom khom (d.5-6)"
+      },
+      {
+        "id": 226,
+        "line": 5,
+        "lines": [
+          5
+        ],
+        "text": "hữu tình",
+        "quote": "Giọt nước hữu tình rơi thánh thót,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: hữu tình"
+      },
+      {
+        "id": 227,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "thánh thót (d.5)\nlom khom (d.6)",
+        "quote": "Giọt nước hữu tình rơi thánh thót,\nCon thuyền vô trạo cúi lom khom.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: thánh thót (d.5)\nlom khom (d.6)"
+      },
+      {
+        "id": 228,
+        "line": 5,
+        "lines": [
+          5
+        ],
+        "text": "thánh thót",
+        "quote": "Giọt nước hữu tình rơi thánh thót,",
+        "category": "Ngữ âm",
+        "device": "Tượng thanh",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "226",
+        "explanation": "Dấu hiệu nhận diện: thánh thót"
+      },
+      {
+        "id": 229,
+        "line": 6,
+        "lines": [
+          6
+        ],
+        "text": "vô trạo",
+        "quote": "Con thuyền vô trạo cúi lom khom.",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: vô trạo"
+      },
+      {
+        "id": 230,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "Lâm tuyền",
+        "quote": "Lâm tuyền quyến cả phồn hoa lại,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: Lâm tuyền"
+      },
+      {
+        "id": 231,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "phồn hoa",
+        "quote": "Lâm tuyền quyến cả phồn hoa lại,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: phồn hoa"
+      }
+    ]
+  },
+  {
+    "id": "cho-troi-chua-thay",
+    "title": "Chợ Trời chùa Thầy",
+    "page": 49,
+    "lineCount": 8,
+    "image": "images/cho-troi-chua-thay.png",
+    "lines": [
+      "Hóa công xây đắp đã bao đời,",
+      "Nọ cảnh Sài Sơn có chợ Trời.",
+      "Buổi sớm gió đưa, trưa nắng đứng,",
+      "Ban chiều mây họp, tối trăng chơi.",
+      "Bày hàng hoa quả tư mùa sẵn,",
+      "Mở phố giang sơn bốn mặt ngồi.",
+      "Bán lợi mua danh nào những kẻ.",
+      "Chẳng lên mặc cả một đôi lời?"
+    ],
+    "annotations": [
+      {
+        "id": 232,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "Hóa công",
+        "quote": "Hóa công xây đắp đã bao đời,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: Hóa công"
+      },
+      {
+        "id": 233,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "buổi sớm, trưa, ban chiều, tối (d.3-4)",
+        "quote": "Buổi sớm gió đưa, trưa nắng đứng,\nBan chiều mây họp, tối trăng chơi.",
+        "category": "Cú pháp",
+        "device": "Liệt kê",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "96",
+        "explanation": "Dấu hiệu nhận diện: buổi sớm, trưa, ban chiều, tối (d.3-4)"
+      },
+      {
+        "id": 234,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Buổi sớm gió đưa, trưa nắng đứng / Ban chiều mây họp, tối trăng chơi (d.3-4)",
+        "quote": "Buổi sớm gió đưa, trưa nắng đứng,\nBan chiều mây họp, tối trăng chơi.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Buổi sớm gió đưa, trưa nắng đứng / Ban chiều mây họp, tối trăng chơi (d.3-4)"
+      },
+      {
+        "id": 235,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "mây họp (d.4)\ntrăng chơi (d.4)",
+        "quote": "Ban chiều mây họp, tối trăng chơi.",
+        "category": "Ngữ nghĩa",
+        "device": "Nhân hóa",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "63-64",
+        "explanation": "Dấu hiệu nhận diện: mây họp (d.4)\ntrăng chơi (d.4)"
+      },
+      {
+        "id": 236,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "bày hàng… mở phố (d.5-6)",
+        "quote": "Bày hàng hoa quả tư mùa sẵn,\nMở phố giang sơn bốn mặt ngồi.",
+        "category": "Ngữ nghĩa",
+        "device": "Ẩn dụ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "52",
+        "explanation": "Dấu hiệu nhận diện: bày hàng… mở phố (d.5-6)"
+      },
+      {
+        "id": 237,
+        "line": 6,
+        "lines": [
+          6
+        ],
+        "text": "giang sơn",
+        "quote": "Mở phố giang sơn bốn mặt ngồi.",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: giang sơn"
+      },
+      {
+        "id": 238,
+        "line": 7,
+        "lines": [
+          7,
+          8
+        ],
+        "text": "Bán lợi mua danh nào những kẻ / Chẳng lên mặc cả một đôi lời? (d.7-8)",
+        "quote": "Bán lợi mua danh nào những kẻ.\nChẳng lên mặc cả một đôi lời?",
+        "category": "Cú pháp",
+        "device": "Câu hỏi tu từ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "194-195",
+        "explanation": "Dấu hiệu nhận diện: Bán lợi mua danh nào những kẻ / Chẳng lên mặc cả một đôi lời? (d.7-8)"
+      }
+    ]
+  },
+  {
+    "id": "hang-thanh-hoa",
+    "title": "Hang Thánh Hóa",
+    "page": 50,
+    "lineCount": 8,
+    "image": "images/hang-thanh-hoa.png",
+    "lines": [
+      "Khen thay con tạo khéo khôn phàm",
+      "Một đố giương ra biết mấy ngoàm.",
+      "Lường đá cỏ leo sờ rậm rạp,",
+      "Lách khe nước rỉ mó lam nham.",
+      "Một sư đầu trọc ngồi khua mõ,",
+      "Hai tiểu lưng tròn đứng giữa am.",
+      "Đến mới biết là hang Thánh Hóa,",
+      "Chồn chân mỏi gối vẫn còn ham!"
+    ],
+    "annotations": [
+      {
+        "id": 239,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Lường đá cỏ leo sờ rậm rạp / Lách khe nước rỉ mó lam nham (d.3-4)",
+        "quote": "Lường đá cỏ leo sờ rậm rạp,\nLách khe nước rỉ mó lam nham.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Lường đá cỏ leo sờ rậm rạp / Lách khe nước rỉ mó lam nham (d.3-4)"
+      },
+      {
+        "id": 240,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "rậm rạp (d.3); lam nham (d.4)",
+        "quote": "Lường đá cỏ leo sờ rậm rạp,\nLách khe nước rỉ mó lam nham.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: rậm rạp (d.3); lam nham (d.4)"
+      },
+      {
+        "id": 241,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Một sư đầu trọc ngồi khua mõ / Hai tiểu lưng tròn đứng giữa am (d.5-6)",
+        "quote": "Một sư đầu trọc ngồi khua mõ,\nHai tiểu lưng tròn đứng giữa am.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Một sư đầu trọc ngồi khua mõ / Hai tiểu lưng tròn đứng giữa am (d.5-6)"
+      },
+      {
+        "id": 242,
+        "line": 8,
+        "lines": [
+          8
+        ],
+        "text": "chồn chân mỏi gối / vẫn còn ham (d.8)",
+        "quote": "Chồn chân mỏi gối vẫn còn ham!",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: chồn chân mỏi gối / vẫn còn ham (d.8)"
+      }
+    ]
+  },
+  {
+    "id": "hang-cac-co",
+    "title": "Hang Cắc Cớ",
+    "page": 51,
+    "lineCount": 8,
+    "image": "images/hang-cac-co.png",
+    "lines": [
+      "Trời đất sinh ra đá một chòm,",
+      "Nứt làm hai mảnh hỏm hòm hom.",
+      "Kẽ hầm rêu mốc trơ toen hoẻn,",
+      "Luồng gió thông reo vỗ phập phòm.",
+      "Giọt nước hữu tình rơi lõm bõm,",
+      "Con đường vô ngạn tối om om.",
+      "Khen ai đẽo đá tài xuyên tạc",
+      "Khéo hớ hênh ra lắm kẻ dòm!"
+    ],
+    "annotations": [
+      {
+        "id": 243,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "hỏm hòm hom (d.2)",
+        "quote": "Nứt làm hai mảnh hỏm hòm hom.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: hỏm hòm hom (d.2)"
+      },
+      {
+        "id": 244,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Kẽ hầm rêu mốc trơ toen hoẻn / Luồng gió thông reo vỗ phập phòm (d.3-4)",
+        "quote": "Kẽ hầm rêu mốc trơ toen hoẻn,\nLuồng gió thông reo vỗ phập phòm.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Kẽ hầm rêu mốc trơ toen hoẻn / Luồng gió thông reo vỗ phập phòm (d.3-4)"
+      },
+      {
+        "id": 245,
+        "line": 3,
+        "lines": [
+          3,
+          8
+        ],
+        "text": "toen hoẻn (d.3)\nhớ hênh (d.8)",
+        "quote": "Kẽ hầm rêu mốc trơ toen hoẻn,\nKhéo hớ hênh ra lắm kẻ dòm!",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: toen hoẻn (d.3)\nhớ hênh (d.8)"
+      },
+      {
+        "id": 246,
+        "line": 4,
+        "lines": [
+          4,
+          5,
+          6
+        ],
+        "text": "phập phòm (d.4); lõm bõm (d.5); om om (d.6)",
+        "quote": "Luồng gió thông reo vỗ phập phòm.\nGiọt nước hữu tình rơi lõm bõm,\nCon đường vô ngạn tối om om.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 3,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: phập phòm (d.4); lõm bõm (d.5); om om (d.6)"
+      },
+      {
+        "id": 247,
+        "line": 5,
+        "lines": [
+          5
+        ],
+        "text": "Giọt nước hữu tình (d.5)",
+        "quote": "Giọt nước hữu tình rơi lõm bõm,",
+        "category": "Ngữ nghĩa",
+        "device": "Nhân hóa",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "63-64",
+        "explanation": "Dấu hiệu nhận diện: Giọt nước hữu tình (d.5)"
+      },
+      {
+        "id": 248,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Giọt nước hữu tình rơi lõm bõm / Con đường vô ngạn tối om om (d.5-6)",
+        "quote": "Giọt nước hữu tình rơi lõm bõm,\nCon đường vô ngạn tối om om.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Giọt nước hữu tình rơi lõm bõm / Con đường vô ngạn tối om om (d.5-6)"
+      },
+      {
+        "id": 249,
+        "line": 5,
+        "lines": [
+          5
+        ],
+        "text": "hữu tình",
+        "quote": "Giọt nước hữu tình rơi lõm bõm,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: hữu tình"
+      },
+      {
+        "id": 250,
+        "line": 6,
+        "lines": [
+          6
+        ],
+        "text": "vô ngạn",
+        "quote": "Con đường vô ngạn tối om om.",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: vô ngạn"
+      },
+      {
+        "id": 251,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "xuyên tạc",
+        "quote": "Khen ai đẽo đá tài xuyên tạc",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: xuyên tạc"
+      },
+      {
+        "id": 252,
+        "line": 4,
+        "lines": [
+          4,
+          5
+        ],
+        "text": "phập phòm (d.4); lõm bõm (d.5)",
+        "quote": "Luồng gió thông reo vỗ phập phòm.\nGiọt nước hữu tình rơi lõm bõm,",
+        "category": "Ngữ âm",
+        "device": "Tượng thanh",
+        "classification": "Biện pháp tu từ",
+        "count": 2,
+        "reference": "226",
+        "explanation": "Dấu hiệu nhận diện: phập phòm (d.4); lõm bõm (d.5)"
+      }
+    ]
+  },
+  {
+    "id": "kem-trong",
+    "title": "Kẽm Trống",
+    "page": 52,
+    "lineCount": 8,
+    "image": "images/kem-trong.png",
+    "lines": [
+      "Hai bên thì núi, giữa thì sông.",
+      "Có phải đây là Kẽm Trống không?",
+      "Gió giật sườn non khua lắc cắc,",
+      "Sóng dồn mặt nước vỗ long bong.",
+      "Ở trong hang núi còn hơi hẹp,",
+      "Ra khỏi đầu non đã rộng thùng.",
+      "Qua cửa mình ơi! Nên ngắm lại,",
+      "Nào ai có biết nỗi bưng bồng."
+    ],
+    "annotations": [
+      {
+        "id": 253,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "hai bên thì núi / giữa thì sông (d.1)",
+        "quote": "Hai bên thì núi, giữa thì sông.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: hai bên thì núi / giữa thì sông (d.1)"
+      },
+      {
+        "id": 254,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Gió giật sườn non khua lắc cắc / Sóng dồn mặt nước vỗ long bong (d.3-4)",
+        "quote": "Gió giật sườn non khua lắc cắc,\nSóng dồn mặt nước vỗ long bong.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Gió giật sườn non khua lắc cắc / Sóng dồn mặt nước vỗ long bong (d.3-4)"
+      },
+      {
+        "id": 255,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "lắc cắc (d.3); long bong (d.4)",
+        "quote": "Gió giật sườn non khua lắc cắc,\nSóng dồn mặt nước vỗ long bong.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: lắc cắc (d.3); long bong (d.4)"
+      },
+      {
+        "id": 256,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "ở trong… hẹp / ra khỏi… rộng (d.5-6)",
+        "quote": "Ở trong hang núi còn hơi hẹp,\nRa khỏi đầu non đã rộng thùng.",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: ở trong… hẹp / ra khỏi… rộng (d.5-6)"
+      },
+      {
+        "id": 257,
+        "line": 8,
+        "lines": [
+          8
+        ],
+        "text": "Nào ai có biết nỗi bưng bồng (d.8)",
+        "quote": "Nào ai có biết nỗi bưng bồng.",
+        "category": "Cú pháp",
+        "device": "Câu hỏi tu từ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "194-195",
+        "explanation": "Dấu hiệu nhận diện: Nào ai có biết nỗi bưng bồng (d.8)"
+      },
+      {
+        "id": 258,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "lắc cắc (d.3); long bong (d.4)",
+        "quote": "Gió giật sườn non khua lắc cắc,\nSóng dồn mặt nước vỗ long bong.",
+        "category": "Ngữ âm",
+        "device": "Tượng thanh",
+        "classification": "Biện pháp tu từ",
+        "count": 2,
+        "reference": "226",
+        "explanation": "Dấu hiệu nhận diện: lắc cắc (d.3); long bong (d.4)"
+      }
+    ]
+  },
+  {
+    "id": "quan-khanh",
+    "title": "Quán Khánh",
+    "page": 53,
+    "lineCount": 8,
+    "image": "images/quan-khanh.png",
+    "lines": [
+      "Đứng chéo trông theo cảnh hắt heo,",
+      "Đường đi thiên thẹo quán cheo leo.",
+      "Lợp lều mái cỏ tranh xơ xác,",
+      "Xo kẽ kèo tre đốt khẳng kheo.",
+      "Ba chạc cây xanh hình uốn éo,",
+      "Một dòng nước biếc cảnh leo teo.",
+      "Thú vui quên cả niềm lo cũ,",
+      "Kìa cái diều ai nó lộn lèo."
+    ],
+    "annotations": [
+      {
+        "id": 259,
+        "line": 1,
+        "lines": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "text": "chéo, theo, heo, thẹo, cheo, leo, kheo, éo, leo, teo",
+        "quote": "Đứng chéo trông theo cảnh hắt heo,\nĐường đi thiên thẹo quán cheo leo.\nLợp lều mái cỏ tranh xơ xác,\nXo kẽ kèo tre đốt khẳng kheo.\nBa chạc cây xanh hình uốn éo,\nMột dòng nước biếc cảnh leo teo.",
+        "category": "Ngữ âm",
+        "device": "Điệp vần",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "222-223",
+        "explanation": "Dấu hiệu nhận diện: chéo, theo, heo, thẹo, cheo, leo, kheo, éo, leo, teo"
+      },
+      {
+        "id": 260,
+        "line": 1,
+        "lines": [
+          1,
+          2,
+          5,
+          6
+        ],
+        "text": "hắt heo (d.1)\nthiên thẹo (d.2)\ncheo leo (d.2)\nuốn éo (d.5)\nleo teo (d.6)",
+        "quote": "Đứng chéo trông theo cảnh hắt heo,\nĐường đi thiên thẹo quán cheo leo.\nBa chạc cây xanh hình uốn éo,\nMột dòng nước biếc cảnh leo teo.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 5,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: hắt heo (d.1)\nthiên thẹo (d.2)\ncheo leo (d.2)\nuốn éo (d.5)\nleo teo (d.6)"
+      },
+      {
+        "id": 261,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Lợp lều mái cỏ tranh xơ xác / Xo kẽ kèo tre đốt khẳng kheo (d.3-4)",
+        "quote": "Lợp lều mái cỏ tranh xơ xác,\nXo kẽ kèo tre đốt khẳng kheo.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Lợp lều mái cỏ tranh xơ xác / Xo kẽ kèo tre đốt khẳng kheo (d.3-4)"
+      },
+      {
+        "id": 262,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "xơ xác (d.3); khẳng kheo (d.4)",
+        "quote": "Lợp lều mái cỏ tranh xơ xác,\nXo kẽ kèo tre đốt khẳng kheo.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: xơ xác (d.3); khẳng kheo (d.4)"
+      },
+      {
+        "id": 263,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Ba chạc cây xanh hình uốn éo / Một dòng nước biếc cảnh leo teo (d.5-6)",
+        "quote": "Ba chạc cây xanh hình uốn éo,\nMột dòng nước biếc cảnh leo teo.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Ba chạc cây xanh hình uốn éo / Một dòng nước biếc cảnh leo teo (d.5-6)"
+      },
+      {
+        "id": 264,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Lợp lều / xơ xác / Xo / kẽ kèo",
+        "quote": "Lợp lều mái cỏ tranh xơ xác,\nXo kẽ kèo tre đốt khẳng kheo.",
+        "category": "Ngữ âm",
+        "device": "Điệp phụ âm đầu",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "222",
+        "explanation": "Dấu hiệu nhận diện: Lợp lều / xơ xác / Xo / kẽ kèo"
+      }
+    ]
+  },
+  {
+    "id": "deo-ba-doi",
+    "title": "Đèo Ba Dội",
+    "page": 54,
+    "lineCount": 8,
+    "image": "images/deo-ba-doi.png",
+    "lines": [
+      "Một đèo, một đèo, lại một đèo,",
+      "Khen ai khéo tạc cảnh cheo leo.",
+      "Cửa con đỏ loét tùm hum nóc.",
+      "Hòn đá xanh rì lún phún rêu.",
+      "Lắt lẻo cành thông cơn gió thốc,",
+      "Đầm đìa lá liễu giọt sương gieo.",
+      "Hiền nhân quân tử là ai chẳng",
+      "Mỏi gối chồn chân vẫn muốn trèo."
+    ],
+    "annotations": [
+      {
+        "id": 265,
+        "line": 1,
+        "lines": [
+          1
+        ],
+        "text": "một đèo, một đèo, lại một đèo (d.1)",
+        "quote": "Một đèo, một đèo, lại một đèo,",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: một đèo, một đèo, lại một đèo (d.1)"
+      },
+      {
+        "id": 266,
+        "line": 2,
+        "lines": [
+          2,
+          3,
+          5,
+          6
+        ],
+        "text": "cheo leo (d.2)\ntùm hum (d.3)\nlắt lẻo (d.5)\nđầm đìa (d.6)",
+        "quote": "Khen ai khéo tạc cảnh cheo leo.\nCửa con đỏ loét tùm hum nóc.\nLắt lẻo cành thông cơn gió thốc,\nĐầm đìa lá liễu giọt sương gieo.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 4,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: cheo leo (d.2)\ntùm hum (d.3)\nlắt lẻo (d.5)\nđầm đìa (d.6)"
+      },
+      {
+        "id": 267,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Cửa con đỏ loét tùm hum nóc / Hòn đá xanh rì lún phún rêu (d.3-4)",
+        "quote": "Cửa con đỏ loét tùm hum nóc.\nHòn đá xanh rì lún phún rêu.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Cửa con đỏ loét tùm hum nóc / Hòn đá xanh rì lún phún rêu (d.3-4)"
+      },
+      {
+        "id": 268,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "đỏ loét; xanh rì",
+        "quote": "Cửa con đỏ loét tùm hum nóc.\nHòn đá xanh rì lún phún rêu.",
+        "category": "Từ vựng",
+        "device": "Từ hội thoại",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "22",
+        "explanation": "Dấu hiệu nhận diện: đỏ loét; xanh rì"
+      },
+      {
+        "id": 269,
+        "line": 4,
+        "lines": [
+          4
+        ],
+        "text": "lún phún (d.4)",
+        "quote": "Hòn đá xanh rì lún phún rêu.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: lún phún (d.4)"
+      },
+      {
+        "id": 270,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Lắt lẻo cành thông (d.5); Đầm đìa lá liễu (d.6)",
+        "quote": "Lắt lẻo cành thông cơn gió thốc,\nĐầm đìa lá liễu giọt sương gieo.",
+        "category": "Cú pháp",
+        "device": "Đảo ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "111",
+        "explanation": "Dấu hiệu nhận diện: Lắt lẻo cành thông (d.5); Đầm đìa lá liễu (d.6)"
+      },
+      {
+        "id": 271,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Lắt lẻo cành thông cơn gió thốc / Đầm đìa lá liễu giọt sương gieo (d.5-6)",
+        "quote": "Lắt lẻo cành thông cơn gió thốc,\nĐầm đìa lá liễu giọt sương gieo.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Lắt lẻo cành thông cơn gió thốc / Đầm đìa lá liễu giọt sương gieo (d.5-6)"
+      },
+      {
+        "id": 272,
+        "line": 7,
+        "lines": [
+          7,
+          8
+        ],
+        "text": "Hiền nhân quân tử là ai chẳng / Mỏi gối chồn chân vẫn muốn trèo (d.7-8)",
+        "quote": "Hiền nhân quân tử là ai chẳng\nMỏi gối chồn chân vẫn muốn trèo.",
+        "category": "Cú pháp",
+        "device": "Câu hỏi tu từ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "194-195",
+        "explanation": "Dấu hiệu nhận diện: Hiền nhân quân tử là ai chẳng / Mỏi gối chồn chân vẫn muốn trèo (d.7-8)"
+      },
+      {
+        "id": 273,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "Hiền nhân; quân tử",
+        "quote": "Hiền nhân quân tử là ai chẳng",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: Hiền nhân; quân tử"
+      },
+      {
+        "id": 274,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Lắt lẻo / lá liễu; cành / cơn",
+        "quote": "Lắt lẻo cành thông cơn gió thốc,\nĐầm đìa lá liễu giọt sương gieo.",
+        "category": "Ngữ âm",
+        "device": "Điệp phụ âm đầu",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "222",
+        "explanation": "Dấu hiệu nhận diện: Lắt lẻo / lá liễu; cành / cơn"
+      }
+    ]
+  },
+  {
+    "id": "canh-chua-ban-dem",
+    "title": "Cảnh chùa ban đêm",
+    "page": 55,
+    "lineCount": 8,
+    "image": "images/canh-chua-ban-dem.png",
+    "lines": [
+      "Tình cảnh ấy, nước non này,",
+      "Dẫu không Bồng Đảo cũng Tiên đây.",
+      "Hành Sơn mực điểm đôi hàng nhạn",
+      "Thứu Lĩnh đen trùm một thức mây.",
+      "Lấp ló đầu non vừng nguyệt chếch,",
+      "Phất phơ sườn núi lá thu bay.",
+      "Hỡi người quân tử đi đâu đó,",
+      "Thấy cảnh sao mà đứng lượm tay."
+    ],
+    "annotations": [
+      {
+        "id": 275,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Hành Sơn mực điểm đôi hàng nhạn / Thứu Lĩnh đen trùm một thức mây (d.3-4)",
+        "quote": "Hành Sơn mực điểm đôi hàng nhạn\nThứu Lĩnh đen trùm một thức mây.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Hành Sơn mực điểm đôi hàng nhạn / Thứu Lĩnh đen trùm một thức mây (d.3-4)"
+      },
+      {
+        "id": 276,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Lấp ló đầu non vừng nguyệt chếch (d.5)\nPhất phơ sườn núi lá thu bay (d.6)",
+        "quote": "Lấp ló đầu non vừng nguyệt chếch,\nPhất phơ sườn núi lá thu bay.",
+        "category": "Cú pháp",
+        "device": "Đảo ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "111",
+        "explanation": "Dấu hiệu nhận diện: Lấp ló đầu non vừng nguyệt chếch (d.5)\nPhất phơ sườn núi lá thu bay (d.6)"
+      },
+      {
+        "id": 277,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Lấp ló đầu non vừng nguyệt chếch / Phất phơ sườn núi lá thu bay (d.5-6)",
+        "quote": "Lấp ló đầu non vừng nguyệt chếch,\nPhất phơ sườn núi lá thu bay.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Lấp ló đầu non vừng nguyệt chếch / Phất phơ sườn núi lá thu bay (d.5-6)"
+      },
+      {
+        "id": 278,
+        "line": 5,
+        "lines": [
+          5
+        ],
+        "text": "nguyệt",
+        "quote": "Lấp ló đầu non vừng nguyệt chếch,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: nguyệt"
+      },
+      {
+        "id": 279,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "lấp ló (d.5); phất phơ (d.6)",
+        "quote": "Lấp ló đầu non vừng nguyệt chếch,\nPhất phơ sườn núi lá thu bay.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 2,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: lấp ló (d.5); phất phơ (d.6)"
+      },
+      {
+        "id": 280,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "quân tử",
+        "quote": "Hỡi người quân tử đi đâu đó,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: quân tử"
+      }
+    ]
+  },
+  {
+    "id": "trang-thu",
+    "title": "Trăng thu",
+    "page": 57,
+    "lineCount": 8,
+    "image": "images/trang-thu.png",
+    "lines": [
+      "Một trái trăng thu chín mõm mòm,",
+      "Nảy vừng quế đỏ đỏ lòm lom!",
+      "Giữa in chiếc bích khuôn còn méo,",
+      "Ngoài khép đôi cung cánh vẫn khòm.",
+      "Ghét mặt kẻ trần đua xói móc,",
+      "Ngứa gan thằng Cuội đứng lom khom.",
+      "Hỡi người bẻ quế rằng ai đó,",
+      "Đó có Hằng Nga ghé mắt dòm."
+    ],
+    "annotations": [
+      {
+        "id": 281,
+        "line": 1,
+        "lines": [
+          1,
+          2
+        ],
+        "text": "trái trăng thu chín (d.1)",
+        "quote": "Một trái trăng thu chín mõm mòm,\nNảy vừng quế đỏ đỏ lòm lom!",
+        "category": "Ngữ nghĩa",
+        "device": "Ẩn dụ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "52",
+        "explanation": "Dấu hiệu nhận diện: trái trăng thu chín (d.1)"
+      },
+      {
+        "id": 282,
+        "line": 1,
+        "lines": [
+          1,
+          2,
+          6
+        ],
+        "text": "mõm mòm (d.1)\nlòm lom (d.2)\nlom khom (d.6)",
+        "quote": "Một trái trăng thu chín mõm mòm,\nNảy vừng quế đỏ đỏ lòm lom!\nNgứa gan thằng Cuội đứng lom khom.",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 3,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: mõm mòm (d.1)\nlòm lom (d.2)\nlom khom (d.6)"
+      },
+      {
+        "id": 283,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Giữa in chiếc bích khuôn còn méo / Ngoài khép đôi cung cánh vẫn khòm (d.3-4)",
+        "quote": "Giữa in chiếc bích khuôn còn méo,\nNgoài khép đôi cung cánh vẫn khòm.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Giữa in chiếc bích khuôn còn méo / Ngoài khép đôi cung cánh vẫn khòm (d.3-4)"
+      },
+      {
+        "id": 284,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Ghét mặt kẻ trần đua xói móc / Ngứa gan thằng Cuội đứng lom khom (d.5-6)",
+        "quote": "Ghét mặt kẻ trần đua xói móc,\nNgứa gan thằng Cuội đứng lom khom.",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Ghét mặt kẻ trần đua xói móc / Ngứa gan thằng Cuội đứng lom khom (d.5-6)"
+      },
+      {
+        "id": 285,
+        "line": 5,
+        "lines": [
+          5
+        ],
+        "text": "trần",
+        "quote": "Ghét mặt kẻ trần đua xói móc,",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: trần"
+      },
+      {
+        "id": 286,
+        "line": 6,
+        "lines": [
+          6,
+          7,
+          8
+        ],
+        "text": "Cuội, người bẻ quế, Hằng Nga (d.6-8)",
+        "quote": "Ngứa gan thằng Cuội đứng lom khom.\nHỡi người bẻ quế rằng ai đó,\nĐó có Hằng Nga ghé mắt dòm.",
+        "category": "Ngữ nghĩa",
+        "device": "Dẫn ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "77-78",
+        "explanation": "Dấu hiệu nhận diện: Cuội, người bẻ quế, Hằng Nga (d.6-8)"
+      },
+      {
+        "id": 287,
+        "line": 6,
+        "lines": [
+          6
+        ],
+        "text": "ngứa gan (d.6)",
+        "quote": "Ngứa gan thằng Cuội đứng lom khom.",
+        "category": "Từ vựng",
+        "device": "Từ hội thoại",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "22",
+        "explanation": "Dấu hiệu nhận diện: ngứa gan (d.6)"
+      }
+    ]
+  },
+  {
+    "id": "hoi-trang",
+    "title": "Hỏi trăng",
+    "page": 58,
+    "lineCount": 8,
+    "image": "images/hoi-trang.png",
+    "lines": [
+      "Mấy vạn năm nay vẫn hãy còn,",
+      "Cớ sao khi khuyết lại khi tròn?",
+      "Hỏi con Thỏ Ngọc đã bao tuổi?",
+      "Chứ chị Hằng Nga đã mấy con?",
+      "Đêm vắng cớ chi phô tuyết trắng?",
+      "Ngày xanh sao lại thẹn vừng son?",
+      "Năm canh lơ lửng chờ ai đó?",
+      "Hay có tình riêng với nước non?"
+    ],
+    "annotations": [
+      {
+        "id": 288,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "khi khuyết / khi tròn",
+        "quote": "Cớ sao khi khuyết lại khi tròn?",
+        "category": "Cú pháp",
+        "device": "Điệp ngữ",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "93-94",
+        "explanation": "Dấu hiệu nhận diện: khi khuyết / khi tròn"
+      },
+      {
+        "id": 289,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "khuyết / tròn",
+        "quote": "Cớ sao khi khuyết lại khi tròn?",
+        "category": "Ngữ nghĩa",
+        "device": "Phản ngữ",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "165",
+        "explanation": "Dấu hiệu nhận diện: khuyết / tròn"
+      },
+      {
+        "id": 290,
+        "line": 2,
+        "lines": [
+          2
+        ],
+        "text": "khuyết",
+        "quote": "Cớ sao khi khuyết lại khi tròn?",
+        "category": "Từ vựng",
+        "device": "Từ Hán - Việt",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "15-17",
+        "explanation": "Dấu hiệu nhận diện: khuyết"
+      },
+      {
+        "id": 291,
+        "line": 3,
+        "lines": [
+          3,
+          4
+        ],
+        "text": "Hỏi con Thỏ Ngọc đã bao tuổi / Chứ chị Hằng Nga đã mấy con (d.3-4)",
+        "quote": "Hỏi con Thỏ Ngọc đã bao tuổi?\nChứ chị Hằng Nga đã mấy con?",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Hỏi con Thỏ Ngọc đã bao tuổi / Chứ chị Hằng Nga đã mấy con (d.3-4)"
+      },
+      {
+        "id": 292,
+        "line": 5,
+        "lines": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "text": "phô tuyết trắng, thẹn vừng son, chờ ai đó, có tình riêng (d.5-8)",
+        "quote": "Đêm vắng cớ chi phô tuyết trắng?\nNgày xanh sao lại thẹn vừng son?\nNăm canh lơ lửng chờ ai đó?\nHay có tình riêng với nước non?",
+        "category": "Ngữ nghĩa",
+        "device": "Nhân hóa",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "63-64",
+        "explanation": "Dấu hiệu nhận diện: phô tuyết trắng, thẹn vừng son, chờ ai đó, có tình riêng (d.5-8)"
+      },
+      {
+        "id": 293,
+        "line": 5,
+        "lines": [
+          5,
+          6
+        ],
+        "text": "Đêm vắng cớ chi phô tuyết trắng / Ngày xanh sao lại thẹn vừng son (d.5-6)",
+        "quote": "Đêm vắng cớ chi phô tuyết trắng?\nNgày xanh sao lại thẹn vừng son?",
+        "category": "Cú pháp",
+        "device": "Sóng đôi",
+        "classification": "Biện pháp tu từ",
+        "count": 1,
+        "reference": "184",
+        "explanation": "Dấu hiệu nhận diện: Đêm vắng cớ chi phô tuyết trắng / Ngày xanh sao lại thẹn vừng son (d.5-6)"
+      },
+      {
+        "id": 294,
+        "line": 7,
+        "lines": [
+          7
+        ],
+        "text": "lơ lửng (d.7)",
+        "quote": "Năm canh lơ lửng chờ ai đó?",
+        "category": "Từ vựng",
+        "device": "Từ láy",
+        "classification": "Phương tiện tu từ",
+        "count": 1,
+        "reference": "33",
+        "explanation": "Dấu hiệu nhận diện: lơ lửng (d.7)"
+      }
+    ]
+  }
+]
