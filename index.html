@@ -2,499 +2,497 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Xuân Hương — Thi ngữ</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif:wght@400;500;600;700&display=swap');
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-:root {
-  --paper: #f8f4eb;
-  --ink: #302d28;
-  --red: #923e36;
-  --gold: #b58a50;
-  --green: #52796f;
-  --purple: #926583;
-  --blue: #537e9b;
-}
-* {
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-body {
-  margin: 0;
-  background: var(--paper);
-  color: var(--ink);
-  font-family: 'Be Vietnam Pro', sans-serif;
-}
-h1, h2, h3 {
-  font-family: 'Noto Serif', Georgia, serif;
-}
-nav {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(248,244,235,.96);
-  border-bottom: 1px solid #d9cbb8;
-  padding: 20px 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 20px;
-}
-.logo {
-  color: var(--red);
-  font-family: 'Noto Serif', serif;
-  font-weight: 700;
-  letter-spacing: 3px;
-}
-nav a {
-  color: var(--ink);
-  text-decoration: none;
-  font-size: 13px;
-  margin-right: 18px;
-}
-nav a:hover {
-  color: var(--red);
-}
-.hero {
-  min-height: 620px;
-  display: grid;
-  grid-template-columns: 1.2fr 1fr;
-  align-items: center;
-  padding: 70px 8%;
-  background: radial-gradient(
-    ellipse at 85% 40%, #e8d4bc, transparent 65%
-  );
-}
-.eyebrow {
-  color: var(--red);
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  font-size: 11px;
-  font-weight: 600;
-}
-h1 {
-  font-size: clamp(45px, 7vw, 100px);
-  line-height: 1.2;
-  font-weight: 500;
-  margin: 25px 0;
-}
-.hero p {
-  max-width: 650px;
-  font-size: 17px;
-  line-height: 1.9;
-}
-.button {
-  display: inline-block;
-  padding: 15px 25px;
-  background: var(--red);
-  color: white;
-  text-decoration: none;
-  border-radius: 4px;
-  margin-top: 20px;
-  transition: .3s;
-}
-.button:hover {
-  background: #71312b;
-  transform: translateY(-3px);
-}
-.art {
-  position: relative;
-  padding: 25px;
-  animation: appear 1.5s ease;
-}
-.art svg {
-  width: 100%;
-  max-height: 480px;
-}
-@keyframes appear {
-  from {opacity: 0; transform: translateY(20px);}
-  to {opacity: 1; transform: translateY(0);}
-}
-.stats {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  padding: 35px 8%;
-  background: #eee5d5;
-  text-align: center;
-  gap: 20px;
-}
-.stat strong {
-  display: block;
-  color: var(--red);
-  font: 500 48px 'Noto Serif', serif;
-}
-.stat span {
-  font-size: 13px;
-}
-section {
-  padding: 70px 8%;
-  scroll-margin-top: 100px;
-}
-section h2 {
-  font-size: 36px;
-  font-weight: 500;
-  margin-bottom: 15px;
-}
-.description {
-  line-height: 1.8;
-  color: #756c61;
-}
-.grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
-  margin-top: 35px;
-}
-.card {
-  background: #fffdf7;
-  padding: 25px;
-  border-top: 4px solid var(--accent);
-  border-radius: 5px;
-  box-shadow: 0 5px 20px #45331c09;
-  transition: .3s;
-}
-.card:hover {
-  transform: translateY(-7px);
-  box-shadow: 0 10px 25px #45331c15;
-}
-.card h3 {
-  color: var(--accent);
-  font-size: 23px;
-}
-.card p {
-  font-size: 14px;
-  line-height: 1.8;
-}
-.number {
-  font-family: 'Noto Serif', serif;
-  font-size: 36px;
-  color: var(--accent);
-}
-#library {
-  background: #eee7db;
-}
-.poem-layout {
-  display: grid;
-  grid-template-columns: 1fr 50px 1fr;
-  align-items: center;
-  gap: 20px;
-  margin-top: 30px;
-}
-.poem, .analysis {
-  background: #fffdf7;
-  padding: 35px;
-  border-radius: 5px;
-}
-.poem {
-  font-family: 'Noto Serif', serif;
-  font-size: 20px;
-  line-height: 2.2;
-}
-.word {
-  background: #dce9df;
-  color: #365b50;
-  border: none;
-  font: inherit;
-  padding: 3px 6px;
-  cursor: pointer;
-  border-bottom: 2px solid var(--green);
-}
-.word:hover, .word.active {
-  background: var(--green);
-  color: white;
-}
-.arrow {
-  color: var(--gold);
-  font-size: 35px;
-  text-align: center;
-}
-.analysis {
-  border-left: 4px solid var(--green);
-  line-height: 1.8;
-}
-.analysis h3 {
-  color: var(--green);
-}
-.source {
-  font-size: 12px;
-  color: #85796b;
-  line-height: 1.8;
-}
-.bar-row {
-  margin: 25px 0;
-}
-.bar-label {
-  display: flex;
-  justify-content: space-between;
-  gap: 10px;
-  font-size: 14px;
-  margin-bottom: 10px;
-}
-.bar {
-  height: 13px;
-  background: #e6ddce;
-  border-radius: 20px;
-  overflow: hidden;
-}
-.bar div {
-  height: 100%;
-  border-radius: 20px;
-  background: var(--accent);
-}
-footer {
-  background: #342e28;
-  color: #e8dfd0;
-  padding: 40px 8%;
-  line-height: 1.8;
-  font-size: 13px;
-}
-@media(max-width: 800px) {
-  .hero {grid-template-columns: 1fr;}
-  .grid, .stats {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .poem-layout {
-    grid-template-columns: 1fr;
-  }
-  .arrow {transform: rotate(90deg);}
-  .hero {padding-top: 40px;}
-}
-@media(max-width: 480px) {
-  .grid {grid-template-columns: 1fr;}
-  .poem {padding: 20px; font-size: 17px;}
-}
-</style>
+  <title>Xuân Hương – Thi ngữ | Chu Thùy Dương</title>
+
+  <meta name="author" content="Chu Thùy Dương">
+  <meta name="description" content="Phương tiện và biện pháp tu từ trong thơ Nôm Hồ Xuân Hương dưới góc nhìn phong cách học.">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .hero {
+      background:
+        radial-gradient(ellipse at 90% 40%, #e2d6bb, transparent 65%),
+        #f8f4eb;
+      padding: 65px 7%;
+      gap: 65px;
+    }
+
+    .hero h1 {
+      font-size: clamp(44px, 5.5vw, 80px);
+      line-height: 1.2;
+      letter-spacing: -2px;
+      margin: 25px 0;
+    }
+
+    .hero h1 em {
+      color: #923e36;
+      font-weight: 500;
+    }
+
+    .hero-image {
+      position: relative;
+      padding: 10px;
+      border: 1px solid #b58a50;
+      border-radius: 4px;
+      background: #fffaf0;
+      box-shadow: 15px 18px 0 #d9ccb3;
+      margin: 0;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: auto;
+      object-fit: contain;
+      border-radius: 2px;
+    }
+
+    .hero-image figcaption {
+      padding: 10px 5px 3px;
+      text-align: center;
+      color: #756c61;
+      font-size: 11px;
+    }
+
+    .hero-description {
+      font-size: 17px;
+      max-width: 600px;
+    }
+
+    .author-block {
+      border-left: 2px solid #b58a50;
+      padding-left: 20px;
+      margin: 30px 0;
+    }
+
+    .author-name {
+      font-family: var(--serif);
+      font-size: 23px;
+      color: #354d62;
+      margin: 4px 0;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 25px;
+    }
+
+    .ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      color: #b58a50;
+      padding: 22px;
+    }
+
+    .ornament::before,
+    .ornament::after {
+      content: "";
+      width: 90px;
+      height: 1px;
+      background: #b58a50;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-heading h2 {
+      margin: 10px 0;
+    }
+
+    .section-heading p {
+      max-width: 700px;
+      margin: auto;
+      color: var(--muted);
+    }
+
+    .intro-section {
+      background: #eee5d5;
+    }
+
+    .intro-text {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+      font-family: var(--serif);
+      font-size: 20px;
+      line-height: 2;
+    }
+
+    .chapter-number {
+      font-family: var(--serif);
+      font-size: 45px;
+      color: var(--accent, #b58a50);
+      opacity: .65;
+    }
+
+    .card h3 {
+      margin: 8px 0;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .library-preview {
+      background: #354d62;
+      color: #f8f4eb;
+    }
+
+    .library-preview .eyebrow {
+      color: #d7bc8b;
+    }
+
+    .library-preview p {
+      color: #e0d9cb;
+    }
+
+    .preview-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .preview-item {
+      border: 1px solid #788a96;
+      padding: 30px;
+      border-radius: 4px;
+      background: rgba(255,255,255,.04);
+    }
+
+    .preview-item h3 {
+      color: #ead4a7;
+      margin-top: 0;
+    }
+
+    .project-note {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      padding: 25px 7%;
+      background: #eee5d5;
+    }
+
+    .footer-layout {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 40px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .hero-image {
+        max-width: 550px;
+        margin: auto;
+      }
+
+      .preview-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<nav>
-  <div class="logo">XUÂN HƯƠNG · THI NGỮ</div>
-  <div>
-    <a href="#home">Trang chủ</a>
-    <a href="#theory">Lí thuyết</a>
-    <a href="#survey">Khảo sát</a>
-    <a href="#library">Thư viện thơ</a>
-  </div>
-</nav>
+  <!-- THANH DIEU HUONG -->
 
-<header class="hero" id="home">
-  <div>
-    <div class="eyebrow">
-      Phong cách học tiếng Việt · 2026
-    </div>
-    <h1>Thơ Nôm<br>Hồ Xuân Hương</h1>
-    <p>
-      Khảo sát phương tiện và biện pháp tu từ
-      trong thơ Nôm Hồ Xuân Hương trên các
-      bình diện từ vựng, ngữ nghĩa, cú pháp
-      và ngữ âm.
-    </p>
-    <a class="button" href="#library">
-      Khám phá ngữ liệu →
+  <nav class="navbar">
+    <a class="logo" href="index.html">
+      XUÂN HƯƠNG · THI NGỮ
     </a>
-  </div>
 
-  <div class="art">
-    <svg viewBox="0 0 400 460"
-         xmlns="http://www.w3.org/2000/svg">
-      <circle cx="250" cy="125" r="80"
-              fill="#c48b6c" opacity=".45"/>
-      <path d="M0 310 L100 140 L200 310
-               L290 185 L400 310 V460 H0Z"
-            fill="#839889" opacity=".45"/>
-      <path d="M0 360 Q100 300 200 360
-               T400 340 V460 H0Z"
-            fill="#668678" opacity=".6"/>
-      <ellipse cx="200" cy="400" rx="180" ry="25"
-               fill="#a6b5a0"/>
-      <path d="M200 390 Q185 290 220 210"
-            stroke="#486b50" stroke-width="5"
-            fill="none"/>
-      <path d="M200 340 Q95 260 80 340
-               Q130 390 200 340"
-            fill="#557b65"/>
-      <path d="M220 220 Q160 180 175 140
-               Q210 145 220 220"
-            fill="#c9898a"/>
-      <path d="M220 220 Q285 180 270 140
-               Q230 145 220 220"
-            fill="#c9898a"/>
-      <path d="M220 220 Q180 140 220 105
-               Q260 140 220 220"
-            fill="#e5b3ac"/>
-      <path d="M220 220 Q140 215 145 180
-               Q200 175 220 220"
-            fill="#b9767d"/>
-      <path d="M220 220 Q300 215 295 180
-               Q240 175 220 220"
-            fill="#b9767d"/>
-    </svg>
-  </div>
-</header>
-
-<div class="stats">
-  <div class="stat">
-    <strong>47</strong><span>Bài thơ</span>
-  </div>
-  <div class="stat">
-    <strong>316</strong><span>Dòng thơ</span>
-  </div>
-  <div class="stat">
-    <strong>25</strong><span>Loại hiện tượng tu từ</span>
-  </div>
-  <div class="stat">
-    <strong>4</strong><span>Bình diện ngôn ngữ</span>
-  </div>
-</div>
-
-<section id="theory">
-  <div class="eyebrow">01 — Cơ sở lí thuyết</div>
-  <h2>Bốn bình diện khảo sát</h2>
-  <p class="description">
-    Hệ thống phân loại dựa trên công trình
-    của Đinh Trọng Lạc (1994).
-  </p>
-
-  <div class="grid">
-    <article class="card" style="--accent:#b58a50">
-      <div class="number">01</div>
-      <h3>Từ vựng</h3>
-      <p>Khảo sát các lớp từ ngữ, từ láy,
-         thành ngữ và tương phản từ vựng.</p>
-    </article>
-    <article class="card" style="--accent:#926583">
-      <div class="number">02</div>
-      <h3>Ngữ nghĩa</h3>
-      <p>Khảo sát các hiện tượng chuyển nghĩa,
-         tổ chức hình tượng và nhiều lớp nghĩa.</p>
-    </article>
-    <article class="card" style="--accent:#52796f">
-      <div class="number">03</div>
-      <h3>Cú pháp</h3>
-      <p>Khảo sát cách tổ chức cấu trúc,
-         trật tự và quan hệ giữa các thành phần.</p>
-    </article>
-    <article class="card" style="--accent:#537e9b">
-      <div class="number">04</div>
-      <h3>Ngữ âm</h3>
-      <p>Khảo sát tượng thanh, điệp phụ âm đầu
-         và điệp vần trong lời thơ.</p>
-    </article>
-  </div>
-</section>
-
-<section id="survey">
-  <div class="eyebrow">02 — Kết quả khảo sát</div>
-  <h2>Phân bố các hiện tượng tu từ</h2>
-  <p class="description">
-    Một số hiện tượng tiêu biểu.
-    Tỉ lệ được tính trên tổng số 47 bài thơ.
-  </p>
-  <div id="chart"></div>
-</section>
-
-<section id="library">
-  <div class="eyebrow">03 — Thư viện thơ tương tác</div>
-  <h2>Giếng thơi</h2>
-  <p class="description">
-    Nhấn vào từ ngữ được đánh dấu để xem phân tích.
-  </p>
-  <div class="poem-layout">
-    <div class="poem">
-      Cỏ gà
-      <button class="word"
-        onclick="analyse(0,this)">lún phún</button>
-      <button class="word"
-        onclick="analyse(2,this)">leo</button>
-      quanh mép,<br>
-      Cá diếc
-      <button class="word"
-        onclick="analyse(1,this)">le te</button>
-      lách giữa dòng.
-      <p class="source">
-        Ngữ liệu trích: Lữ Huy Nguyên (2005), tr. 12.
-      </p>
+    <div class="nav-links">
+      <a href="#home" class="active">Trang chủ</a>
+      <a href="#introduction">Giới thiệu</a>
+      <a href="#theory">Lí thuyết</a>
+      <a href="#library">Thư viện thơ</a>
+      <a href="#about">Tác giả</a>
     </div>
-    <div class="arrow">⟶</div>
-    <div class="analysis" id="analysis">
-      <div class="eyebrow">Từ vựng</div>
-      <h3>Từ láy — lún phún</h3>
-      <p>
-        Cụ thể hóa hình ảnh cỏ mọc quanh mép giếng,
-        góp phần làm hiện rõ sức sống của cảnh vật.
-      </p>
-    </div>
-  </div>
-</section>
+  </nav>
 
-<footer>
-  <h3>Xuân Hương — Thi ngữ</h3>
-  <p>
-    Sản phẩm học thuật thuộc học phần
-    Phong cách học tiếng Việt.
-  </p>
-  <p>Thực hiện: Chu Thuỳ Dương · 2026</p>
-  <p>Phiên bản thử nghiệm</p>
-</footer>
+  <main>
 
-<script>
-const data = [
-  ["Từ láy", 40, 85.1, "#b58a50"],
-  ["Sóng đôi", 34, 72.3, "#52796f"],
-  ["Từ Hán Việt", 28, 59.6, "#b58a50"],
-  ["Điệp ngữ", 22, 46.8, "#52796f"],
-  ["Phản ngữ", 19, 40.4, "#926583"],
-  ["Tượng thanh", 9, 19.1, "#537e9b"]
-];
+    <!-- TRANG CHU -->
 
-document.getElementById("chart").innerHTML =
-  data.map(([name,count,percent,color]) => `
-    <div class="bar-row">
-      <div class="bar-label">
-        <span>${name}</span>
-        <span>${count}/47 bài ·
-          ${percent.toString().replace(".",",")}%</span>
+    <section class="hero" id="home">
+
+      <div class="fade-in">
+
+        <div class="eyebrow">
+          Phong cách học tiếng Việt · 2026
+        </div>
+
+        <h1>
+          Thơ Nôm<br>
+          <em>Hồ Xuân Hương</em>
+        </h1>
+
+        <p class="hero-description">
+          Phương tiện và biện pháp tu từ
+          trong thơ Nôm Hồ Xuân Hương
+          dưới góc nhìn phong cách học.
+        </p>
+
+        <div class="author-block">
+          <div class="eyebrow">Người thực hiện</div>
+
+          <div class="author-name">
+            Chu Thùy Dương
+          </div>
+
+          <div class="source">
+            Sư phạm Ngữ văn
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="button" href="#library">
+            Khám phá thư viện thơ →
+          </a>
+
+          <a class="button button-outline"
+             href="#introduction">
+            Giới thiệu đề tài
+          </a>
+        </div>
+
       </div>
-      <div class="bar">
-        <div style="width:${percent}%;
-                    --accent:${color}"></div>
+
+      <figure class="hero-image fade-in">
+        <img
+          src="images/hero.png"
+          alt="Tranh minh họa hình tượng nữ sĩ bên án thư trong không gian làng quê Việt Nam"
+          fetchpriority="high"
+        >
+
+        <figcaption>
+          Hình tượng nữ sĩ Hồ Xuân Hương –
+          tranh minh họa bằng AI
+        </figcaption>
+      </figure>
+
+    </section>
+
+    <!-- GIOI THIEU -->
+
+    <section class="intro-section" id="introduction">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="eyebrow">Giới thiệu đề tài</div>
+
+          <h2>Ngôn ngữ trong thơ Nôm Hồ Xuân Hương</h2>
+
+          <div class="ornament">✿</div>
+        </div>
+
+        <div class="intro-text">
+          Website giới thiệu các phương tiện
+          và biện pháp tu từ trong thơ Nôm
+          Hồ Xuân Hương thông qua hệ thống
+          ngữ liệu, hình ảnh minh họa và
+          các hình thức phân tích tương tác.
+        </div>
+
       </div>
+
+    </section>
+
+    <!-- CAC BINH DIEN -->
+
+    <section id="theory">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="eyebrow">
+            Phong cách học tiếng Việt
+          </div>
+
+          <h2>Các bình diện khảo sát</h2>
+
+          <p>
+            Tiếp cận ngôn ngữ thơ từ những
+            bình diện khác nhau.
+          </p>
+
+        </div>
+
+        <div class="grid">
+
+          <article class="card lexical">
+            <div class="chapter-number">01</div>
+            <span class="tag">Từ vựng</span>
+            <h3>Bình diện từ vựng</h3>
+            <p>
+              Khảo sát các hiện tượng tu từ
+              trên bình diện từ vựng.
+            </p>
+          </article>
+
+          <article class="card semantic">
+            <div class="chapter-number">02</div>
+            <span class="tag">Ngữ nghĩa</span>
+            <h3>Bình diện ngữ nghĩa</h3>
+            <p>
+              Khảo sát các hiện tượng tu từ
+              trên bình diện ngữ nghĩa.
+            </p>
+          </article>
+
+          <article class="card syntactic">
+            <div class="chapter-number">03</div>
+            <span class="tag">Cú pháp</span>
+            <h3>Bình diện cú pháp</h3>
+            <p>
+              Khảo sát các hiện tượng tu từ
+              trên bình diện cú pháp.
+            </p>
+          </article>
+
+          <article class="card phonetic">
+            <div class="chapter-number">04</div>
+            <span class="tag">Ngữ âm</span>
+            <h3>Bình diện ngữ âm</h3>
+            <p>
+              Khảo sát các hiện tượng tu từ
+              trên bình diện ngữ âm.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- THU VIEN THO -->
+
+    <section class="library-preview" id="library">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="eyebrow">
+            Thư viện ngữ liệu
+          </div>
+
+          <h2>Đọc thơ qua lăng kính phong cách học</h2>
+
+          <p>
+            Không gian đọc và phân tích
+            thơ Nôm Hồ Xuân Hương.
+          </p>
+
+        </div>
+
+        <div class="preview-grid">
+
+          <article class="preview-item">
+            <h3>01. Văn bản thơ</h3>
+            <p>
+              Hệ thống văn bản thuộc
+              phạm vi khảo sát của đề tài.
+            </p>
+          </article>
+
+          <article class="preview-item">
+            <h3>02. Tranh minh họa</h3>
+            <p>
+              Không gian nghệ thuật mang
+              phong cách truyện tranh màu
+              Việt Nam.
+            </p>
+          </article>
+
+          <article class="preview-item">
+            <h3>03. Phân tích tương tác</h3>
+            <p>
+              Các đơn vị ngôn ngữ được
+              đánh dấu và liên kết với
+              thẻ phân tích tu từ.
+            </p>
+          </article>
+
+        </div>
+
+        <p style="text-align:center; margin-top:35px;">
+          Thư viện đang được xây dựng.
+        </p>
+
+      </div>
+
+    </section>
+
+    <div class="project-note">
+      Sản phẩm học tập thuộc học phần
+      Phong cách học tiếng Việt.
     </div>
-  `).join("");
 
-const notes = [
-  {
-    type: "Từ vựng",
-    title: "Từ láy — lún phún",
-    text: "Cụ thể hóa hình ảnh cỏ mọc quanh mép giếng, góp phần làm hiện rõ sức sống của cảnh vật."
-  },
-  {
-    type: "Từ vựng",
-    title: "Từ láy — le te",
-    text: "Gợi hình ảnh cá bơi trong dòng nước, tạo nét sinh động cho cảnh giếng."
-  },
-  {
-    type: "Ngữ âm",
-    title: "Điệp phụ âm đầu",
-    text: "Phụ âm đầu l được lặp ở bốn tiếng lún, leo, le, lách. Trong cả hai dòng, phụ âm này đều xuất hiện ở tiếng thứ ba và tiếng thứ năm, tạo sự tương ứng về âm thanh."
-  }
-];
+  </main>
 
-function analyse(index, element) {
-  const note = notes[index];
-  document.querySelectorAll(".word").forEach(
-    item => item.classList.remove("active")
-  );
-  element.classList.add("active");
-  document.getElementById("analysis").innerHTML = `
-    <div class="eyebrow">${note.type}</div>
-    <h3>${note.title}</h3>
-    <p>${note.text}</p>
-  `;
-}
-</script>
+  <!-- CHAN TRANG -->
+
+  <footer id="about">
+
+    <div class="footer-layout">
+
+      <div>
+        <h3>Xuân Hương · Thi ngữ</h3>
+
+        <p>
+          Phương tiện và biện pháp tu từ
+          trong thơ Nôm Hồ Xuân Hương
+          dưới góc nhìn phong cách học.
+        </p>
+      </div>
+
+      <div>
+        <h3>Thông tin thực hiện</h3>
+        <p>Chu Thùy Dương</p>
+        <p>Sư phạm Ngữ văn</p>
+        <p>Phong cách học tiếng Việt · 2026</p>
+
+        <a href="https://github.com/chuthuyduong">
+          GitHub: chuthuyduong
+        </a>
+      </div>
+
+    </div>
+
+    <hr style="border:0; border-top:1px solid #655c50; margin:30px 0;">
+
+    <p style="text-align:center;">
+      © 2026 Chu Thùy Dương · Xuân Hương – Thi ngữ
+    </p>
+
+  </footer>
+
 </body>
 </html>
