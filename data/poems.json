@@ -1019,7 +1019,8 @@
         "classification": "Phương tiện tu từ",
         "count": 2,
         "reference": "111",
-        "explanation": "Dấu hiệu nhận diện: Lẽo đẽo chiếc gầu (d.3); Lênh đênh một ruộng (d.4)"
+        "explanation": "Dấu hiệu nhận diện: Lẽo đẽo chiếc gầu (d.3); Lênh đênh một ruộng (d.4)",
+        "analysis": "Đưa “lẽo đẽo”, “lênh đênh” lên đầu hai dòng khiến dáng chuyển động của chiếc gầu và mặt nước nổi bật trước khi người đọc nhận ra vật được miêu tả."
       },
       {
         "id": 52,
@@ -1035,7 +1036,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "184",
-        "explanation": "Dấu hiệu nhận diện: Lẽo đẽo chiếc gầu ba góc chụm / Lênh đênh một ruộng bốn bờ be (d.3-4)"
+        "explanation": "Dấu hiệu nhận diện: Lẽo đẽo chiếc gầu ba góc chụm / Lênh đênh một ruộng bốn bờ be (d.3-4)",
+        "analysis": "Hai dòng tương ứng về vị trí từ láy, danh từ chỉ vật và số đếm “ba/bốn”, dựng lên khung cảnh lao động với chiếc gầu và thửa ruộng cùng lúc."
       },
       {
         "id": 53,
@@ -1051,7 +1053,8 @@
         "classification": "Phương tiện tu từ",
         "count": 2,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: lẽo đẽo (d.3); lênh đênh (d.4)"
+        "explanation": "Dấu hiệu nhận diện: lẽo đẽo (d.3); lênh đênh (d.4)",
+        "analysis": "“Lẽo đẽo” gợi chuyển động liên tiếp của chiếc gầu, “lênh đênh” gợi mặt nước; cả hai biến cảnh tát nước thành một cảnh có chuyển động rõ rệt."
       },
       {
         "id": 54,
@@ -1067,7 +1070,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "184",
-        "explanation": "Dấu hiệu nhận diện: Xì xòm đáy nước mình nghiêng ngửa / Nhấp nhổm bên ghềnh đít vắt ve (d.5-6)"
+        "explanation": "Dấu hiệu nhận diện: Xì xòm đáy nước mình nghiêng ngửa / Nhấp nhổm bên ghềnh đít vắt ve (d.5-6)",
+        "analysis": "Hai dòng đặt âm thanh và tư thế lao động cạnh nhau: dưới nước và bên ghềnh, thân mình và phần dưới cơ thể cùng chuyển động theo nhịp tát."
       },
       {
         "id": 55,
@@ -1083,7 +1087,8 @@
         "classification": "Phương tiện tu từ",
         "count": 2,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: xì xòm (d.5); nhấp nhổm (d.6)"
+        "explanation": "Dấu hiệu nhận diện: xì xòm (d.5); nhấp nhổm (d.6)",
+        "analysis": "“Xì xòm” gợi tiếng nước liên tục, “nhấp nhổm” gợi tư thế thay đổi không ngừng; người đọc hình dung được cả âm thanh lẫn động tác lao động."
       },
       {
         "id": 56,
@@ -1098,7 +1103,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "24",
-        "explanation": "Dấu hiệu nhận diện: đít (d.6)"
+        "explanation": "Dấu hiệu nhận diện: đít (d.6)",
+        "analysis": "Từ “đít” gọi trực tiếp một bộ phận cơ thể, tạo sắc thái dân dã và tinh nghịch khi miêu tả người tát nước trong tư thế nhấp nhổm."
       },
       {
         "id": 57,
@@ -1113,7 +1119,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "22",
-        "explanation": "Dấu hiệu nhận diện: đầy phè"
+        "explanation": "Dấu hiệu nhận diện: đầy phè",
+        "analysis": "“Đầy phè” diễn tả mức độ đầy bằng lời nói thân mật, làm nổi bật kết quả lao động nhanh chóng và giọng vui vẻ ở cuối bài."
       },
       {
         "id": 58,
@@ -1128,7 +1135,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "226",
-        "explanation": "Dấu hiệu nhận diện: Xì xòm"
+        "explanation": "Dấu hiệu nhận diện: Xì xòm",
+        "analysis": "“Xì xòm” mô phỏng tiếng nước khuấy động khi gầu xuống lên, khiến nhịp lao động hiện ra cả bằng thính giác."
       }
     ]
   },
@@ -1163,7 +1171,8 @@
         "classification": "Phương tiện tu từ",
         "count": 2,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: mấp máy (d.2)\nvừa vặn (d.5)"
+        "explanation": "Dấu hiệu nhận diện: mấp máy (d.2)\nvừa vặn (d.5)",
+        "analysis": "“Mấp máy” gợi chuyển động nhỏ, liên tiếp của bộ phận khung cửi; “vừa vặn” nhấn mạnh sự phù hợp về kích thước của sản phẩm."
       },
       {
         "id": 60,
@@ -1179,7 +1188,8 @@
         "classification": "Phương tiện tu từ",
         "count": 2,
         "reference": "93-94",
-        "explanation": "Dấu hiệu nhận diện: năng năng (d.3); thích thích (d.4)"
+        "explanation": "Dấu hiệu nhận diện: năng năng (d.3); thích thích (d.4)",
+        "analysis": "Sự lặp “năng năng”, “thích thích” tạo từng nhịp ngắn, gợi thao tác đạp và đưa suốt lặp lại trong quá trình dệt."
       },
       {
         "id": 61,
@@ -1195,7 +1205,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "184",
-        "explanation": "Dấu hiệu nhận diện: Hai chân đạp xuống năng năng nhấc / Một suốt đâm ngang thích thích mau (d.3-4)"
+        "explanation": "Dấu hiệu nhận diện: Hai chân đạp xuống năng năng nhấc / Một suốt đâm ngang thích thích mau (d.3-4)",
+        "analysis": "“Hai chân” đối ứng với “một suốt”, động tác đạp xuống với đâm ngang, cho thấy sự phối hợp giữa người dệt và dụng cụ."
       },
       {
         "id": 62,
@@ -1211,7 +1222,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "96",
-        "explanation": "Dấu hiệu nhận diện: rộng, hẹp, nhỏ, to, ngắn, dài (d.5-6)"
+        "explanation": "Dấu hiệu nhận diện: rộng, hẹp, nhỏ, to, ngắn, dài (d.5-6)",
+        "analysis": "Chuỗi kích thước rộng, hẹp, nhỏ, to, ngắn, dài mở rộng phạm vi miêu tả, nhấn mạnh khả năng điều chỉnh sản phẩm theo nhiều khuôn khổ."
       },
       {
         "id": 63,
@@ -1227,7 +1239,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "165",
-        "explanation": "Dấu hiệu nhận diện: rộng/hẹp, nhỏ/to, ngắn/dài (d.5-6)"
+        "explanation": "Dấu hiệu nhận diện: rộng/hẹp, nhỏ/to, ngắn/dài (d.5-6)",
+        "analysis": "Các cặp rộng/hẹp, nhỏ/to, ngắn/dài tạo tương phản về kích thước, trong khi “vừa vặn”, “như nhau” quy tụ chúng về sự phù hợp."
       }
     ]
   },
@@ -1261,7 +1274,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: hây hẩy (d.1)"
+        "explanation": "Dấu hiệu nhận diện: hây hẩy (d.1)",
+        "analysis": "“Hây hẩy” gợi luồng gió nhẹ, liên tục, tạo không khí êm dịu làm nền cho giấc ngủ mùa hè."
       },
       {
         "id": 65,
@@ -1276,7 +1290,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "15-17",
-        "explanation": "Dấu hiệu nhận diện: Thiếu nữ"
+        "explanation": "Dấu hiệu nhận diện: Thiếu nữ",
+        "analysis": "“Thiếu nữ” gọi người con gái trẻ bằng sắc thái trang nhã, phù hợp với cách miêu tả vẻ đẹp thanh xuân ở những dòng tiếp theo."
       },
       {
         "id": 66,
@@ -1292,7 +1307,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "184",
-        "explanation": "Dấu hiệu nhận diện: Lược trúc lỏng cài trên mái tóc / Yếm đào trễ xuống dưới nương long (d.3-4)"
+        "explanation": "Dấu hiệu nhận diện: Lược trúc lỏng cài trên mái tóc / Yếm đào trễ xuống dưới nương long (d.3-4)",
+        "analysis": "Lược trúc và yếm đào tương ứng với mái tóc và nương long; hai chi tiết trang phục cùng biểu hiện trạng thái buông lơi tự nhiên của người đang ngủ."
       },
       {
         "id": 67,
@@ -1308,7 +1324,8 @@
         "classification": "Phương tiện tu từ",
         "count": 2,
         "reference": "52",
-        "explanation": "Dấu hiệu nhận diện: đôi gò Bồng Đảo (d.5); một lạch Đào Nguyên (d.6)"
+        "explanation": "Dấu hiệu nhận diện: đôi gò Bồng Đảo (d.5); một lạch Đào Nguyên (d.6)",
+        "analysis": "Hình ảnh gò Bồng Đảo và lạch Đào Nguyên chuyển những nét của thân thể thành cảnh quan giàu sức gợi, vừa kín đáo vừa nhấn mạnh vẻ đẹp hình thể."
       },
       {
         "id": 68,
@@ -1324,7 +1341,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "165",
-        "explanation": "Dấu hiệu nhận diện: đi chẳng dứt / đi thì cũng dở ở không xong (d.7-8)"
+        "explanation": "Dấu hiệu nhận diện: đi chẳng dứt / đi thì cũng dở ở không xong (d.7-8)",
+        "analysis": "Hai khả năng đi/ở đều dẫn tới cảm giác bất ổn; sự đối lập khắc họa tình thế bị vẻ đẹp níu giữ của người quân tử."
       },
       {
         "id": 69,
@@ -1339,7 +1357,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "15-17",
-        "explanation": "Dấu hiệu nhận diện: Quân tử"
+        "explanation": "Dấu hiệu nhận diện: Quân tử",
+        "analysis": "Danh xưng “quân tử” mang sắc thái trang trọng, đặt cạnh sự do dự ở hai dòng kết, khiến hình tượng người có địa vị đạo đức hiện ra đầy tính đời thường."
       },
       {
         "id": 70,
@@ -1354,7 +1373,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: dùng dằng (d.7)"
+        "explanation": "Dấu hiệu nhận diện: dùng dằng (d.7)",
+        "analysis": "“Dùng dằng” gợi trạng thái chần chừ kéo dài, cụ thể hóa sự giằng co giữa ý muốn rời đi và sức hấp dẫn của cảnh trước mắt."
       }
     ]
   },
@@ -1388,7 +1408,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "93-94",
-        "explanation": "Dấu hiệu nhận diện: khéo khéo (d.1)"
+        "explanation": "Dấu hiệu nhận diện: khéo khéo (d.1)",
+        "analysis": "Lặp “khéo” tăng sắc thái khen ngợi, tạo giọng hào hứng khi giới thiệu chiếc đu được dựng lên trong ngày hội."
       },
       {
         "id": 72,
@@ -1403,7 +1424,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "165",
-        "explanation": "Dấu hiệu nhận diện: người thì lên đánh / kẻ ngồi trông (d.2)"
+        "explanation": "Dấu hiệu nhận diện: người thì lên đánh / kẻ ngồi trông (d.2)",
+        "analysis": "Người lên đánh và kẻ ngồi trông tương phản về hoạt động, làm hiện rõ hai nhóm người cùng tham gia không khí hội xuân."
       },
       {
         "id": 73,
@@ -1419,7 +1441,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "184",
-        "explanation": "Dấu hiệu nhận diện: Trai đu gối hạc… / Gái uốn lưng cong… (d.3-4)"
+        "explanation": "Dấu hiệu nhận diện: Trai đu gối hạc… / Gái uốn lưng cong… (d.3-4)",
+        "analysis": "Hai dòng cân xứng về người tham gia, động tác và bộ phận cơ thể; tư thế khom/ngửa làm hiện rõ chuyển động phối hợp của đôi trai gái."
       },
       {
         "id": 74,
@@ -1435,7 +1458,8 @@
         "classification": "Phương tiện tu từ",
         "count": 2,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: khom khom (d.3)\nngửa ngửa (d.4)"
+        "explanation": "Dấu hiệu nhận diện: khom khom (d.3)\nngửa ngửa (d.4)",
+        "analysis": "“Khom khom”, “ngửa ngửa” gợi tư thế lặp theo nhịp đu, làm nổi bật sự linh hoạt của cơ thể trong cuộc vui."
       },
       {
         "id": 75,
@@ -1451,7 +1475,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "184",
-        "explanation": "Dấu hiệu nhận diện: Bốn mảnh quần hồng bay phấp phới / Hai hàng chân ngọc duỗi song song (d.5-6)"
+        "explanation": "Dấu hiệu nhận diện: Bốn mảnh quần hồng bay phấp phới / Hai hàng chân ngọc duỗi song song (d.5-6)",
+        "analysis": "Hai dòng song hành giữa quần hồng và chân ngọc, giữa bay và duỗi, tạo bức tranh vừa có màu sắc vừa có chuyển động."
       },
       {
         "id": 76,
@@ -1466,7 +1491,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: phấp phới (d.5)"
+        "explanation": "Dấu hiệu nhận diện: phấp phới (d.5)",
+        "analysis": "“Phấp phới” gợi những mảnh vải nhẹ bay liên tiếp theo gió và đà chiếc đu, làm cảnh hội xuân thêm sinh động."
       }
     ]
   },
@@ -1496,7 +1522,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "194-195",
-        "explanation": "Dấu hiệu nhận diện: Khéo khéo đi đâu lũ ngẩn ngơ? (d.1)"
+        "explanation": "Dấu hiệu nhận diện: Khéo khéo đi đâu lũ ngẩn ngơ? (d.1)",
+        "analysis": "Câu hỏi mở đầu mang ý chất vấn và giễu cợt đối tượng được gọi là “lũ ngẩn ngơ”, chuẩn bị cho lời tự xưng “chị” dạy làm thơ."
       },
       {
         "id": 78,
@@ -1511,7 +1538,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "93-94",
-        "explanation": "Dấu hiệu nhận diện: Khéo khéo (d.1)"
+        "explanation": "Dấu hiệu nhận diện: Khéo khéo (d.1)",
+        "analysis": "Lặp “khéo” tạo sắc thái mỉa mai khi đặt cạnh “lũ ngẩn ngơ”, khiến lời hỏi có sức châm chọc thay vì khen ngợi."
       },
       {
         "id": 79,
@@ -1526,7 +1554,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: ngẩn ngơ (d.1)"
+        "explanation": "Dấu hiệu nhận diện: ngẩn ngơ (d.1)",
+        "analysis": "“Ngẩn ngơ” gợi vẻ thiếu tỉnh táo, lúng túng; dùng để gọi cả nhóm khiến thái độ coi thường của người nói hiện rõ."
       },
       {
         "id": 80,
@@ -1542,7 +1571,8 @@
         "classification": "Phương tiện tu từ",
         "count": 2,
         "reference": "52",
-        "explanation": "Dấu hiệu nhận diện: Ong non… châm hoa rữa (d.3); Dê cỏn… húc dậu thưa (d.4)"
+        "explanation": "Dấu hiệu nhận diện: Ong non… châm hoa rữa (d.3); Dê cỏn… húc dậu thưa (d.4)",
+        "analysis": "Ong non và dê cỏn gợi những kẻ non nớt nhưng thích gây hấn; các hành động châm, húc chuyển lời phê phán thành hình ảnh cụ thể."
       },
       {
         "id": 81,
@@ -1558,7 +1588,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "184",
-        "explanation": "Dấu hiệu nhận diện: Ong non ngứa nọc châm hoa rữa / Dê cỏn buồn sừng húc dậu thưa (d.3-4)"
+        "explanation": "Dấu hiệu nhận diện: Ong non ngứa nọc châm hoa rữa / Dê cỏn buồn sừng húc dậu thưa (d.3-4)",
+        "analysis": "Hai dòng cùng cấu trúc con vật non – trạng thái – hành động – đối tượng, làm lời giễu nhại dồn sức vào sự hung hăng thiếu chín chắn."
       }
     ]
   },
@@ -1588,7 +1619,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "15-17",
-        "explanation": "Dấu hiệu nhận diện: thiền"
+        "explanation": "Dấu hiệu nhận diện: thiền",
+        "analysis": "“Cửa thiền” mang sắc thái tôn nghiêm của không gian Phật giáo, tương phản với hành vi và lời nói thiếu ý tứ của nhóm người."
       },
       {
         "id": 83,
@@ -1603,7 +1635,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: Dắt díu (d.1)"
+        "explanation": "Dấu hiệu nhận diện: Dắt díu (d.1)",
+        "analysis": "“Dắt díu” gợi cảnh đi thành nhóm, kéo theo nhau, làm giảm vẻ trang nghiêm của cuộc lên chùa trong giọng kể châm biếm."
       },
       {
         "id": 84,
@@ -1618,7 +1651,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "93-94",
-        "explanation": "Dấu hiệu nhận diện: học nói / nói không nên (d.2)"
+        "explanation": "Dấu hiệu nhận diện: học nói / nói không nên (d.2)",
+        "analysis": "Lặp “nói” ở chỗ chuyển từ ý muốn học sang sự bất lực, nhấn mạnh khoảng cách giữa sự đòi hỏi và năng lực thực tế."
       },
       {
         "id": 85,
@@ -1634,7 +1668,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "24",
-        "explanation": "Dấu hiệu nhận diện: phường lòi tói (d.3)"
+        "explanation": "Dấu hiệu nhận diện: phường lòi tói (d.3)",
+        "analysis": "Cách gọi “phường lòi tói” mang sắc thái khinh miệt; lời đe yêu cầu quét trả đền làm giọng phê phán trở nên trực diện."
       }
     ]
   },
@@ -1664,7 +1699,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "93-94",
-        "explanation": "Dấu hiệu nhận diện: anh đồ / anh đồ"
+        "explanation": "Dấu hiệu nhận diện: anh đồ / anh đồ",
+        "analysis": "Lặp “anh đồ” vừa xác định đối tượng đối thoại vừa tạo nhịp trêu ghẹo, dẫn tới câu hỏi về hành vi ghẹo nguyệt."
       },
       {
         "id": 87,
@@ -1679,7 +1715,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "165",
-        "explanation": "Dấu hiệu nhận diện: anh đồ tỉnh / anh đồ say (d.1)"
+        "explanation": "Dấu hiệu nhận diện: anh đồ tỉnh / anh đồ say (d.1)",
+        "analysis": "Tỉnh và say là hai trạng thái đối lập, đặt cùng một người để chất vấn sự thiếu đứng đắn trong hành động."
       },
       {
         "id": 88,
@@ -1694,7 +1731,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "194-195",
-        "explanation": "Dấu hiệu nhận diện: Sao anh ghẹo nguyệt giữa ban ngày? (d.2)"
+        "explanation": "Dấu hiệu nhận diện: Sao anh ghẹo nguyệt giữa ban ngày? (d.2)",
+        "analysis": "Lời hỏi về việc ghẹo nguyệt giữa ban ngày hàm ý trách cứ và trêu chọc, mở đường cho lời cảnh báo ở hai dòng sau."
       },
       {
         "id": 89,
@@ -1709,7 +1747,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "93-94",
-        "explanation": "Dấu hiệu nhận diện: Này này (d.3)"
+        "explanation": "Dấu hiệu nhận diện: Này này (d.3)",
+        "analysis": "“Này này” lặp như tiếng gọi trực tiếp để thu hút sự chú ý, làm nổi bật giọng chủ động và có phần răn đe của người xưng chị."
       }
     ]
   },
@@ -1740,7 +1779,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "194-195",
-        "explanation": "Dấu hiệu nhận diện: Sao rằng năm lại có ba? (d.1)"
+        "explanation": "Dấu hiệu nhận diện: Sao rằng năm lại có ba? (d.1)",
+        "analysis": "Câu hỏi về sự chênh lệch giữa năm và ba dẫn ngay tới lời trách hẹn sai, biểu hiện sự không bằng lòng bằng giọng đối đáp dí dỏm."
       },
       {
         "id": 91,
@@ -1755,7 +1795,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "15-17",
-        "explanation": "Dấu hiệu nhận diện: quân tử"
+        "explanation": "Dấu hiệu nhận diện: quân tử",
+        "analysis": "“Quân tử” gợi chuẩn mực giữ lời; đặt bên “hẹn sai” làm nổi bật sự bất tương xứng giữa danh xưng và hành vi."
       },
       {
         "id": 92,
@@ -1771,7 +1812,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "77-78",
-        "explanation": "Dấu hiệu nhận diện: chơi nguyệt… nắm lá đa (d.3-4)"
+        "explanation": "Dấu hiệu nhận diện: chơi nguyệt… nắm lá đa (d.3-4)",
+        "analysis": "Hình ảnh lên chơi nguyệt và lá đa gợi liên tưởng tới chuyện dân gian về cung trăng, chuyển lời trách thành câu nhắn gửi giàu tính đùa vui."
       },
       {
         "id": 93,
@@ -1786,7 +1828,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: thong thả (d.3)"
+        "explanation": "Dấu hiệu nhận diện: thong thả (d.3)",
+        "analysis": "“Thong thả” gợi trạng thái có thời gian, không vội vã; lời hẹn được đặt trong giọng nhẹ nhàng, pha trêu chọc."
       }
     ]
   },
@@ -1819,7 +1862,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "93-94",
-        "explanation": "Dấu hiệu nhận diện: nhắn nhe → gùn ghè → chưa dám (d.1-4)"
+        "explanation": "Dấu hiệu nhận diện: nhắn nhe → gùn ghè → chưa dám (d.1-4)",
+        "analysis": "Mỗi cụm cuối dòng được lặp ở đầu dòng sau, tạo chuỗi diễn tiến từ nhắn nhe tới gùn ghè, chưa dám rồi rụt rè, phơi bày sự thiếu quyết đoán."
       },
       {
         "id": 95,
@@ -1835,7 +1879,8 @@
         "classification": "Phương tiện tu từ",
         "count": 2,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: nhắn nhe (d.1); Nhắn nhe (d.2)"
+        "explanation": "Dấu hiệu nhận diện: nhắn nhe (d.1); Nhắn nhe (d.2)",
+        "analysis": "“Nhắn nhe” gợi việc gửi lời qua lại, kéo dài; đặt bên “luống” khiến sự chờ đợi có vẻ vô ích."
       },
       {
         "id": 96,
@@ -1852,7 +1897,8 @@
         "classification": "Phương tiện tu từ",
         "count": 3,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: gùn ghè (d.2); gùn ghè (d.3); rụt rè (d.4)"
+        "explanation": "Dấu hiệu nhận diện: gùn ghè (d.2); gùn ghè (d.3); rụt rè (d.4)",
+        "analysis": "“Gùn ghè” và “rụt rè” gợi hai thái độ trái chiều, từ vẻ mạnh bạo đến sự e ngại, làm nổi bật tính trào lộng của lời đối đáp."
       }
     ]
   },
@@ -1886,7 +1932,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: dở dang (d.1)"
+        "explanation": "Dấu hiệu nhận diện: dở dang (d.1)",
+        "analysis": "“Dở dang” biểu đạt tình trạng chưa trọn vẹn của mối duyên; kết hợp “cả nể” tạo lời tự bộc bạch về nguyên nhân và hệ quả."
       },
       {
         "id": 98,
@@ -1902,7 +1949,8 @@
         "classification": "Biện pháp tu từ",
         "count": 2,
         "reference": "176-179",
-        "explanation": "Dấu hiệu nhận diện: thiên + nét dọc → phu; liễu + nét ngang → tử (d.3-4)"
+        "explanation": "Dấu hiệu nhận diện: thiên + nét dọc → phu; liễu + nét ngang → tử (d.3-4)",
+        "analysis": "Chơi chữ trên hình dạng chữ Hán: thêm nét dọc vào thiên gợi phu, thêm nét ngang vào liễu gợi tử; lời thơ kín đáo nói tình cảnh chưa có chồng mà đã có con."
       },
       {
         "id": 99,
@@ -1918,7 +1966,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "184",
-        "explanation": "Dấu hiệu nhận diện: Duyên thiên chưa thấy nhô đầu dọc / Phận liễu sao đà nảy nét ngang (d.3-4)"
+        "explanation": "Dấu hiệu nhận diện: Duyên thiên chưa thấy nhô đầu dọc / Phận liễu sao đà nảy nét ngang (d.3-4)",
+        "analysis": "Duyên thiên đối với phận liễu, đầu dọc đối với nét ngang, tạo cấu trúc cân xứng để làm nổi bật sự trái lệch trong hoàn cảnh người phụ nữ."
       },
       {
         "id": 100,
@@ -1934,7 +1983,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "184",
-        "explanation": "Dấu hiệu nhận diện: Cái nghĩa trăm năm chàng nhớ chửa / Mảnh tình một khối thiếp xin mang (d.5-6)"
+        "explanation": "Dấu hiệu nhận diện: Cái nghĩa trăm năm chàng nhớ chửa / Mảnh tình một khối thiếp xin mang (d.5-6)",
+        "analysis": "Câu hỏi hướng về chàng và lời nhận mang của thiếp tạo hai vế tương ứng, bộc lộ sự chênh lệch giữa trách nhiệm mong đợi và gánh nặng thực tế."
       },
       {
         "id": 101,
@@ -1949,7 +1999,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "66",
-        "explanation": "Dấu hiệu nhận diện: miệng thế (d.7)"
+        "explanation": "Dấu hiệu nhận diện: miệng thế (d.7)",
+        "analysis": "“Miệng thế” lấy bộ phận phát lời để chỉ dư luận xã hội, cụ thể hóa sức ép từ những lời phán xét đối với người phụ nữ."
       },
       {
         "id": 102,
@@ -1965,7 +2016,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "165",
-        "explanation": "Dấu hiệu nhận diện: Không có, nhưng mà có (d.8)"
+        "explanation": "Dấu hiệu nhận diện: Không có, nhưng mà có (d.8)",
+        "analysis": "Sự đối lập “không có/có” gợi nghịch cảnh chưa có chồng mà đã mang thai; kết hợp “mới ngoan” tạo lời tự khẳng định đầy thách thức trước dư luận."
       }
     ]
   },
@@ -1995,7 +2047,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: văng vẳng (d.1)"
+        "explanation": "Dấu hiệu nhận diện: văng vẳng (d.1)",
+        "analysis": "“Văng vẳng” gợi tiếng khóc từ xa, còn vọng đến tai người nghe; âm thanh mở đầu dẫn tới lời dỗ dành mang sắc thái giễu nhẹ."
       },
       {
         "id": 104,
@@ -2010,7 +2063,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "15-17",
-        "explanation": "Dấu hiệu nhận diện: đỉnh chung"
+        "explanation": "Dấu hiệu nhận diện: đỉnh chung",
+        "analysis": "Tổ hợp “đỉnh chung” gợi cuộc sống quyền quý, đưa lời dỗ sang ý nhắc nhở về việc lựa chọn và hệ quả của ham muốn địa vị."
       }
     ]
   },
@@ -2044,7 +2098,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: Văng vẳng (d.1)"
+        "explanation": "Dấu hiệu nhận diện: Văng vẳng (d.1)",
+        "analysis": "“Văng vẳng” gợi tiếng khóc xa, lúc đầu chưa rõ nguồn; tạo tình huống để người nói hỏi và nhận diện người khóc chồng."
       },
       {
         "id": 106,
@@ -2059,7 +2114,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: tỉ tì ti (d.2)"
+        "explanation": "Dấu hiệu nhận diện: tỉ tì ti (d.2)",
+        "analysis": "“Tỉ tì ti” gợi tiếng khóc nhỏ, lặp lại thành nhịp, khiến cảnh than khóc mang sắc thái có phần bỡn cợt."
       },
       {
         "id": 107,
@@ -2077,7 +2133,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "176-179",
-        "explanation": "Dấu hiệu nhận diện: cam thảo, quế chi, thạch nhũ, trần bì, quy thân, liên nhục, dao cầu (d.3-7)"
+        "explanation": "Dấu hiệu nhận diện: cam thảo, quế chi, thạch nhũ, trần bì, quy thân, liên nhục, dao cầu (d.3-7)",
+        "analysis": "Các tên thuốc cam thảo, quế chi, thạch nhũ, trần bì, quy thân, liên nhục được đan vào lời khóc, liên hệ nghề thuốc của người chồng và tạo nhiều khả năng liên tưởng."
       },
       {
         "id": 108,
@@ -2093,7 +2150,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "165",
-        "explanation": "Dấu hiệu nhận diện: Ngọt bùi / Cay đắng"
+        "explanation": "Dấu hiệu nhận diện: Ngọt bùi / Cay đắng",
+        "analysis": "Ngọt bùi/cay đắng đối lập về vị giác và gợi những trải nghiệm tình cảm trái chiều, đồng thời nối với tên các vị thuốc."
       },
       {
         "id": 109,
@@ -2109,7 +2167,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "184",
-        "explanation": "Dấu hiệu nhận diện: Ngọt bùi thiếp nhớ mùi cam thảo / Cay đắng chàng ơi vị quế chi (d.3-4)"
+        "explanation": "Dấu hiệu nhận diện: Ngọt bùi thiếp nhớ mùi cam thảo / Cay đắng chàng ơi vị quế chi (d.3-4)",
+        "analysis": "Hai dòng cân xứng về vị, lời xưng gọi và tên thuốc; lời than tình cảm được tổ chức đồng thời như cách gọi các vị thuốc."
       },
       {
         "id": 110,
@@ -2125,7 +2184,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "184",
-        "explanation": "Dấu hiệu nhận diện: Thạch nhũ, trần bì sao để lại / Quy thân, liên nhục tấm mang đi (d.5-6)"
+        "explanation": "Dấu hiệu nhận diện: Thạch nhũ, trần bì sao để lại / Quy thân, liên nhục tấm mang đi (d.5-6)",
+        "analysis": "Hai cặp tên thuốc đặt ở đầu dòng tương ứng với để lại/mang đi, tạo cấu trúc đối đáp giữa người sống và người đã mất."
       },
       {
         "id": 111,
@@ -2140,7 +2200,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "77-78",
-        "explanation": "Dấu hiệu nhận diện: Sinh ký / Tử tắc quy (d.8)"
+        "explanation": "Dấu hiệu nhận diện: Sinh ký / Tử tắc quy (d.8)",
+        "analysis": "Câu “Sinh ký… Tử tắc quy” gợi lời cổ về sống gửi, thác về; đưa lời tiễn biệt vào giọng trang trọng xen giữa mạch chơi chữ tên thuốc."
       },
       {
         "id": 112,
@@ -2155,7 +2216,8 @@
         "classification": "Phương tiện tu từ",
         "count": 2,
         "reference": "15-17",
-        "explanation": "Dấu hiệu nhận diện: Sinh ký; Tử tắc quy"
+        "explanation": "Dấu hiệu nhận diện: Sinh ký; Tử tắc quy",
+        "analysis": "Các yếu tố Hán Việt trong câu kết tạo sắc thái triết lí và trang trọng, được xen với tiếng gọi thân mật “chàng ơi”."
       },
       {
         "id": 113,
@@ -2171,7 +2233,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "226",
-        "explanation": "Dấu hiệu nhận diện: tỉ tì ti"
+        "explanation": "Dấu hiệu nhận diện: tỉ tì ti",
+        "analysis": "Hai cách gợi âm thanh từ tiếng vọng xa đến tiếng khóc “tỉ tì ti” dựng nên cảnh nghe khóc, đồng thời tạo khoảng cách trào lộng của người kể."
       }
     ]
   },
@@ -2206,7 +2269,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "93-94",
-        "explanation": "Dấu hiệu nhận diện: Hỡi chị em ơi có biết không? (d.1,8)"
+        "explanation": "Dấu hiệu nhận diện: Hỡi chị em ơi có biết không? (d.1,8)",
+        "analysis": "Lặp nguyên câu ở đầu và cuối tạo kết cấu vòng tròn, biến chuyện riêng thành lời chia sẻ và chất vấn chung hướng tới chị em."
       },
       {
         "id": 115,
@@ -2221,7 +2285,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "184",
-        "explanation": "Dấu hiệu nhận diện: Một bên con khóc / một bên chồng (d.2)"
+        "explanation": "Dấu hiệu nhận diện: Một bên con khóc / một bên chồng (d.2)",
+        "analysis": "“Một bên… một bên…” chia không gian thành hai phía cùng đòi hỏi sự chăm sóc, cho thấy người phụ nữ bị kéo về nhiều trách nhiệm một lúc."
       },
       {
         "id": 116,
@@ -2237,7 +2302,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "184",
-        "explanation": "Dấu hiệu nhận diện: Bố cu lổm ngổm bò trên bụng / Thằng bé hu hơ khóc dưới hông (d.3-4)"
+        "explanation": "Dấu hiệu nhận diện: Bố cu lổm ngổm bò trên bụng / Thằng bé hu hơ khóc dưới hông (d.3-4)",
+        "analysis": "Hai dòng đặt bố cu và thằng bé ở những vị trí đối ứng quanh thân người phụ nữ, cụ thể hóa sức ép của công việc chăm sóc gia đình."
       },
       {
         "id": 117,
@@ -2252,7 +2318,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: lổm ngổm (d.3)"
+        "explanation": "Dấu hiệu nhận diện: lổm ngổm (d.3)",
+        "analysis": "“Lổm ngổm” gợi động tác bò vụng về, làm hình ảnh người chồng trở nên hài hước trong bức tranh sinh hoạt gia đình."
       },
       {
         "id": 118,
@@ -2267,7 +2334,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: hu hơ (d.4)"
+        "explanation": "Dấu hiệu nhận diện: hu hơ (d.4)",
+        "analysis": "“Hu hơ” gợi tiếng khóc kéo dài của đứa bé, làm nổi bật sự quấy nhiễu liên tục trong cảnh chăm con."
       },
       {
         "id": 119,
@@ -2282,7 +2350,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "226",
-        "explanation": "Dấu hiệu nhận diện: hu hơ"
+        "explanation": "Dấu hiệu nhận diện: hu hơ",
+        "analysis": "Âm “hu hơ” mô phỏng tiếng trẻ khóc, giúp người đọc cảm nhận bằng thính giác sự bận rộn của người mẹ."
       },
       {
         "id": 120,
@@ -2297,7 +2366,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: Vội vàng (d.6)"
+        "explanation": "Dấu hiệu nhận diện: Vội vàng (d.6)",
+        "analysis": "“Vội vàng” biểu hiện nhịp độ gấp gáp, kết hợp chuỗi việc thu vén để gợi sự thiếu thời gian nghỉ ngơi."
       },
       {
         "id": 121,
@@ -2312,7 +2382,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "52",
-        "explanation": "Dấu hiệu nhận diện: chồng con cái nợ (d.7)"
+        "explanation": "Dấu hiệu nhận diện: chồng con cái nợ (d.7)",
+        "analysis": "Gọi chồng con là “cái nợ” chuyển trách nhiệm gia đình thành hình ảnh gánh nặng khó dứt, bộc lộ sự mệt mỏi bằng giọng hóm hỉnh."
       }
     ]
   },
@@ -2346,7 +2417,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "165",
-        "explanation": "Dấu hiệu nhận diện: kẻ đắp chăn bông / kẻ lạnh lùng (d.1)"
+        "explanation": "Dấu hiệu nhận diện: kẻ đắp chăn bông / kẻ lạnh lùng (d.1)",
+        "analysis": "Chăn bông gợi sự ấm áp, “lạnh lùng” gợi thiếu hơi ấm và tình cảm; hai vế kẻ/kẻ phơi bày sự phân chia bất công trong cảnh chung chồng."
       },
       {
         "id": 123,
@@ -2361,7 +2433,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "33",
-        "explanation": "Dấu hiệu nhận diện: lạnh lùng (d.1)"
+        "explanation": "Dấu hiệu nhận diện: lạnh lùng (d.1)",
+        "analysis": "“Lạnh lùng” làm rõ sự thiếu ấm áp về thể chất lẫn tình cảm, đối lập với chăn bông của người được hưởng ưu ái."
       },
       {
         "id": 124,
@@ -2376,7 +2449,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "24",
-        "explanation": "Dấu hiệu nhận diện: Chém cha cái kiếp (d.2)"
+        "explanation": "Dấu hiệu nhận diện: Chém cha cái kiếp (d.2)",
+        "analysis": "Lời rủa “chém cha” trực tiếp bộc lộ phẫn uất; đối tượng bị nguyền rủa là cả “cái kiếp lấy chồng chung”."
       },
       {
         "id": 125,
@@ -2392,7 +2466,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "184",
-        "explanation": "Dấu hiệu nhận diện: Năm thì mười họa chẳng hay chớ / Một tháng đôi lần có cũng không (d.3-4)"
+        "explanation": "Dấu hiệu nhận diện: Năm thì mười họa chẳng hay chớ / Một tháng đôi lần có cũng không (d.3-4)",
+        "analysis": "Hai dòng cùng biểu đạt thời gian và tần suất hiếm hoi, cho thấy sự gần gũi vợ chồng bị hạn chế đến mức gần như không có."
       },
       {
         "id": 126,
@@ -2407,7 +2482,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "37",
-        "explanation": "Dấu hiệu nhận diện: Năm thì mười họa (d.3)"
+        "explanation": "Dấu hiệu nhận diện: Năm thì mười họa (d.3)",
+        "analysis": "“Năm thì mười họa” chỉ sự hiếm hoi, nhấn mạnh tình trạng thiếu thốn tình cảm kéo dài của người làm lẽ."
       },
       {
         "id": 127,
@@ -2423,7 +2499,8 @@
         "classification": "Phương tiện tu từ",
         "count": 2,
         "reference": "93-94",
-        "explanation": "Dấu hiệu nhận diện: xôi / xôi (d.5)\nmướn / mướn (d.6)"
+        "explanation": "Dấu hiệu nhận diện: xôi / xôi (d.5)\nmướn / mướn (d.6)",
+        "analysis": "Lặp “xôi” và “mướn” tại điểm chuyển giữa hành động và kết quả, làm nổi bật nghịch lí chịu nhọc nhằn nhưng không nhận được điều mong muốn."
       },
       {
         "id": 128,
@@ -2439,7 +2516,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "184",
-        "explanation": "Dấu hiệu nhận diện: Cố đấm ăn xôi, xôi lại hẩm / Cầm bằng làm mướn, mướn không công (d.5-6)"
+        "explanation": "Dấu hiệu nhận diện: Cố đấm ăn xôi, xôi lại hẩm / Cầm bằng làm mướn, mướn không công (d.5-6)",
+        "analysis": "Hai câu song hành giữa sự cố gắng và kết quả thiệt thòi, đưa cảnh làm lẽ từ chuyện tình cảm sang quan hệ hưởng lợi và lao động."
       },
       {
         "id": 129,
@@ -2455,7 +2533,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "37",
-        "explanation": "Dấu hiệu nhận diện: cố đấm ăn xôi (d.5)"
+        "explanation": "Dấu hiệu nhận diện: cố đấm ăn xôi (d.5)",
+        "analysis": "“Cố đấm ăn xôi” gợi sự nhẫn nhịn để đạt một lợi ích; xôi lại hẩm phủ định lợi ích ấy, còn làm mướn không công cụ thể hóa phần thiệt thòi."
       },
       {
         "id": 130,
@@ -2470,7 +2549,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "52",
-        "explanation": "Dấu hiệu nhận diện: làm mướn, mướn không công (d.6)"
+        "explanation": "Dấu hiệu nhận diện: làm mướn, mướn không công (d.6)",
+        "analysis": "Ví cảnh làm lẽ với việc làm mướn không công khiến sự bất bình đẳng trong quan hệ hôn nhân hiện rõ như một quan hệ lao động bị tước phần đền đáp."
       }
     ]
   },
@@ -2500,7 +2580,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "93-94",
-        "explanation": "Dấu hiệu nhận diện: Chàng Cóc ơi! Chàng Cóc ơi! (d.1)"
+        "explanation": "Dấu hiệu nhận diện: Chàng Cóc ơi! Chàng Cóc ơi! (d.1)",
+        "analysis": "Lặp tiếng gọi “Chàng Cóc ơi” tạo nhịp than khóc, đồng thời đưa tên người chồng vào chuỗi liên tưởng về loài cóc ở các dòng sau."
       },
       {
         "id": 132,
@@ -2517,7 +2598,8 @@
         "classification": "Biện pháp tu từ",
         "count": 1,
         "reference": "176-179",
-        "explanation": "Dấu hiệu nhận diện: Cóc - nòng nọc đứt đuôi - dấu bôi vôi (d.1,3-4)"
+        "explanation": "Dấu hiệu nhận diện: Cóc - nòng nọc đứt đuôi - dấu bôi vôi (d.1,3-4)",
+        "analysis": "Tên Cóc nối với nòng nọc, đứt đuôi và dấu bôi vôi, tạo chuỗi liên tưởng về loài vật ngay trong lời đoạn tuyệt tình duyên."
       },
       {
         "id": 133,
@@ -2532,7 +2614,8 @@
         "classification": "Phương tiện tu từ",
         "count": 1,
         "reference": "46",
-        "explanation": "Dấu hiệu nhận diện: Nghìn vàng khôn chuộc dấu bôi vôi (d.4)"
+        "explanation": "Dấu hiệu nhận diện: Nghìn vàng khôn chuộc dấu bôi vôi (d.4)",
+        "analysis": "“Nghìn vàng” phóng đại giá trị vật chất mà vẫn không thể chuộc lại dấu vết tình duyên, nhấn mạnh tính dứt khoát của lời từ biệt."
       }
     ]
   },
