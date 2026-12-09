@@ -1,0 +1,664 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+/* 01. Hệ thống màu sắc */
+
+:root {
+  --paper: #f8f4eb;
+  --surface: #fffdf8;
+  --ink: #302d28;
+  --muted: #756c61;
+  --red: #923e36;
+  --gold: #b58a50;
+  --border: #ded3c1;
+
+  --lexical: #b87942;
+  --semantic: #a55b83;
+  --syntactic: #507d6c;
+  --phonetic: #527b9b;
+
+  --lexical-light: #f5e6d6;
+  --semantic-light: #f2e3ec;
+  --syntactic-light: #e0ece5;
+  --phonetic-light: #e1ebf3;
+
+  --serif: 'Noto Serif', Georgia, serif;
+  --sans: 'Be Vietnam Pro', sans-serif;
+  --shadow: 0 8px 30px rgba(65,45,25,.07);
+}
+
+/* 02. Thiết lập chung */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+::selection {
+  background: #e7c8b4;
+  color: var(--ink);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--serif);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+h1 {
+  font-size: clamp(38px, 6vw, 84px);
+}
+
+h2 {
+  font-size: clamp(27px, 4vw, 42px);
+}
+
+h3 {
+  font-size: 23px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  width: min(1200px, 88%);
+  margin-inline: auto;
+}
+
+section {
+  padding: 70px 0;
+  scroll-margin-top: 110px;
+}
+
+.eyebrow {
+  color: var(--red);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.description {
+  color: var(--muted);
+  max-width: 780px;
+  line-height: 1.9;
+}
+
+.source {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+/* 03. Thanh điều hướng */
+
+nav, .navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 20px 6%;
+  background: rgba(248,244,235,.96);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  font-family: var(--serif);
+  color: var(--red);
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+}
+
+nav a {
+  font-size: 13px;
+  transition: color .2s;
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--red);
+}
+
+/* 04. Trang chủ */
+
+.hero {
+  min-height: 620px;
+  padding: 80px 7%;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 55px;
+  background:
+    radial-gradient(
+      ellipse at 85% 35%,
+      #e7d1b9,
+      transparent 65%
+    );
+}
+
+.hero h1 {
+  margin: 22px 0;
+}
+
+.hero p {
+  max-width: 650px;
+  line-height: 1.9;
+}
+
+.author {
+  margin-top: 25px;
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--muted);
+}
+
+.hero-image {
+  overflow: hidden;
+  border-radius: 160px 160px 8px 8px;
+}
+
+.hero-image img {
+  width: 100%;
+  object-fit: cover;
+  aspect-ratio: 4/5;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--red);
+  color: white;
+  padding: 13px 24px;
+  border: 1px solid var(--red);
+  border-radius: 4px;
+  transition: .25s;
+}
+
+.button:hover {
+  background: #71312b;
+  transform: translateY(-3px);
+}
+
+.button-outline {
+  background: transparent;
+  color: var(--red);
+}
+
+.button-outline:hover {
+  background: var(--red);
+  color: white;
+}
+
+/* 05. Số liệu tổng quan */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  padding: 40px 7%;
+  background: #eee5d5;
+  text-align: center;
+}
+
+.stat strong {
+  display: block;
+  font: 500 48px var(--serif);
+  color: var(--red);
+}
+
+.stat span {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* 06. Thẻ nội dung */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.card {
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--accent, var(--gold));
+  border-radius: 6px;
+  box-shadow: var(--shadow);
+  transition: transform .25s, box-shadow .25s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 35px rgba(65,45,25,.1);
+}
+
+.card h3 {
+  color: var(--accent, var(--red));
+}
+
+.lexical {
+  --accent: var(--lexical);
+  --tint: var(--lexical-light);
+}
+
+.semantic {
+  --accent: var(--semantic);
+  --tint: var(--semantic-light);
+}
+
+.syntactic {
+  --accent: var(--syntactic);
+  --tint: var(--syntactic-light);
+}
+
+.phonetic {
+  --accent: var(--phonetic);
+  --tint: var(--phonetic-light);
+}
+
+.tag {
+  display: inline-block;
+  padding: 4px 12px;
+  background: var(--tint, #eee5d5);
+  color: var(--accent, var(--red));
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* 07. Thư viện thơ */
+
+.poem-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.poem-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.poem-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow);
+}
+
+.poem-card img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  transition: transform .5s;
+}
+
+.poem-card:hover img {
+  transform: scale(1.04);
+}
+
+.poem-card-body {
+  padding: 24px;
+}
+
+.poem-card h3 {
+  margin: 5px 0 15px;
+}
+
+/* 08. Bộ lọc và tìm kiếm */
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.filter-button {
+  padding: 9px 16px;
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  transition: .2s;
+}
+
+.filter-button:hover,
+.filter-button.active {
+  background: var(--red);
+  color: white;
+  border-color: var(--red);
+}
+
+.search {
+  width: min(100%, 450px);
+  padding: 13px 18px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+/* 09. Không gian phân tích thơ */
+
+.poem-banner {
+  position: relative;
+  min-height: 320px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #e7dcc9;
+}
+
+.poem-banner img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+}
+
+.poem-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 70px 1fr;
+  align-items: center;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.poem-text, .poem {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 35px;
+  font-family: var(--serif);
+  font-size: clamp(17px, 2vw, 22px);
+  line-height: 2.5;
+}
+
+.poem-line {
+  margin: 7px 0;
+}
+
+.highlight, .word {
+  display: inline;
+  font: inherit;
+  color: var(--accent, var(--ink));
+  background: var(--tint, #eee5d5);
+  border: none;
+  border-bottom: 2px solid var(--accent, var(--gold));
+  padding: 2px 4px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.highlight:hover,
+.highlight.active,
+.word:hover,
+.word.active {
+  background: var(--accent, var(--red));
+  color: white;
+}
+
+.arrow {
+  color: var(--gold);
+  font-size: 36px;
+  text-align: center;
+}
+
+.analysis, .analysis-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent, var(--gold));
+  padding: 26px;
+  border-radius: 5px;
+  box-shadow: var(--shadow);
+  line-height: 1.9;
+}
+
+.analysis h3,
+.analysis-card h3 {
+  color: var(--accent, var(--red));
+}
+
+.analysis-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 25px 0;
+  font-size: 12px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* 10. Biểu đồ và bảng khảo sát */
+
+.bar-row {
+  margin: 22px 0;
+}
+
+.bar-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.bar {
+  height: 12px;
+  background: #e7dece;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.bar-fill, .bar > div {
+  height: 100%;
+  background: var(--accent, var(--red));
+  border-radius: 20px;
+  transition: width .7s ease;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--surface);
+  font-size: 13px;
+}
+
+th, td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  background: #eee5d5;
+  color: var(--red);
+  font-weight: 600;
+}
+
+tbody tr:hover {
+  background: #f7f0e4;
+}
+
+/* 11. Tài liệu tham khảo */
+
+.reference {
+  padding-left: 35px;
+  text-indent: -35px;
+  margin: 18px 0;
+  line-height: 1.9;
+}
+
+/* 12. Chân trang */
+
+footer {
+  background: #342e28;
+  color: #e8dfd0;
+  padding: 45px 7%;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+footer h3 {
+  color: #f4e6ce;
+}
+
+/* 13. Hiệu ứng */
+
+.fade-in {
+  animation: fadeIn .65s ease both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 14. Giao diện điện thoại */
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    min-height: auto;
+  }
+
+  .grid, .poem-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .poem-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .arrow {
+    transform: rotate(90deg);
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  nav, .navbar {
+    padding: 15px 5%;
+    gap: 12px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .grid, .poem-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 45px 6%;
+  }
+
+  section {
+    padding: 40px 0;
+  }
+
+  .poem-text, .poem {
+    padding: 20px;
+    font-size: 17px;
+  }
+
+  .analysis-card, .analysis {
+    padding: 20px;
+  }
+
+  .stat strong {
+    font-size: 36px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
