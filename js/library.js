@@ -6,7 +6,7 @@ const esc=v=>String(v??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>
 const norm=v=>String(v??"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d");
 const chip=(a)=>'<button type="button" class="filter '+colors[a.category]+'" data-note="'+a.id+'" style="font-size:12px;margin:3px;white-space:normal">'+esc(a.device)+'</button>';
 function fallback(img){img.addEventListener("error",()=>{if(!img.dataset.fallback){img.dataset.fallback="1";img.src="images/hero.png"}else img.hidden=true})}
-async function loadPoems(){try{const r=await fetch("data/poems.json?v=4", {cache:"no-store"});if(!r.ok)throw Error(r.status);poems=await r.json();renderPoems()}catch(e){grid.innerHTML='<div class="status">Chưa tải được ngữ liệu thơ. Vui lòng thử lại sau.</div>';console.error(e)}}
+async function loadPoems(){try{const r=await fetch("data/poems.json?v=5", {cache:"no-store"});if(!r.ok)throw Error(r.status);poems=await r.json();renderPoems()}catch(e){grid.innerHTML='<div class="status">Chưa tải được ngữ liệu thơ. Vui lòng thử lại sau.</div>';console.error(e)}}
 function renderPoems(){
  const key=norm(search.value.trim());
  const filtered=poems.filter(p=>(norm(p.title).includes(key)||p.annotations.some(a=>norm(a.device).includes(key)))&&(activeFilter==="all"||p.annotations.some(a=>a.category===activeFilter)));
@@ -29,7 +29,7 @@ function lineHTML(line,notes){
 function deepHTML(a){
  const d=a.deepAnalysis;
  if(!d||!d.text)return '<p style="font-size:12px;color:#6b5d4b">Chú giải chuyên sâu đang được bổ sung.</p>';
- return '<details style="margin:14px 0;padding:12px 14px;background:#fffaf0;border:1px solid #d8c9ad;border-radius:8px;color:#30271e"><summary style="cursor:pointer;font-weight:700;color:#344f40">Xem phân tích chuyên sâu</summary><p style="margin:12px 0 8px;line-height:1.75">'+esc(d.text)+'</p><p style="font-size:12px;color:#655844;margin-bottom:0">Đối chiếu tiểu luận: mục '+esc(d.section)+'. '+esc(d.source||'')+'</p></details>';
+ return '<details style="margin:14px 0;padding:12px 14px;background:#fffaf0;border:1px solid #d8c9ad;border-radius:8px;color:#30271e"><summary style="cursor:pointer;font-weight:700;color:#344f40">Xem phân tích chuyên sâu</summary><p style="margin:12px 0 8px;line-height:1.75">'+esc(d.text)+'</p><p style="font-size:12px;color:#655844;margin-bottom:0">'+(d.section?'Đối chiếu tiểu luận: mục '+esc(d.section)+'. ':'Chú giải bổ sung cho học liệu. ')+esc(d.source||'')+'</p></details>';
 }
 function showPoem(p){
  libraryScroll=window.scrollY;grid.hidden=true;grid.style.display="none";detail.hidden=false;detail.style.display="block";const annotations=p.annotations;
